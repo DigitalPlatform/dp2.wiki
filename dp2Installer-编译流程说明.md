@@ -20,3 +20,5 @@
 在资源管理器上点上述子目录名，然后用上下文菜单的“发送到 .zip文件”功能，可以在 dp2Installer 子目录中创建好和子目录名同名的 .zip 文件。如果 .zip 文件在操作前已经存在，需要先删除它们。
 
 每次更新这些 .zip 文件的时候，可以根据具体情况只更新其中一些 .zip 文件。例如，只修改过 dp2library 相关的程序功能，则只需要更新 library_data.zip 即可；只修改过 dp2library 的数据目录文件，则只需要更新 library_data.zip 即可。以此类推。
+
+6) 此时可以 Build dp2Installer 模块了。
