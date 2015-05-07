@@ -17,3 +17,5 @@
 每次更新这些 .zip 文件的时候，可以根据具体情况只更新其中一些 .zip 文件。例如，只修改过 dp2OPAC 相关的程序功能，则只需要更新 opac_app.zip 即可；只修改过 dp2library 的数据目录文件，则只需要更新 library_data.zip 即可。以此类推。
 
 这里的 library_data 目录内容基本和 dp2Installer 目录中的 library_data 目录相同。如果发生修改，最好以 dp2Installer 那里为准，优先修改那里的，然后复制过来即可，这样可以避免两处的配置文件内容不一致。
+
+5) 此时可以 Build dp2LibraryXE 模块了。
