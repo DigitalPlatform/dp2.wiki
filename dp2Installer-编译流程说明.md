@@ -1,9 +1,13 @@
 ### dp2Installer 编译流程说明
 
 此 Project 的预先生成事件命令行为：
+
 `CD $(ProjectDir)`
+
 `CALL copykernel.bat`
+
 `CALL copylibrary.bat`
+
 `CALL copyopac.bat`
 
 起到的作用，解释如下：
