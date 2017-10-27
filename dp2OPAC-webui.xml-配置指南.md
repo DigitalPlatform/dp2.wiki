@@ -4,8 +4,8 @@ dp2OPAC 数据目录中的 webui.xml 配置文件，负责配置页面外观方�
 
 # libraries 元素 -- 分馆配置
 
-`	<libraries>`
-		`<cssMacroTable>`
+`	<libraries>
+		<cssMacroTable>`
 			`<item name="%backgroundColor%">#8599a9</item>`
 		`</cssMacroTable>`
 		`<library code="" logoText="城市图书馆">`
