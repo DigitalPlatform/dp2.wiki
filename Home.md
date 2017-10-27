@@ -6,3 +6,4 @@
 
 [序列号机制说明](https://github.com/DigitalPlatform/dp2/wiki/%E5%BA%8F%E5%88%97%E5%8F%B7%E6%9C%BA%E5%88%B6%E8%AF%B4%E6%98%8E)
 
+[dp2OPAC webui.xml 配置指南](https://github.com/DigitalPlatform/dp2/wiki/dp2OPAC-webui.xml-%E9%85%8D%E7%BD%AE%E6%8C%87%E5%8D%97)
