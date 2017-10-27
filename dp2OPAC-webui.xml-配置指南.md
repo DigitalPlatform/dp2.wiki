@@ -27,4 +27,15 @@ dp2OPAC 数据目录中的 webui.xml 配置文件，负责配置页面外观方�
 	</libraries>
 ```
 
+## libraries 元素
 libraries 元素是个容器元素，其下有若干 library 元素定义分馆，每个 library 元素负责定义一个分馆。
+
+## library 元素
+
+每个 library 元素负责定义一个分馆。
+
+### code 属性
+library 元素的 code 属性定义分馆的馆代码。总馆的馆代码为空(`''`)。
+
+### logoText 属性
+logoText 属性定义(当 dp2OPAC 页面切换到这个分馆时)出现在页面左上角的“我的图书馆” logo 底部的文字。如果只定义了 code 元素而没有定义 logoText 元素，则“我的图书馆” logo 底部文字采用 code 属性值。
