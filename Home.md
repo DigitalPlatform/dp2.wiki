@@ -7,4 +7,5 @@
 * 配置
   * [dp2OPAC webui.xml 配置指南](dp2OPAC-webui.xml-配置指南)
 
-
+* 安全策略
+  * [[读者记录密码安全策略]]
