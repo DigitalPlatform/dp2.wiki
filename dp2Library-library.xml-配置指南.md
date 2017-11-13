@@ -1,0 +1,12 @@
+dp2Library 数据目录中的 library.xml 配置文件，负责配置 dp2Library 模块的各种参数。下面介绍如何进行配置。
+
+如无特别说明，下面示范代码均为片段代码，处在 library.xml 整个 XML 结构的根元素下方。
+
+# circulation 元素 -- 流通配置
+
+```
+    <circulation acceptBlankRoomName="true" patronAdditionalFroms="证号,姓名" verifyBookType="true" verifyReaderType="true" maxItemHistoryItems="10" patronAdditionalFields="add1,add2" patronReplicationFields="add1,add2" verifyBarcode="false" notifyTypes="mq" verifyRegisterNoDup="yes" />
+```
+
+## verifyRegisterNoDup (circulation/@verifyRegisterNoDup)
+verifyRegisterNoDup 属性定义了在创建和修改册记录的时候，验证册记录的时候，是否要检查登录号的重复情况。默认值为 "yes"，表示要检查登录号的重复情况。图书馆业务规范中，要求一个图书馆内的所有图书和期刊的登录号互相不能发生重复。
