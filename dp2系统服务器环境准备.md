@@ -34,7 +34,9 @@
 * 1)下载最新版本
 * 2）安装到D盘
 * 3）mongodb限制只有本机访问，同时防火墙入站规则加禁用mongodb的TCP访问端口27017。
-## 6 通过dp2installer设置mongodb
-下载dp2installer安装实用工具http://dp2003.com/dp2portal/view.aspx?link=opensource.xml
+## 6 通过dp2Installer设置MongoDB
+通过dp2Installer安装实用工具设置MongoDB参数。
+
+dp2Intaller下载地址：http://dp2003.com/dp2portal/view.aspx?link=opensource.xml
 
 `也可以在这一环节，启用MSMQ，但有可时会报错，所以还是建议在第2步安装IIS时，同时把MSMQ消息队列安装上。`
