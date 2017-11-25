@@ -5,7 +5,7 @@
 * 3）启用防火墙
 * 4）打开ping功能
 ## 2 安装IIS，且启用MSMQ组件
-* 需要在IIS服务器上装dp2OPAC系统。
+* 后面需要在IIS服务器上装dp2OPAC系统。
 * MSMQ消息队列用于dp2系统给微信公众号传递业务消息。
 ## 3 安装Microsoft .NET Framework
 目前最新版本4.6.2下载地址https://www.microsoft.com/zh-cn/download/details.aspx?id=53323
