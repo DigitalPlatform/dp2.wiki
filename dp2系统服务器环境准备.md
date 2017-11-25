@@ -33,7 +33,7 @@
 注意事项：
 * 1)下载最新版本
 * 2）安装到D盘
-* 3）mongodb限制只有本机访问，同时防火墙入站规则加禁用mongodb的TCP访问端口27017。
+* 3）mongodb设置仅允许本机访问，同时防火墙入站规则加禁用mongodb的TCP访问端口27017。
 ## 6 通过dp2Installer设置MongoDB
 通过dp2Installer安装实用工具设置MongoDB参数。
 
