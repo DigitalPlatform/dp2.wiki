@@ -13,7 +13,7 @@
 `先装英文版，再装中文版，安装完.Net4.6.2后，会要求重启系统。`
 
 ## 4 安装底层数据库软件
-支持MS SQL Server、Oracle、MySQL、SQLite等数据库底层，我们比较常用 MySQL。MySQL安装过程请参考“MySQL安装步骤.doc”
+dp2系统支持MS SQL Server、Oracle、MySQL、SQLite等数据库底层，我们比较常用 MySQL。MySQL安装过程请参考“MySQL安装步骤.doc”
 
 注意事项：
 * 1）下载最新版本
