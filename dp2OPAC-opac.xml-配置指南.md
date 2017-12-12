@@ -5,7 +5,6 @@ dp2OPAC 数据目录中的 opac.xml 配置文件，负责 dp2OPAC 的各种参�
 # virtualDatabases 元素 -- 虚拟数据库和数据库配置
 
 是 dp2OPAC 启动时候自动从 dp2Library 中用
-
 ```
 channel.GetSystemParameter(
                         null,
@@ -14,6 +13,44 @@ channel.GetSystemParameter(
                         out strXml,
                         out strError);
 ```
+获得的。
 
+# biblioDbGroup 元素 -- 书目库配置
+
+是 dp2OPAC 启动时候自动从 dp2Library 中用
+```
+                        channel.GetSystemParameter(
+                        null,
+                        "system",
+                        "biblioDbGroup",
+                        out strXml,
+                        out strError);
+```
+获得的。
+
+# readerDbGroup 元素 -- 读者库配置
+
+是 dp2OPAC 启动时候自动从 dp2Library 中用
+```
+                            channel.GetSystemParameter(
+                            null,
+                            "system",
+                            "readerDbGroup",
+                            out strXml,
+                            out strError);
+```
+获得的。
+
+# browseFormats 元素 -- 浏览格式定义
+
+是 dp2OPAC 启动时候自动从 dp2Library 中用
+```
+                        channel.GetSystemParameter(
+                        null,
+                        "opac",
+                        "browseformats",
+                        out strXml,
+                        out strError);
+```
 获得的。
 
