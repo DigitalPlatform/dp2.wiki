@@ -54,3 +54,15 @@ channel.GetSystemParameter(
 ```
 获得的。
 
+# arrived 元素 -- 预约到书定义
+
+是 dp2OPAC 启动时候自动从 dp2Library 中用
+```
+                        channel.GetSystemParameter(
+                        null,
+                        "system",
+                        "arrived",
+                        out strXml,
+                        out strError);
+```
+获得的。
