@@ -1,4 +1,8 @@
-# virtualDatabases
+dp2OPAC 数据目录中的 opac.xml 配置文件，负责 dp2OPAC 的各种参数。下面介绍如何进行配置。
+
+如无特别说明，下面示范代码均为片段代码，处在 opac.xml 整个 XML 结构的根元素下方。
+
+# virtualDatabases 元素 -- 虚拟数据库和数据库配置
 
 是 dp2OPAC 启动时候自动从 dp2Library 中用
 
