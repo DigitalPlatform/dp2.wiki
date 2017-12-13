@@ -66,3 +66,10 @@ channel.GetSystemParameter(
                         out strError);
 ```
 获得的。
+
+# databaseFilter 元素 -- 数据库过滤定义
+
+```
+<databaseFilter hide="中文图书,联合目录" />
+```
+
