@@ -73,3 +73,9 @@ channel.GetSystemParameter(
 <databaseFilter hide="中文图书,联合目录" />
 ```
 
+## hide 属性 (databaseFilter/@hide)
+databaseFilter 元素的 hide 属性定义需要隐藏的数据库名字列表。缺省值为空，表示不会隐藏任何数据库。
+这里的数据库名字，用任何语种的都可以，软件会和 virtualDatabases下的 caption 元素进行匹配识别。
+
+数据库名隐藏以后，在 dp2OPAC 的书目检索页面的数据库名列表中就不会出现了。
+注：隐藏数据库名不能通过手动修改 virtualDatabases 元素及下级元素定义来实现，因为 virtualDatabases 元素在 dp2OPAC 每次重新启动的时候会自动从 dp2library 获得最新信息刷新覆盖。
