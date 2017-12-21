@@ -9,7 +9,6 @@
   * [dp2Library library.xml 配置指南](dp2Library-library.xml-配置指南)
   * [dp2OPAC opac.xml 配置指南](dp2OPAC-opac.xml-配置指南)
   * [dp2OPAC webui.xml 配置指南](dp2OPAC-webui.xml-配置指南)
-
   * [dp2OPAC 中如何定制静态检索页面](dp2OPAC-中如何定制静态检索页面)
 
 * 安全策略
