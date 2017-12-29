@@ -18,7 +18,7 @@ dp2系统支持MS SQL Server、Oracle、MySQL、SQLite等数据库底层，我�
 MySQL下载地址：`http://dev.mysql.com/downloads`
 注意事项：
 * 1）下载最新版本
-* 2）MySQL数据目录一般安装到D盘，系统目录酌情考虑c盘或d盘。
+* 2）MySQL数据目录一般安装到D盘，系统目录酌情考虑c盘或d盘。（如果系统只有一个盘符，则不用考虑此步骤）
 * 3）设置密码永久有效。
 * 4）为了加强安全性，建议安装时仅选择命名管道方式访问，不启用TCP方式
 
