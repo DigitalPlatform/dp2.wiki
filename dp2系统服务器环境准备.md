@@ -15,7 +15,8 @@
 ## 4 安装底层数据库软件
 dp2系统支持MS SQL Server、Oracle、MySQL、SQLite等数据库底层，我们比较常用 MySQL。MySQL安装过程请参考“MySQL安装步骤.doc”
 
-MySQL下载地址：`http://dev.mysql.com/downloads`
+MySQL下载地址：http://dev.mysql.com/downloads
+
 注意事项：
 * 1）下载最新版本
 * 2）MySQL数据目录一般安装到D盘，系统目录酌情考虑c盘或d盘。（如果系统只有一个盘符，则不用考虑此步骤）
