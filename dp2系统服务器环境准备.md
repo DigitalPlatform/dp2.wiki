@@ -31,6 +31,8 @@ MySQL下载地址：`http://dev.mysql.com/downloads`
 ## 5 安装MongoDB数据库
 请参考“MongoDB安装步骤.doc”
 
+MongoDB下载地址：https://www.mongodb.com/download-center?jmp=nav#community
+
 注意事项：
 * 1）下载最新版本
 * 2）安装到D盘
