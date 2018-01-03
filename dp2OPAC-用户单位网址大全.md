@@ -17,7 +17,7 @@
 
 [天津市河西区教育中心](http://211.159.153.239/tjhxec/)
 
-[广西基督教协会](http://211.159.153.239/cedartrees/?library=%e5%b9%bf%e8%a5%bf%e5%9f%ba%e7%9d%a3%e6%95%99%e5%8d%8f%e4%bc%9a)
+[广西基督教协会](http://211.159.153.239/cedartrees/?library=%u5e7f%u897f%u57fa%u7763%u6559%u534f%u4f1a)
 
 [江苏省青年管理干部学院](http://211.159.153.239/jsqgy/)
 
