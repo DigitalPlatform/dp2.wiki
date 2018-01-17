@@ -11,7 +11,8 @@ dp2Library 数据目录中的 library.xml 配置文件，负责配置 dp2Library
 ## globalAddRights (login/@globalAddRights)
 globalAddRights 属性定义了在 Login() API 返回前，dp2library 服务器主动给 strRights 参数添加的权限。常用于迫使内务前端检查病毒：`globalAddRights="clientscanvirus"`。
 
-checkClientVersion (login/@checkClientVersion)
+## checkClientVersion (login/@checkClientVersion)
+checkClientVersion 属性定义 dp2library 在 Login() API 阶段是否检查请求中携带的版本号信息。缺省为 "false"。注：对 "reader" "public" "opac" 这几个特殊账户不进行此项检查。
 
 # circulation 元素 -- 流通配置
 
