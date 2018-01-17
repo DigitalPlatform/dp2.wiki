@@ -2,6 +2,17 @@ dp2Library 数据目录中的 library.xml 配置文件，负责配置 dp2Library
 
 如无特别说明，下面示范代码均为片段代码，处在 library.xml 整个 XML 结构的根元素下方。
 
+# login 元素 -- 登录配置
+
+```
+<login globalAddRights="clientscanvirus" checkClientVersion="true"/>
+```
+
+## globalAddRights (login/@globalAddRights)
+globalAddRights 属性定义了在 Login() API 返回前，dp2library 服务器主动给 strRights 参数添加的权限。常用于迫使内务前端检查病毒：`globalAddRights="clientscanvirus"`。
+
+checkClientVersion (login/@checkClientVersion)
+
 # circulation 元素 -- 流通配置
 
 ```
