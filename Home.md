@@ -10,6 +10,7 @@
   * [dp2OPAC opac.xml 配置指南](dp2OPAC-opac.xml-配置指南)
   * [dp2OPAC webui.xml 配置指南](dp2OPAC-webui.xml-配置指南)
   * [dp2OPAC 中如何定制静态检索页面](dp2OPAC-中如何定制静态检索页面)
+  * [dp2Circulation 书目查询窗](内务-书目查询-窗口)
   * [dp2Circulation 打印装订单窗](内务-打印装订单-窗口)
 
 * 安全策略
