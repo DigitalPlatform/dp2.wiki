@@ -13,6 +13,9 @@
   * [dp2Circulation 书目查询窗](内务-书目查询-窗口)
   * [dp2Circulation 打印装订单窗](内务-打印装订单-窗口)
 
+* API
+  * [dp2Library API 大全](dp2Library-API-大全)
+
 * 安全策略
   * [[读者记录密码安全策略]]
 
