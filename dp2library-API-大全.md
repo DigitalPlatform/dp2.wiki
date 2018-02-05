@@ -112,11 +112,11 @@ out strError);
 
                 if (Global.IsGlobalUser(strLibraryCodeList) == false)
                 {
-                    if (StringUtil.IsInList(strLibraryCode, strLibraryCodeList) == false)
+                    if (StringUtil.IsInList(strLibraryCode, strLibraryCodeList) == false)  // 检测 strLibraryCode 内容是否包含在 strLibraCodeList 的内容列表字符串中
                         continue;
                 }
 
-                string strDbName = DomUtil.GetAttr(node, "name");
+                string strDbName = node.GetAttribute("name");
                 readerdbnames.Add(strDbName);
             }
 ```
