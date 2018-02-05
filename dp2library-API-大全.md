@@ -120,3 +120,4 @@ out strError);
                 readerdbnames.Add(strDbName);
             }
 ```
+除了用这里介绍的办法，去获得一个一个的读者库名，以外，还有一个方法就是在 SearchReader() API 的读者库名参数那里使用 “<全部>”。
