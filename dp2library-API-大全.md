@@ -68,3 +68,55 @@ out strError);
 </root>
 ```
 可以看出，检索命中的结果如用上述格式返回，一个记录一共包含 3 列，分别是 指纹时间戳，证条码号，指纹数据。
+
+### 如何获得当前用户可以操作的读者库名？
+
+上面代码示范了如何根据一个读者库名，去获得这个读者库中的全部指纹信息。那如何获得当前用户可以操作的读者库名呢？
+
+下面代码示范了，用 GetSystemParameter() API 去获得读者库定义 XML。
+```
+            string strValue = "";
+            long lRet = Channel.GetSystemParameter(stop,
+    "system",
+    "readerDbGroup",
+    out strValue,
+    out strError);
+            if (lRet == -1)
+                return -1;
+```
+所返回的 XML 内容在 strValue 中。注意这是一个不完整的 XML 片段，可以用下面代码装入一个 XmlDocument 对象：
+```
+            XmlDocument dom = new XmlDocument();
+            dom.LoadXml("<root />");
+
+            try
+            {
+                dom.DocumentElement.InnerXml = strValue;
+            }
+            catch (Exception ex)
+            {
+                strError = "category=system,name=readerDbGroup所返回的XML片段在装入InnerXml时出错: " + ex.Message;
+                return -1;
+            }
+```
+然后解析这个 XML 结构，把每个 database 元素的 name 属性提取出来，就是 dp2library 全部读者库名。但需要注意的是，当前用户不一定对每个读者库都有操作权限。需要同时提取出 database 元素的 libraryCode 属性，然后和最开始调用 Login() API 时候返回的 strLibraryCode (即单当前用户所在的分馆列表，逗号分隔的字符串)进行对比，过滤掉当前用户不能操作的那些分馆代码的 database 元素(及其 name 属性)。
+
+可参考以下代码：
+```
+            string strLibraryCodeList = this.Channel.LibraryCodeList;   // 从 Login() API 获得的当前用户管辖的馆代码列表
+
+            XmlNodeList nodes = dom.DocumentElement.SelectNodes("database");
+            foreach (XmlElement node in nodes)
+            {
+                string strLibraryCode = node.GetAttribute("libraryCode");
+
+                if (Global.IsGlobalUser(strLibraryCodeList) == false)
+                {
+                    if (StringUtil.IsInList(strLibraryCode, strLibraryCodeList) == false)
+                        continue;
+                }
+
+                string strDbName = DomUtil.GetAttr(node, "name");
+                readerdbnames.Add(strDbName);
+            }
+```
