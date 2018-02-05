@@ -50,3 +50,21 @@ out strError);
                         break;
                 }
 ```
+这是一个循环，每次 API 调用获取若干记录，直到结果集中的记录全部获取完。
+
+读者库的 browse_fingerprint 配置文件内容列在这里，便于参考：
+```
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <col title="指纹时间戳">
+    <xpath>*/fingerprint/@timestamp</xpath>
+  </col>
+  <col title="证条码号">
+    <xpath>*/barcode</xpath>
+  </col>
+  <col title="指纹数据">
+    <xpath>*/fingerprint</xpath>
+  </col>
+</root>
+```
+可以看出，检索命中的结果如用上述格式返回，一个记录一共包含 3 列，分别是 指纹时间戳，证条码号，指纹数据。
