@@ -7,7 +7,7 @@
 先用 API SearchReader() 进行检索，获得一个结果集
 ```
                 long lRet = Channel.SearchReader(stop,
-strReaderDbName,  // 读者库名
+strReaderDbName,  // 读者库名。可以是单个的读者库名，也可以是多个读者库名(逗号间隔)
 "",             // 检索词
 -1,             // 最大命中数
 "指纹时间戳",    // 检索途径名称
