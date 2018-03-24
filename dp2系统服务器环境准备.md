@@ -1,0 +1,48 @@
+# dp2系统服务器环境准备
+## 1 操作系统
+* 1）操作系统安装为Windows Server 2008 R2（64位）或以上版本，建议安装Windows Server 2012标准版（或数据中心版）；`如果是本机测试使用，操作系统最低要求为Win7（64位）。
+（培训练习的计算机要求：win7以上操作系统，64位）
+* 2）安装所有的Windows更新补丁包，可选更新也装上。
+* 3）启用防火墙
+* 4）打开ping功能（培训练习的计算机 略过此步骤）
+## 2 启用IIS
+* 由于要在IIS服务器上部署dp2OPAC系统，所以提前要把IIS组件启用。
+
+## 3 启用MSMQ组件
+* MSMQ消息队列用于dp2系统给微信公众号传递业务消息。
+## 4 安装Microsoft .NET Framework
+目前最新版本4.6.2下载地址https://www.microsoft.com/zh-cn/download/details.aspx?id=53323
+
+`先装英文版，再装中文版，安装完.Net4.6.2后，会要求重启系统。`
+
+## 4 安装底层数据库软件
+dp2系统支持MS SQL Server、Oracle、MySQL、SQLite等数据库底层，我们比较常用 MySQL。MySQL安装过程请参考“MySQL安装步骤.doc”
+
+MySQL下载地址：http://dev.mysql.com/downloads
+
+注意事项：
+* 1）下载最新版本
+* 2）MySQL数据目录一般安装到D盘，系统目录酌情考虑c盘或d盘。（如果系统只有一个盘符，则不用考虑此步骤）
+* 3）为了加强安全性，建议安装时仅选择命名管道方式访问，不启用TCP方式
+
+`后面安装dp2kernel时，访问仅启用命名管道方式MySQL对应的连接字符串`
+`127.0.0.1;pipe=MYSQL;protocol=NamedPipe`
+
+如果启用了TCP/IP选项，注意设置后面4），5）两项，使MySQL仅允许本机访问，加强安全性。
+* 4）安装中不选Open Fire Wall port，这样也能阻止外来的 TCP/IP 访问。如果安装中选择了，后期在防火墙出站规则中删除。
+* 5）给防火墙加了一个入站规则，禁止 TCP 3306 端口入站。
+## 5 安装MongoDB数据库
+请参考“MongoDB安装步骤.doc”
+
+MongoDB下载地址：https://www.mongodb.com/download-center?jmp=nav#community
+
+注意事项：
+* 1）下载最新版本
+* 2）注意安装到空间大的磁盘，比如D盘
+* 3）mongodb限制只有本机访问。
+* 4）防火墙入站规则加禁用mongodb的TCP访问端口27017。
+* 5）通过dp2installer设置mongodb
+dp2installer安装实用工具下载地址
+http://dp2003.com/dp2portal/view.aspx?link=opensource.xml
+
+安装好dp2Installer之后，点击菜单“dp2library/工具/安装MongoDB” 来配置MongoDb.
