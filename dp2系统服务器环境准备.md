@@ -15,7 +15,7 @@
 
 `先装英文版，再装中文版，安装完.Net4.6.2后，会要求重启系统。`
 
-## 4 安装底层数据库软件
+## 5 安装底层数据库软件
 dp2系统支持MS SQL Server、Oracle、MySQL、SQLite等数据库底层，我们比较常用 MySQL。MySQL安装过程请参考“MySQL安装步骤.doc”
 
 MySQL下载地址：http://dev.mysql.com/downloads
@@ -31,7 +31,7 @@ MySQL下载地址：http://dev.mysql.com/downloads
 如果启用了TCP/IP选项，注意设置后面4），5）两项，使MySQL仅允许本机访问，加强安全性。
 * 4）安装中不选Open Fire Wall port，这样也能阻止外来的 TCP/IP 访问。如果安装中选择了，后期在防火墙出站规则中删除。
 * 5）给防火墙加了一个入站规则，禁止 TCP 3306 端口入站。
-## 5 安装MongoDB数据库
+## 6 安装MongoDB数据库
 MongoDB数据库主要用于存储访问日志，访问计数，出纳历史，书目摘要等。
 MongoDB下载地址：https://www.mongodb.com/download-center?jmp=nav#community
 详细安装步骤请参考“MongoDB安装步骤.doc”
