@@ -1,4 +1,4 @@
-## 如何通过dp2Installer升级dp2三个服务器模块（dp2Kernel,dp2Library,dp2OPAC）？
+
 
 在服务器上启动dp2Installer，如果有dp2Installer新版本，会出现更新提示，点“确定”升级dp2Installer，然后dp2Installer负责服务器模块的升级。
 
