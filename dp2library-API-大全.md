@@ -41,7 +41,7 @@
 
 先用 API SearchBiblio() 进行检索，获得一个结果集
 ```
-                long lRet = Channel.SearchReader(stop,
+                long lRet = Channel.SearchBiblio(stop,
 strBiblioDbName,  // 书目库名。可以是单个的书目库名，也可以是多个书目库名(逗号间隔)。还可以用 "<all>" 表示全部书目库
 "中国",             // 检索词
 -1,             // 最大命中数。-1 表示不做限制
@@ -56,6 +56,24 @@ out strError);
 若返回 -1 表示检索过程出错。若返回 0 则表示没有任何命中结果。返回其他值表示命中记录条数。SearchBiblio() API 并不能直接获得命中的记录信息，只能通过函数返回值得知命中的记录条数。命中结果被放入指定的结果集。要获得结果集内的记录，需要调用 API GetSearchResult() (一次或多次)获得结果集中的命中记录。参见本文中关于 GetSearchResult() 的介绍。
 
 参数“检索词的统一名称”，可以在书目库的 keys 配置文件中查到。也可以在内务前端的书目查询窗的“检索途径”下拉列表中看到，是这个列表每行右端的那个英文名称。注意不是列表左端的汉字名称。
+
+这里是 keys 配置文件的一个片段：
+```
+......
+  <table name="title" id="2" type="title">
+    <convert>
+      <string style="upper,stopword,simplify" stopwordTable="title" />
+    </convert>
+    <convertquery>
+      <string style="upper,stopword,simplify" stopwordTable="title" />
+    </convertquery>
+    <caption lang="zh-CN">题名</caption>
+    <caption lang="en">Title</caption>
+  </table>
+......
+```
+
+注意其中 table 元素的 type 属性值 "title" 就是题名这个检索途径的统一名称。统一的意思是，无论是中文图书库(UNIMARC格式)，还是英文图书库(MARC21格式)，题名都可以用 "title" 来指称，对于针对统一类型检索点的跨库检索的来说，使用统一检索点名称非常必要。keys 配置文件中的所有 table 元素的 type 属性值就组成了全部检索点的统一名称集合。
 
 ## SearchReader() -- 检索读者库
 
