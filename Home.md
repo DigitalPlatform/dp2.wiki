@@ -16,6 +16,7 @@
 
 * API
   * [dp2Library API 大全](dp2Library-API-大全)
+  * [[dp2library通道管理]]
 
 * 安全策略
   * [[读者记录密码安全策略]]
