@@ -1,6 +1,61 @@
+## GetSearchResult() -- 获得结果集内的记录
+
+然后用 API GetSearchResult() 获得结果集中的命中记录。
+
+```
+                long lHitCount = lRet;
+
+                long lStart = 0;
+                long lCount = lHitCount;
+                DigitalPlatform.LibraryClient.localhost.Record[] searchresults = null;
+
+                for (; ; )
+                {
+                    lRet = Channel.GetSearchResult(
+                        stop,
+                        "default",   // 结果集名
+                        lStart,         // 起点偏移
+                        lCount,         // 本次希望获取的记录条数
+                        "id,cols",      // 格式。此例希望获取的格式为：第一列记录路径(包含 ID)，其余的列是浏览列(由数据库的 browse 配置文件定义)
+                        "zh",
+                        out searchresults,
+                        out strError);
+                    if (lRet == -1 || lRet == 0)
+                        return -1;
+
+                    // 此时 searchresults 数组里面就是返回的命中记录。处理它们。
+
+                    lStart += searchresults.Length;
+                    lCount -= searchresults.Length;
+                    if (lStart >= lHitCount || lCount <= 0)
+                        break;
+                }
+```
+这是一个循环，每次 API 调用获取若干记录，直到结果集中的记录全部获取完。
+
+如果希望获取到每条记录的 XML 内容，可以在格式参数中包含 "xml"。例如 "id,cols,xml"。希望获得时间戳，可以在格式参数中包含 "timestamp"。
 
 ## SearchReader() -- 检索读者库
 
+### 检索书目库
+
+先用 API SearchBiblio() 进行检索，获得一个结果集
+```
+                long lRet = Channel.SearchReader(stop,
+strBiblioDbName,  // 读者库名。可以是单个的书目库名，也可以是多个书目库名(逗号间隔)
+"",             // 检索词
+-1,             // 最大命中数
+"recid",    // 检索途径的统一名称
+"left",         // 匹配方式
+"zh",           // 语种
+"default",   // 结果集名
+"", // strSearchStyle
+"", // strOutputStyle
+out strError);
+```
+若返回 -1 表示检索过程出错。若返回 0 则表示没有任何命中结果。返回其他值表示命中记录条数。
+
+然后用 API GetSearchResult() 获得结果集中的命中记录。参见本文中关于 GetSearchResult() 的介绍。
 
 ### 检索和获得读者指纹信息
 
