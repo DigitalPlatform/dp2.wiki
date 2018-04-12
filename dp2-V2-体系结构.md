@@ -11,6 +11,13 @@
     * dp2内务安装
     * dp2内务访问服务器
 
+## dp2当前版本
+* dp2 ：数字平台第二代图书馆集成系统，目前版本是2.0，简称dp2 V2。dp=Digital Platform
+* 早之前是dp2 V1版本。
+* DT1000/1500（丹诚软件产品）和 dp2 V1都可以方便地升级到dp2 V2，有专门的升级工具。
+* 从2015/5/7起dp2采用开源模式持续更新，代码放在github平台，开源协议是Apache License 2.0。
+
+
 系统基于微软 .NET Framework平台，支持Windows 64位操作系统，并针对Windows 7环境进行了专门优化；
 
 支持MS SQL Server、Oracle、MySQL、SQLite等数据库底层；
