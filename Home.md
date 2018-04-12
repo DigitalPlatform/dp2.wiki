@@ -41,7 +41,7 @@
   * [内务前端安装](dp2图书馆集成系统-V2—内务前端安装)
   * [[图书馆应用服务器的初步配置]]
   * [[图书馆排架体系]]
-  * [dp2服务器模块升级](通过dp2Installer升级dp2三个服务器模块(dp2Kernel,dp2Library,dp2OPAC)
+  * [dp2服务器模块升级](通过dp2Installer升级dp2三个服务器模块(dp2Kernel,dp2Library,dp2OPAC))
   * [[dp2内务升级方式]]
   * [[dp2通道管理]]
   
