@@ -4,6 +4,6 @@
 
 ![hanzhi1](http://dp2003.com/img/hanzhi1.png)
 
-
+### 转义工具：
 http://dp2003.com/dp2bbs/urlencode.aspx
 这个小工具界面可以用来做 UrlEncode。不过它有个问题是，它会把全部字符串做转换，不会避开 http 等不需要转换的部分。后面我们可以考虑一个专门转义 URL 的小工具
