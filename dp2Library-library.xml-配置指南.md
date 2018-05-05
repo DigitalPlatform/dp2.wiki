@@ -22,3 +22,23 @@ checkClientVersion 属性定义 dp2library 在 Login() API 阶段是否检查请
 
 ## verifyRegisterNoDup (circulation/@verifyRegisterNoDup)
 verifyRegisterNoDup 属性定义了在创建和修改册记录的时候，验证册记录的时候，是否要检查登录号的重复情况。默认值为 "yes"，表示要检查登录号的重复情况。图书馆业务规范中，要求一个图书馆内的所有图书和期刊的登录号互相不能发生重复。
+
+
+# valueTables 元素 -- 值列表配置
+
+```
+<valueTables>
+    <table name="readerType">本科生,研究生,博士生,教授,职工</table>
+    <table name="orderSeller" dbname="">新华文轩,中国邮政,中图公司</table>
+    <table name="orderSource" dbname="">财政拨款,本馆经费</table>
+    <table name="orderState" dbname="">已订购,已验收</table>
+    <table name="orderClass" dbname="">社科,自科</table>
+    <library code="海淀分馆" >
+        <table name="readerType">市民,儿童,领导</table>
+        <table name="orderSeller" dbname="">人天公司,中国邮政,中图公司</table>
+        <table name="orderSource" dbname="">财政拨款,自筹经费</table>
+        <table name="orderState" dbname="">已订购,已验收</table>
+        <table name="orderClass" dbname="">社科,自科</table>
+    </library>
+</valueTables>
+```
