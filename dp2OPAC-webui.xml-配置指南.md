@@ -45,4 +45,16 @@ style 属性定义了这个分馆的特殊样式目录。比如 `style='海淀�
 
 例如我们希望为一个分馆设定专用的页面左上角 logo 图像，可以在这个目录中创建一个 title_logo.gif 文件。(注: logoText 属性定义的 logo 图像底部文字，是 dp2OPAC 在默认的 title_log.gif 文件基础上动态渲染出来的图像)
 
+# login 元素 -- 登录界面配置
+```
+    <loginControl resetPassword="true" allowBlankPassword="false" />
 
+```
+
+### resetPassword 属性 (loginControl/@resetPassword)
+
+是否在登录界面上出现“找回密码”锚点。缺省为 "false"。注：需要和短信接口配合使用，否则仅出现了锚点是无法使用这个功能的。
+
+### allowBlankPassword 属性 (loginControl/@allowBlankPassword)
+
+是否允许读者使用空密码登录？缺省为 "true"。
