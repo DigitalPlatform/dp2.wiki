@@ -22,6 +22,7 @@
   * [[读者记录密码安全策略]]
 
 * 实用知识
+  * [如何将一个函数库以 nuget 包发布](如何将一个函数库以-nuget-包发布)
   * [.gitignore 文件修改后如何兑现其效果](.gitignore-文件修改后如何兑现其效果)
   * [GitHub Wiki 页面写作小知识](GitHub-Wiki-页面写作小知识)
   * [[何时写Wiki何时写Issue]]
