@@ -16,3 +16,10 @@ v3:[http://dp2003.com/dp2LibraryXE/v3/](http://dp2003.com/dp2LibraryXE/v3/)
 v2:[http://dp2003.com/dp2Circulation/v2/](http://dp2003.com/dp2Circulation/v2/)
 
 v3:[http://dp2003.com/dp2Circulation/v3/](http://dp2003.com/dp2Circulation/v3/)
+
+
+## dp2catalog
+
+v2:[http://dp2003.com/dp2Catalog/V2/](http://dp2003.com/dp2Catalog/V2/)
+
+v3:[http://dp2003.com/dp2Catalog/V3/](http://dp2003.com/dp2Catalog/V3/)
