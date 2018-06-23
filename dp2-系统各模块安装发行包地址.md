@@ -46,3 +46,15 @@ v3:[http://dp2003.com/dp2rms/v3/](http://dp2003.com/dp2rms/v3/)
 v2:[http://dp2003.com/UpgradeDt1000ToDp2/V2/](http://dp2003.com/UpgradeDt1000ToDp2/V2/)
 
 v3:[http://dp2003.com/UpgradeDt1000ToDp2/V3/](http://dp2003.com/UpgradeDt1000ToDp2/V3/)
+
+## zkfingerprint
+
+v2:[http://dp2003.com/zkfingerprint/v2/](http://dp2003.com/zkfingerprint/v2/)
+
+v3:[http://dp2003.com/zkfingerprint/v3/](http://dp2003.com/zkfingerprint/v3/)
+
+## stackroomeditor
+
+v2:[http://dp2003.com/stackroomeditor/](http://dp2003.com/stackroomeditor/)
+
+v3:[http://dp2003.com/stackroomeditor/v3/](http://dp2003.com/stackroomeditor/v3/)
