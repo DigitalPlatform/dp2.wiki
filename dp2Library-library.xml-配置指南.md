@@ -53,7 +53,7 @@ itemAdditionalFroms 属性定义了借书和还书时候可以使用的附加册
 # unique 元素 -- 定义数据库查重空间
 ```
 <unique>
-<space dbnames="中文图书,中文期刊,西文图书,西文期刊" />
+  <space dbnames="中文图书,中文期刊,西文图书,西文期刊" />
 </unique>
 ```
 配置数据库中的记录不允许重复。`dbnames`属性的值为数据库名称，多个数据库名以逗号分隔。
