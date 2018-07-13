@@ -17,3 +17,39 @@ MarcQuery 脚本使用方法
 4) 脚本文件执行过程中，根据脚本功能不同，有可能会修改了您所选择的书目记录，也有可能会在浏览列表中改变一些行的背景色表示选定了这些记录。脚本执行完以后，根据具体功能需要可能还要进行一些后续操作。
 
 注：内务和编目所用的 .cs 脚本文件，其中有些 using 语句会略有不同。其他大部分代码都是相似的。
+
+## MarcQuery 脚本案例
+
+### 筛选出含有汉字的书目记录
+
+(dp2Catalog 适用)
+```
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.Windows.Forms;
+using System.IO;
+using System.Text;
+using System.Xml;
+
+using dp2Catalog;
+
+using DigitalPlatform.Marc;
+using DigitalPlatform.Xml;
+using DigitalPlatform.Script;
+
+using DigitalPlatform.Text;
+
+public class MyMarcQueryHost : MarcQueryHost
+{
+	public override void OnRecord(object sender, StatisEventArgs e)
+	{
+		ListViewItem item = (ListViewItem) this.UiItem;
+
+		if (StringUtil.ContainHanzi(this.MarcRecord.Text))
+			item.Selected = true;
+		else
+			item.Selected = false;
+	}
+}
+```
