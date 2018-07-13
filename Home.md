@@ -18,6 +18,9 @@
   * [dp2Circulation 打印订单窗](内务-打印订单-窗口)
   * [dp2Circulation 打印装订单窗](内务-打印装订单-窗口)
 
+* 应用
+  * [MarcQuery 脚本使用方法](MarcQuery-脚本使用方法)
+
 * API
   * [dp2Library API 大全](dp2Library-API-大全)
   * [[dp2library通道管理]]
