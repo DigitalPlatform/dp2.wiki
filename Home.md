@@ -39,7 +39,7 @@
   * [dp2 系统应用视频集锦](dp2-系统视频)
 
 * 文档
-
+   * [单机版服务器的安装](https://github.com/DigitalPlatform/dp2/wiki/%E6%96%87%E6%A1%A3-%E5%8D%95%E6%9C%BA%E7%89%88%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%9A%84%E5%AE%89%E8%A3%85)
 
 * 服务信息
   * [dp2OPAC 用户单位网址大全](dp2OPAC-用户单位网址大全)
