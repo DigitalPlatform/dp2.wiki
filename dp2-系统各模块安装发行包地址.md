@@ -61,6 +61,6 @@ v3:[http://dp2003.com/stackroomeditor/v3/publish.htm](http://dp2003.com/stackroo
 
 ## GcatLite
 
-v2:[(http://dp2003.com/gcatlite/v2/publish.htm)]
+v2:[[http://dp2003.com/gcatlite/v2/publish.htm]]
 
-v3:[(http://dp2003.com/gcatlite/v3/publish.htm)]
+v3:[[http://dp2003.com/gcatlite/v3/publish.htm]]
