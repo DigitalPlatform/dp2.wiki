@@ -8,7 +8,7 @@ Downloading: application manifest. 104K of 104K downloaded.
 dp2circulation 已经成功更新。重启可立即使用新版本。
 ```
 
-2）下载完成，退出dp2内务，再重新启动dp2内务，系统会自动更新为最新版本了。
+2）下载完成，退出dp2内务，再重新启动dp2内务，系统会自动更新为最新版本。
 
 3）如果要查看dp2内务版本号，点击菜单 帮助/关于 打开关于窗口查看。例如
 ```
