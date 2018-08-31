@@ -45,9 +45,9 @@
   * dp2内务
 
      * [[如何利用读者窗新建，修改读者信息]]
-     * [如何使用读者查询窗查询读者信息](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E8%AF%BB%E8%80%85%E6%9F%A5%E8%AF%A2%E7%AA%97%E6%9F%A5%E8%AF%A2%E8%AF%BB%E8%80%85%E4%BF%A1%E6%81%AF)
-     * [如何利用读者查询窗导出读者记录到excel档](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E5%88%A9%E7%94%A8%E8%AF%BB%E8%80%85%E6%9F%A5%E8%AF%A2%E7%AA%97%E5%AF%BC%E5%87%BA%E8%AF%BB%E8%80%85%E8%AE%B0%E5%BD%95%E5%88%B0excel%E6%A1%A3)
-     * [如何过滤并导出未还读者信息](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E8%BF%87%E6%BB%A4%E5%B9%B6%E5%AF%BC%E5%87%BA%E6%9C%AA%E8%BF%98%E8%AF%BB%E8%80%85%E4%BF%A1%E6%81%AF)
+     * [[如何使用读者查询窗查询读者信息]]
+     * [[如何利用读者查询窗导出读者记录到excel档]]
+     * [[如何过滤并导出未还读者信息]]
 
 
   * dp2OPAC公共查询系统
