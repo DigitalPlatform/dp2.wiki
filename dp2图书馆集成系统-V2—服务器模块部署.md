@@ -4,6 +4,7 @@
 
 ## 软件提供方式
 1）dp2图书馆集成系统软件主要通过http://dp2003.com 网站以ClickOnce方式提供的安装页面进行安装，dp2系统介绍主页为http://dp2003.com/dp2portal/view.aspx?link=opensource.xml
+
 2）对于封闭网络，通过绿色安装包安装。
 
 ## 模块层次关系
