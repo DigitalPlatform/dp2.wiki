@@ -32,8 +32,10 @@ MySQL下载地址：http://dev.mysql.com/downloads
 * 5）给防火墙加了一个入站规则，禁止 TCP 3306 端口入站。
 ## 6 安装MongoDB数据库
 MongoDB数据库主要用于存储访问日志，访问计数，出纳历史，书目摘要等。
-MongoDB下载地址：https://www.mongodb.com/download-center?jmp=nav#community
+MongoDB下载地址：https://www.mongodb.com/download-center?jmp=nav#community   
+
 详细安装步骤请参考 [MongoDB安装步骤.doc](http://dp2003.com/share/1.3-MongoDB%E5%AE%89%E8%A3%85%E6%AD%A5%E9%AA%A4.docx)
+
 注意事项：
 * 1）下载最新版本
 * 2）注意安装到空间大的磁盘，比如D盘
