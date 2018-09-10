@@ -2,7 +2,7 @@
 
 # 一、	概述
 ## 服务器安装环境
-详见 [新服务器环境准备](http://dp2003.com/share/1.1-%E6%96%B0%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87-%E6%9C%AC%E5%9C%B0%E6%9C%8D%E5%8A%A1%E5%99%A8.docx)
+详见 [新服务器环境准备](dp2系统服务器环境准备)
 
 ## 软件提供方式
 1）dp2图书馆集成系统软件主要通过http://dp2003.com 网站以ClickOnce方式提供的安装页面进行安装，dp2系统介绍主页为http://dp2003.com/dp2portal/view.aspx?link=opensource.xml
