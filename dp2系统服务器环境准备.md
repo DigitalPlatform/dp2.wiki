@@ -23,7 +23,7 @@ MySQL下载地址：http://dev.mysql.com/downloads
 * 1）下载最新版本
 * 2）MySQL数据目录一般安装到D盘，系统目录酌情考虑c盘或d盘。（如果系统只有一个盘符，则不用考虑此步骤）
 * 3）建议安装时选择命名管道方式访问，不启用TCP方式。
-* 4）在MYSQL8.0版本中，在配置Authentication Method中，选择 Use Legacy Authentication Method(如果不选择此项，后面安装会卡住）
+* 4）在安装MYSQL8.0版本过程中，在配置Authentication Method时，选择 Use Legacy Authentication Method(如果不选择此项，后面安装会卡住）
 
 `后面安装dp2kernel时，访问仅启用命名管道方式MySQL对应的连接字符串`
 `127.0.0.1;pipe=MYSQL;protocol=NamedPipe`
