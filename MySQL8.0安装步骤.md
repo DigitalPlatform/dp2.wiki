@@ -18,6 +18,20 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
  <img src='http://dp2003.com/img/zj/MySQL05.png' width='480px'/>
 
+ <img src='http://dp2003.com/img/zj/MySQL06.png' width='480px'/>
+
+ <img src='http://dp2003.com/img/zj/MySQL07.png' width='480px'/>
+
+ <img src='http://dp2003.com/img/zj/MySQL09.png' width='480px'/>
+
+ <img src='http://dp2003.com/img/zj/MySQL12.png' width='480px'/>
+
+ <img src='http://dp2003.com/img/zj/MySQL13.png' width='480px'/>
+
+ <img src='http://dp2003.com/img/zj/MySQL15.png' width='480px'/>
+
+ <img src='http://dp2003.com/img/zj/MySQL16.png' width='480px'/>
+
 3.配置安装目录
 
 
