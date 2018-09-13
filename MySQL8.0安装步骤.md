@@ -1,7 +1,7 @@
 
 ### MongoDB下载地址
 
-下载地址https://www.mongodb.com/download-center?jmp=nav#community 
+下载地址：  https://www.mongodb.com/download-center?jmp=nav#community 
 
 
 <img src='http://dp2003.com/img/zj/MongoDB01.png' width='480px'/>
