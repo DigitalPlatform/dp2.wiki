@@ -9,6 +9,7 @@
 ## 2 启用IIS
 * 由于要在IIS服务器上部署dp2OPAC系统，所以提前要把IIS组件启用。_(打开 控制面板/程序与功能，点击（如图）左上方的 启用或关闭windows功能_
 _，勾选下方图2的服务组件）_
+![](http://dp2003.com/img/zj/001.png)
 
 ## 3 启用MSMQ组件
 * MSMQ消息队列用于dp2系统给微信公众号传递业务消息。_（在dp2installer程序中，点击菜单下的library/工具/启动MSMQ）_
