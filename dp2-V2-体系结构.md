@@ -29,11 +29,11 @@
 * 系统模块间基于WebService接口技术进行分布，灵活性强，便于二次开发。
 * 充分利用参数配置文件和C#脚本文件来定义系统参数和特性。
 
-## dp2体系结构
+## dp2服务器体系结构
 * 第1层：底层数据库（MS SQL Server、Oracle、MySQL、SQLite等）
 * 第2层：dp2Kernel数据库内核
 * 第3层：dp2library图书馆应用服务器，以及一些dp2Kernel数据库内核的前端工具
-* 第4层：dp2Circulation内务，dp2Catalog编目，Z39.50服务器，dp2OPAC公共查询服务器
+* 第4层：dp2OPAC公共查询服务器
 
 ### 底层数据库
 * 数据库底层支持MS SQL Server、Oracle、MySQL、SQLite等；
