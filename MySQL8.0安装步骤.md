@@ -24,7 +24,7 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
  <img src='http://dp2003.com/img/zj/MySQL09.png' width='480px'/>
 
-
+ <img src='http://dp2003.com/img/zj/MySQL12.png' width='480px'/>
 
  <img src='http://dp2003.com/img/zj/MySQL13.png' width='480px'/>
 
@@ -32,11 +32,33 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
  <img src='http://dp2003.com/img/zj/MySQL16.png' width='480px'/>
 
-3.配置安装目录
 
- <img src='http://dp2003.com/img/zj/MySQL12.png' width='480px'/>
+3.配置安装目录
  
 可自行决定安装到c盘或者其他分区盘，建议装在空间较大的盘
+
+ <img src='http://dp2003.com/img/zj/MySQL17.png' width='480px'/>
+
+
+ <img src='http://dp2003.com/img/zj/MySQL18.png' width='480px'/>
+
+
+ <img src='http://dp2003.com/img/zj/MySQL19.png' width='480px'/>
+
+
+ <img src='http://dp2003.com/img/zj/MySQL20.png' width='480px'/>
+
+
+ <img src='http://dp2003.com/img/zj/MySQL21.png' width='480px'/>
+
+
+ <img src='http://dp2003.com/img/zj/MySQL22.png' width='480px'/>
+
+
+ <img src='http://dp2003.com/img/zj/MySQL23.png' width='480px'/>
+
+
+ <img src='http://dp2003.com/img/zj/MySQL24.png' width='480px'/>
 
 
 4.产品配置
