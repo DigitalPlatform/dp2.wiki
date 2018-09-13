@@ -8,13 +8,13 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
 <img src='http://dp2003.com/img/zj/02.png' width='480px'/>
 
-2．软件安装
-
  <img src='http://dp2003.com/img/zj/MySQL03.png' width='480px'/>
 
  <img src='http://dp2003.com/img/zj/MySQL04.png' width='480px'/>
 
  <img src='http://dp2003.com/img/zj/MySQL05.png' width='480px'/>
+
+2．软件安装
 
  <img src='http://dp2003.com/img/zj/MySQL06.png' width='480px'/>
 
