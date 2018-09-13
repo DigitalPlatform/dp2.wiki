@@ -6,17 +6,19 @@
 
 <img src='http://dp2003.com/img/zj/MongoDB01.png' width='480px'/>
 
-<img src='http://dp2003.com/img/zj/MongoDB02.png' width='480px'/>
-
 （系统会自动选择本机对应的版本）
 
+<img src='http://dp2003.com/img/zj/MongoDB02.png' width='480px'/>
+
+
+2.安装软件
 <img src='http://dp2003.com/img/zj/MongoDB03.png' width='480px'/>
 
 <img src='http://dp2003.com/img/zj/MongoDB04.png' width='480px'/>
 
 <img src='http://dp2003.com/img/zj/MongoDB05.png' width='480px'/>
 
-2.自定义安装在C盘或者其他盘均可，建议安装在空间较大的盘。
+自定义安装在C盘或者其他盘均可，建议安装在空间较大的盘。
 
 <img src='http://dp2003.com/img/zj/MongoDB06.png' width='480px'/>
 
