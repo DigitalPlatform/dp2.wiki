@@ -12,6 +12,7 @@
 
 
 2.安装软件
+
 <img src='http://dp2003.com/img/zj/MongoDB03.png' width='480px'/>
 
 <img src='http://dp2003.com/img/zj/MongoDB04.png' width='480px'/>
