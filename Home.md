@@ -65,7 +65,7 @@
   * [MySQL8.0安装步骤及注意事项](MySQL8.0安装步骤)
   * [服务器模块部署](dp2图书馆集成系统-V2—服务器模块部署)
   * [内务前端安装](dp2图书馆集成系统-V3—内务前端安装)
-  * [dp2服务器模块升级](通过dp2Installer升级dp2三个服务器模块(dp2Kernel, dp2Library, dp2OPAC))
+  * [dp2服务器模块升级](通过dp2Installer升级dp2三个服务器模块(dp2Kernel,dp2Library,dp2OPAC))
   * [[dp2内务如何升级]]
   * [[如何卸载dp2服务器模块]]
   * [[大备份操作说明]]
