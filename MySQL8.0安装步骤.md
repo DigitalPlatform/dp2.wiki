@@ -24,7 +24,7 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
  <img src='http://dp2003.com/img/zj/MySQL09.png' width='480px'/>
 
- <img src='http://dp2003.com/img/zj/MySQL12.png' width='480px'/>
+
 
  <img src='http://dp2003.com/img/zj/MySQL13.png' width='480px'/>
 
@@ -34,7 +34,7 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
 3.配置安装目录
 
-
+ <img src='http://dp2003.com/img/zj/MySQL12.png' width='480px'/>
  
 可自行决定安装到c盘或者其他分区盘，建议装在空间较大的盘
 
