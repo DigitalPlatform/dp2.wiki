@@ -1,5 +1,3 @@
-<img src='http://dp2003.com/img/test.png' width='480px'/>
-
 
 
 ## 1 操作系统
