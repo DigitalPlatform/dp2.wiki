@@ -14,10 +14,11 @@ http://dp2003.com/video/1.1%E5%9F%BA%E7%A1%80%E6%93%8D%E4%BD%9C-dp2%E5%86%85%E5%
 
 
 ### **安装步骤：** 
-1.	浏览器中输入安装地址http://www.dp2003.com/dp2portal/view.aspx?link=downloads.xml
-2.	在dp2图书馆集成系统分类下，找到并点击“内务 -- dp2circulation V3”链接。
-3.	在DigitalPlatform dp2内务V3安装页面点“安装”按钮。
-4.	浏览器打开的提示框点“运行”，开始下载dp2内务安装包，进度显示。
-5. 点 下一步。
-6. 勾中 我已阅读......，点 下一步。
-7. 选社区版，服务器类型 选择 其它服务器。 输入dp2Library服务URL，用户名与密码，点“完成”。
+1. 浏览器中输入安装地址http://www.dp2003.com/dp2portal/view.aspx?link=downloads.xml
+2. 在dp2图书馆集成系统分类下，点击“内务 -- dp2circulation V3”链接。
+3. 在DigitalPlatform dp2内务V3页面点“安装”按钮。
+4. 浏览器打开的提示框点“运行”，弹出是否安装程序的警告，点“安装”，开始下载dp2内务安装包，进度显示。
+5. 安装包下载完成后，出现欢迎界面，点“下一步”。
+6. 勾中 我已经阅读并同意接受上述许可协议条款，点“下一步”。
+7. 选 社区版，点“下一步”。
+8. 服务器类型 选择 其它服务器，输入dp2Library服务URL，用户名与密码，点“完成”。
