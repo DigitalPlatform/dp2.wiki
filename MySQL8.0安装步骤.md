@@ -8,9 +8,9 @@
 
 <img src='http://dp2003.com/img/zj/MongoDB02.png' width='480px'/>
 
-<img src='http://dp2003.com/img/zj/MongoDB03.png' width='480px'/>
-
 （系统会自动选择本机对应的版本）
+
+<img src='http://dp2003.com/img/zj/MongoDB03.png' width='480px'/>
 
 <img src='http://dp2003.com/img/zj/MongoDB04.png' width='480px'/>
 
