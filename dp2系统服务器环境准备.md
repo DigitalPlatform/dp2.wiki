@@ -1,3 +1,7 @@
+<img src='http://dp2003.com/img/test.png' width='480px'/>
+
+
+
 ## 1 操作系统
 * 1）操作系统安装为Windows Server 2008 R2（64位）或以上版本，建议安装Windows Server 2012标准版（或数据中心版）；
 （培训练习的计算机要求：win7以上操作系统，64位）
