@@ -24,7 +24,7 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
  <img src='http://dp2003.com/img/zj/MySQL09.png' width='480px'/>
 
-
+ <img src='http://dp2003.com/img/zj/MySQL12.png' width='480px'/>
 
  <img src='http://dp2003.com/img/zj/MySQL13.png' width='480px'/>
 
