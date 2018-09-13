@@ -32,8 +32,6 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
  <img src='http://dp2003.com/img/zj/MySQL15.png' width='480px'/>
 
-4.配置参数
-
  <img src='http://dp2003.com/img/zj/MySQL16.png' width='480px'/>
 
  <img src='http://dp2003.com/img/zj/MySQL17.png' width='480px'/>
