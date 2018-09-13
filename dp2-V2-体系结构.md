@@ -37,11 +37,11 @@
 * 第3层：dp2library图书馆应用服务器，以及一些dp2Kernel数据库内核的前端工具
 * 第4层：dp2OPAC公共查询服务器，Z39.50服务器，SIP2服务器，我爱图书馆公众号服务器
 
-### 底层数据库
-* 数据库底层支持MS SQL Server、Oracle、MySQL、SQLite等；
-* 数字平台缺省安装MySQL社区版。
-* 如果用户单位有正版授权许可的MS SQL Server或Oracle，也可以作为底层数据库。
-* SQLite一般用于单机版服务器。
+  ### 底层数据库
+  * 数据库底层支持MS SQL Server、Oracle、MySQL、SQLite等；
+  * 数字平台缺省安装MySQL社区版。
+  * 如果用户单位有正版授权许可的MS SQL Server或Oracle，也可以作为底层数据库。
+  * SQLite一般用于单机版服务器。
 
 ### dp2Kernel数据库内核
 * 数据库内核：产品名为dp2Kernel，数据库内核是在底层数据库的基础构造了一种“逻辑数据库”的环境。
