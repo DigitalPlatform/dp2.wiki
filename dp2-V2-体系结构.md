@@ -14,7 +14,7 @@
 
   * 前端软件
   * 前端设备
-
+***
 ## dp2当前版本
 * dp2 ：数字平台第二代图书馆集成系统，目前版本是3.0，简称dp2 V3。dp=Digital Platform
 * 早之前是dp2 V2版本。
@@ -23,14 +23,14 @@
 * 从2015/5/7起dp2采用开源模式持续更新，代码放在github平台，开源协议是Apache License 2.0。
 
   dp2 代码地址： https://github.com/DigitalPlatform/dp2
-
+***
 ## dp2技术路线
 * 基于微软 .NET Framework 平台，用C#语言开发的。
 * 采用 C/S(客户/服务器) 与 B/S(浏览器/服务器)混合模式。 C/S例如dp2内务/应用服务器，B/S例如浏览器/dp2OPAC
 * 内部数据结构采用XML格式，可扩充性强。
 * 系统模块间基于WebService接口技术进行分布，灵活性强，便于二次开发。
 * 充分利用参数配置文件和C#脚本文件来定义系统参数和特性。
-
+***
 ## dp2服务器体系结构
 * 第1层：底层数据库（MS SQL Server、Oracle、MySQL、SQLite等）
 * 第2层：dp2Kernel数据库内核
@@ -63,9 +63,10 @@
   * Z39.50 服务器利用WebService接口访问图书馆应用服务器dp2Library；
   * **目前Z39.50服务器通过ChordInstaller工具在dp2capo上部署。**
 
+***
 ## dp2系统部署
 
-   ### 服务器环境要求
+*   ### 服务器环境要求
   * 服务器硬件方面要求较高主频的多核CPU，内存8G或以上，硬盘最低500G或更大容量。
   * 操作系统要求Windows Server 2008 R2（64位）或以上版本。
   * 并安装有IIS服务器软件
