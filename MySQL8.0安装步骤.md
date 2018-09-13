@@ -20,7 +20,7 @@
 
 <img src='http://dp2003.com/img/zj/MongoDB06.png' width='480px'/>
 
-<img src='http://dp2003.com/img/zj/MongoDB08.png' width='480px'/>
+<img src='http://dp2003.com/img/zj/MongoDB08-2.png' width='480px'/>
 
 <img src='http://dp2003.com/img/zj/MongoDB09.png' width='480px'/>
 
@@ -34,7 +34,7 @@
 
 <img src='http://dp2003.com/img/zj/MongoDB14.png' width='480px'/>
 
-<img src='http://dp2003.com/img/zj/MongoDB15.png' width='480px'/>
+<img src='http://dp2003.com/img/zj/MongoDB15-2.png' width='480px'/>
 
 <img src='http://dp2003.com/img/zj/MongoDB16.png' width='480px'/>
 
