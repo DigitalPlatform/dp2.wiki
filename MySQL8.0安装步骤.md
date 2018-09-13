@@ -24,9 +24,9 @@
 
 <img src='http://dp2003.com/img/zj/MongoDB09.png' width='480px'/>
 
-**（注意！一定要把这个 Install MongoDB Compasss这个勾选项去掉，否则安装将花费大量时间安装）**
+**（注意！一定要把下图 Install MongoDB Compasss这个勾选项去掉，否则安装将花费大量时间安装）**
 
-<img src='http://dp2003.com/img/zj/MongoDB11.png' width='480px'/>
+<img src='http://dp2003.com/img/zj/MongoDB11-2.png' width='480px'/>
 
 <img src='http://dp2003.com/img/zj/MongoDB12.png' width='480px'/>
 
