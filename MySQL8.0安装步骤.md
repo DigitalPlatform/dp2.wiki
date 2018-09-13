@@ -38,10 +38,9 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
  <img src='http://dp2003.com/img/zj/MySQL16.png' width='480px'/>
 
-（注意此处按照上图勾选参数，如未勾选TCP/IP选项，在8.0下可能会导致安装后期卡住）
-
  <img src='http://dp2003.com/img/zj/MySQL17.png' width='480px'/>
 
+（注意此处按照上图勾选参数，如未勾选TCP/IP选项，在8.0下可能会导致安装后期卡住）
 
  <img src='http://dp2003.com/img/zj/MySQL18.png' width='480px'/>
 
@@ -62,11 +61,6 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
 
  <img src='http://dp2003.com/img/zj/MySQL24.png' width='480px'/>
-
-
-4.产品配置
-
-
 
 
 到此，MySQL安装结束。
