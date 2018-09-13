@@ -1,4 +1,12 @@
+
+### MongoDB下载地址
+
+下载地址https://www.mongodb.com/download-center?jmp=nav#community 
+
+
 <img src='http://dp2003.com/img/zj/MongoDB01.png' width='480px'/>
+
+（系统会自动选择本机对应的版本）
 
 <img src='http://dp2003.com/img/zj/MongoDB02.png' width='480px'/>
 
@@ -8,11 +16,15 @@
 
 <img src='http://dp2003.com/img/zj/MongoDB05.png' width='480px'/>
 
+自定义安装在C盘或者其他盘均可，建议安装在空间较大的盘。
+
 <img src='http://dp2003.com/img/zj/MongoDB06.png' width='480px'/>
 
 <img src='http://dp2003.com/img/zj/MongoDB08.png' width='480px'/>
 
 <img src='http://dp2003.com/img/zj/MongoDB09.png' width='480px'/>
+
+**（注意！一定要把这个 Install MongoDB Compasss这个勾选项去掉，否则安装将花费大量时间安装）**
 
 <img src='http://dp2003.com/img/zj/MongoDB11.png' width='480px'/>
 
