@@ -90,8 +90,7 @@
 * dp2内务是一个基于.NET Framework的Windows Form图形界面程序。
 * dp2内务利用WebService接口
 访问图书馆应用服务器dp2library。
-
- [dp2内务安装](dp2图书馆集成系统-V2—内务前端安装)
+* [dp2内务安装](dp2图书馆集成系统-V2—内务前端安装)
 
 ### dp2编目
 * dp2编目，产品名为dp2Catalog，具有图书馆内部业务的编目功能。
