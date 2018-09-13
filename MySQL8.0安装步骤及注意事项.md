@@ -4,9 +4,7 @@ MySQL安装步骤
 1. 软件下载
 MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
- <img src='http://dp2003.com/img/zj/MySQL0001.png' width='480px'/>
-
-点击下图箭头处
+在网页下方点击下图箭头处
 
 <img src='http://dp2003.com/img/zj/02.png' width='480px'/>
 
