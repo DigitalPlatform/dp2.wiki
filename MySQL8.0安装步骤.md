@@ -24,18 +24,21 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
  <img src='http://dp2003.com/img/zj/MySQL09.png' width='480px'/>
 
+3.配置安装目录
+ 
+可自行决定安装到c盘或者其他分区盘，建议装在空间较大的盘
+
  <img src='http://dp2003.com/img/zj/MySQL12.png' width='480px'/>
 
  <img src='http://dp2003.com/img/zj/MySQL13.png' width='480px'/>
 
  <img src='http://dp2003.com/img/zj/MySQL15.png' width='480px'/>
 
+4.配置参数
+
  <img src='http://dp2003.com/img/zj/MySQL16.png' width='480px'/>
 
-
-3.配置安装目录
- 
-可自行决定安装到c盘或者其他分区盘，建议装在空间较大的盘
+（注意此处按照上图勾选参数，如未勾选TCP/IP选项，在8.0下可能会导致安装后期卡住）
 
  <img src='http://dp2003.com/img/zj/MySQL17.png' width='480px'/>
 
@@ -63,7 +66,7 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
 4.产品配置
 
-（注意此处按照上图勾选参数，如未勾选TCP/IP选项，在8.0下可能会导致安装后期卡住）
+
 
 
 到此，MySQL安装结束。
