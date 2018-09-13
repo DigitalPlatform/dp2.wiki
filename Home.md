@@ -121,7 +121,7 @@
   * [单机版服务器的安装](文档-单机版服务器的安装)
 
 * dp2Installer 相关
-  * [如何制作-dp2Installer-离线安装包](如何制作-dp2Installer-离线安装包)
+  * [如何制作 dp2Installer 离线安装包](如何制作-dp2Installer-离线安装包)
 
 * 培训班
   * 20180328~0330苏州
