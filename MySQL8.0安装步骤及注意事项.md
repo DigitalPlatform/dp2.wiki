@@ -41,7 +41,7 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
 
 
-到此，MySQL安装结束。
+
 
 ### 3.设置一些必要参数。
 
