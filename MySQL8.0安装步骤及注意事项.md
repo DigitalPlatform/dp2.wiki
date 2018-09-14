@@ -1,7 +1,7 @@
 MySQL安装步骤
 
 
-1. 软件下载
+# 1. 软件下载
 MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
 在网页下方点击 'Go to Download Page"，在弹出的页面下方有两个可供下载的文件，一个是(mysql-installer-web-community-8.0.12.0.msl),表示是在网页上直接安装。另外一个是（mysql-installer-community-8.0.12.0.msl），表示下载到本机后在安装。
@@ -9,7 +9,7 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 在弹出的新页面点击选择最下方的 No thanks,just start my download.然后弹出窗口，选择 运行或者保存到本地安装。
 
 
-2.软件安装
+### 2.软件安装
   点击运行后，在弹出的安装界面，首先在License Agreement界面，勾选I accept the license terms，点击next。
  
   然后在Choosing a Setup Type 页面，选择Custom自定义选择安装需要的产品，然后点击next.
@@ -37,27 +37,15 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
  <img src='http://dp2003.com/img/zj/MySQL18.png' width='480px'/>
 
 
- <img src='http://dp2003.com/img/zj/MySQL19-2.png' width='480px'/>
 
 
  <img src='http://dp2003.com/img/zj/MySQL20.png' width='480px'/>
 
 
- <img src='http://dp2003.com/img/zj/MySQL21.png' width='480px'/>
-
-
- <img src='http://dp2003.com/img/zj/MySQL22.png' width='480px'/>
-
-
- <img src='http://dp2003.com/img/zj/MySQL23.png' width='480px'/>
-
-
- <img src='http://dp2003.com/img/zj/MySQL24.png' width='480px'/>
-
 
 到此，MySQL安装结束。
 
-4.设置一些必要参数。
+## 3.设置一些必要参数。
 
 由于在安装的时候选择网络的时候是name pipe通道（优点是安全和访问速度快），所以需要设置一些参数以确保正常运行。
 
