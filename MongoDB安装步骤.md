@@ -3,27 +3,19 @@
 
 1.下载地址：  https://www.mongodb.com/download-center?jmp=nav#community 
 
-
-<img src='http://dp2003.com/img/zj/MongoDB01.png' width='480px'/>
-
-（系统会自动选择本机对应的版本）
+点击Community Server,在打开的窗口下系统会自动选择对应的系统版本，按图示点击DOWNLOAD图标。
 
 <img src='http://dp2003.com/img/zj/MongoDB02.png' width='480px'/>
 
 
 2.安装软件
+在安装界面点击2次next,到了Choose Setup Type界面，点击custom可以根据硬盘空间自定义选择安装在C盘或者其他盘。
 
-<img src='http://dp2003.com/img/zj/MongoDB03.png' width='480px'/>
-
-<img src='http://dp2003.com/img/zj/MongoDB04.png' width='480px'/>
-
-<img src='http://dp2003.com/img/zj/MongoDB05.png' width='480px'/>
-
-自定义安装在C盘或者其他盘均可，建议安装在空间较大的盘。
 
 <img src='http://dp2003.com/img/zj/MongoDB06.png' width='480px'/>
 
-<img src='http://dp2003.com/img/zj/MongoDB08-2.png' width='480px'/>
+ 在Service Configuration页面下，按照默认参数不做修改，然后点击next下一步
+
 
 <img src='http://dp2003.com/img/zj/MongoDB09.png' width='480px'/>
 
@@ -31,11 +23,8 @@
 
 <img src='http://dp2003.com/img/zj/MongoDB11-2.png' width='480px'/>
 
-<img src='http://dp2003.com/img/zj/MongoDB12.png' width='480px'/>
 
-<img src='http://dp2003.com/img/zj/MongoDB13.png' width='480px'/>
-
-<img src='http://dp2003.com/img/zj/MongoDB14.png' width='480px'/>
+点击next下一步后，在下一个页面下点击install,按照提示直到结束。
 
 3.到此MongoDB安装完毕。
 
