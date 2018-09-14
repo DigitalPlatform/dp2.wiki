@@ -13,7 +13,7 @@ dp2内务安装在图书馆各位工作老师的前端电脑上，前端电脑�
 [dp2内务安装视频](http://dp2003.com/video/1.1%E5%9F%BA%E7%A1%80%E6%93%8D%E4%BD%9C-dp2%E5%86%85%E5%8A%A1%E5%AE%89%E8%A3%85.mp4)
 
 
-### **安装步骤：** 
+### **安装步骤** 
 1. 浏览器中输入安装地址http://www.dp2003.com/dp2portal/view.aspx?link=downloads.xml
 2. 在【dp2图书馆集成系统】类别下，点【内务 -- dp2circulation V3】链接。
 3. 在DigitalPlatform dp2内务V3页面点【安装】按钮。
