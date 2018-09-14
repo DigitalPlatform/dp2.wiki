@@ -30,7 +30,6 @@
 ## 5 安装底层数据库软件
 dp2系统支持MS SQL Server、Oracle、MySQL、SQLite等数据库底层，我们比较常用 MySQL。MySQL安装过程请参考 [MySQL安装步骤](https://github.com/DigitalPlatform/dp2/wiki/MySQL8.0安装步骤及注意事项)
 
-MySQL下载地址：http://dev.mysql.com/downloads
 
 注意事项：
 * 1）下载最新版本
@@ -42,20 +41,19 @@ MySQL下载地址：http://dev.mysql.com/downloads
 
 如果启用了TCP/IP选项，注意设置后面4），5）两项，使MySQL仅允许本机访问，加强安全性。
 * 4）安装中不选Open Fire Wall port，这样也能阻止外来的 TCP/IP 访问。如果安装中选择了，后期在防火墙出站规则中删除。
-* 5）给防火墙加了一个入站规则，禁止 TCP 3306 端口入站。_（加入图片）_
+* 5）给防火墙加了一个入站规则，禁止 TCP 3306 端口入站。
 ## 6 安装MongoDB数据库
 MongoDB数据库主要用于存储访问日志，访问计数，出纳历史，书目摘要等。
-MongoDB下载地址：https://www.mongodb.com/download-center?jmp=nav#community   
 
 详细安装步骤请参考 [MongoDB安装步骤](https://github.com/DigitalPlatform/dp2/wiki/MongoDB安装步骤)
 
 注意事项：
 * 1）下载最新版本。
 * 2）注意安装到空间大的磁盘，比如D盘。
-* 3）mongodb限制只有本机访问。 _（加入图片更加直观）_
-* 4）防火墙入站规则加禁用mongodb的TCP访问端口27017。  _（加入图片）_
-* 5）通过dp2installer设置mongodb。  _（加入图片）_
+* 3）mongodb限制只有本机访问。
+* 4）防火墙入站规则加禁用mongodb的TCP访问端口27017。
+* 5）通过dp2installer设置mongodb。 
 dp2installer安装实用工具下载地址
 http://dp2003.com/dp2portal/view.aspx?link=opensource.xml
 
-安装好dp2Installer之后，点击菜单“dp2library/工具/安装MongoDB” 来配置MongoDb. _（加入图片）_
+安装好dp2Installer之后，点击菜单“dp2library/工具/安装MongoDB” 来配置MongoDb. 
