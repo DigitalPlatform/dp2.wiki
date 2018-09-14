@@ -22,7 +22,7 @@
 ## 前端软件
 业务前端模块主要是dp2内务，常称为dp2circulation，囊括了图书馆全部内部业务功能，和一些针对图书馆应用服务器的管理功能。这是一个基于.NET Framework的Windows Form图形界面程序。它利用WebService接口访问图书馆应用服务器。
 
-dp2内务的安装详见 [dp2内务安装.docx](http://dp2003.com/share/2.2-dp2%E5%86%85%E5%8A%A1%E5%AE%89%E8%A3%85.docx)
+dp2内务的安装详见 [dp2内务安装](https://github.com/DigitalPlatform/dp2/wiki/dp2图书馆集成系统-V3—内务前端安装)
 
 # 二、	安装 dp2Installer安装实用工具
 dp2服务器模块通过dp2Installer安装和进行实例配置，所以首先要安装dp2Installer安装实用工具。
