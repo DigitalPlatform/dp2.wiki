@@ -1,7 +1,7 @@
 MySQL安装步骤
 
 
-# 1. 软件下载
+### 1. 软件下载
 MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
 在网页下方点击 'Go to Download Page"，在弹出的页面下方有两个可供下载的文件，一个是(mysql-installer-web-community-8.0.12.0.msl),表示是在网页上直接安装。另外一个是（mysql-installer-community-8.0.12.0.msl），表示下载到本机后在安装。
@@ -45,7 +45,7 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
 到此，MySQL安装结束。
 
-## 3.设置一些必要参数。
+### 3.设置一些必要参数。
 
 由于在安装的时候选择网络的时候是name pipe通道（优点是安全和访问速度快），所以需要设置一些参数以确保正常运行。
 
