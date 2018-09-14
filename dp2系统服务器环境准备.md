@@ -23,7 +23,7 @@
 
 
 ## 4 安装Microsoft .NET Framework
-目前最新版本4.6.2下载地址https://www.microsoft.com/zh-cn/download/details.aspx?id=53323
+目前[最新版本4.6.2下载地址](https://www.microsoft.com/zh-cn/download/details.aspx?id=53323)
 
 `先装英文版，再装中文版，安装完.Net4.6.2后，会要求重启系统。`
 
