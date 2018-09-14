@@ -11,21 +11,10 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
 2.软件安装
   点击运行后，在弹出的安装界面，首先在License Agreement界面，勾选I accept the license terms，点击next。
-  然后在Choosing a Setup Type 页面，选择Custom，然后点击next.
+ 
+  然后在Choosing a Setup Type 页面，选择Custom自定义选择安装需要的产品，然后点击next.
 
-<img src='http://dp2003.com/img/zj/02.png' width='480px'/>
-
- <img src='http://dp2003.com/img/zj/MySQL03.png' width='480px'/>
-
- <img src='http://dp2003.com/img/zj/MySQL04.png' width='480px'/>
-
- <img src='http://dp2003.com/img/zj/MySQL05.png' width='480px'/>
-
-2．软件安装
-
- <img src='http://dp2003.com/img/zj/MySQL06.png' width='480px'/>
-
- <img src='http://dp2003.com/img/zj/MySQL07.png' width='480px'/>
+在Select Products and Features页面，按照下图选择MySQL Servers 8.0.12 -X64
 
  <img src='http://dp2003.com/img/zj/MySQL09.png' width='480px'/>
 
