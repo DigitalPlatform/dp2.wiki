@@ -14,13 +14,17 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
  
   然后在Choosing a Setup Type 页面，选择Custom自定义选择安装需要的产品，然后点击next.
 
-在Select Products and Features页面，按照下图选择MySQL Servers 8.0.12 -X64
+在Select Products and Features页面，按照下图选择MySQL Servers 8.0.12 -X64,然后点击next.
 
  <img src='http://dp2003.com/img/zj/MySQL09.png' width='480px'/>
 
-3.配置安装目录
- 
-可自行决定安装到c盘或者其他分区盘，建议装在空间较大的盘
+在path conflicts 界面下，可以根据磁盘容量的情况自行选择安装在c盘或者其他盘。点击next。
+
+在点击两个NEXT后，到了Group Replication后，选择第一个选项Standalone MySQL Server/Classic MySQL Replication.然后点击下一步
+
+在Type and Networking 界面，按照下图所示勾选中TCP/IP和Named Pipe，注意不勾选Open Windows Firewall ports for network access.点击next下一步。
+
+
 
  <img src='http://dp2003.com/img/zj/MySQL12-2.png' width='480px'/>
 
