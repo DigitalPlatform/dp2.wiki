@@ -15,6 +15,7 @@
 ## 3 启用MSMQ组件
 * MSMQ消息队列用于dp2系统给微信公众号传递业务消息。_（在dp2installer程序中，点击菜单下的library/工具/启动MSMQ）_
 
+<img src='http://dp2003.com/img/zj/IIS003.png' width='480px'/>
 
 ## 4 安装Microsoft .NET Framework
 目前最新版本4.6.2下载地址https://www.microsoft.com/zh-cn/download/details.aspx?id=53323
