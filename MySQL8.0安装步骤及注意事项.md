@@ -22,21 +22,12 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
 在点击两个NEXT后，到了Group Replication后，选择第一个选项Standalone MySQL Server/Classic MySQL Replication.然后点击下一步
 
-在Type and Networking 界面，按照下图所示勾选中TCP/IP和Named Pipe，注意不勾选Open Windows Firewall ports for network access.点击next下一步。
-
-
-
- <img src='http://dp2003.com/img/zj/MySQL12-2.png' width='480px'/>
-
- <img src='http://dp2003.com/img/zj/MySQL13.png' width='480px'/>
-
- <img src='http://dp2003.com/img/zj/MySQL15.png' width='480px'/>
-
  <img src='http://dp2003.com/img/zj/MySQL16.png' width='480px'/>
+
+在Type and Networking 界面，按照下图所示勾选中TCP/IP和Named Pipe，注意不勾选Open Windows Firewall ports for network access.点击next下一步。
 
  <img src='http://dp2003.com/img/zj/MySQL17.png' width='480px'/>
 
-（注意此处按照上图勾选参数，如未勾选TCP/IP选项，在8.0下可能会导致安装后期卡住）
 
  <img src='http://dp2003.com/img/zj/MySQL18.png' width='480px'/>
 
