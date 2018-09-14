@@ -15,11 +15,11 @@
 ## 3 启用MSMQ组件
 * MSMQ消息队列用于dp2系统给微信公众号传递业务消息。
 
-  _有两种方法启用MSMQ组件。
+_  有两种方法启用MSMQ组件。_
 
-    第一种是在dp2installer程序中，点击菜单下的library/工具/启动MSMQ）
+    _第一种是在dp2installer程序中，点击菜单下的library/工具/启动MSMQ_
 
-    第二种是在打开 控制面板/程序与功能，点击左上方的 启用或关闭windows功能，找到microsoft Message Queue勾选MSMQ的服务组件_
+    _第二种是在打开 控制面板/程序与功能，点击左上方的 启用或关闭windows功能，找到microsoft Message Queue,勾选MSMQ的服务组件_
 
 
 ## 4 安装Microsoft .NET Framework
