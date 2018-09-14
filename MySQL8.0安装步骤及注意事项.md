@@ -20,7 +20,7 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
 在path conflicts 界面下，可以根据磁盘容量的情况自行选择安装在c盘或者其他盘。点击next。
 
-在点击两个NEXT后，到了Group Replication后，选择第一个选项Standalone MySQL Server/Classic MySQL Replication.然后点击下一步
+在点击两个NEXT后，到了Group Replication后，根据下图选择第一个选项Standalone MySQL Server/Classic MySQL Replication.然后点击下一步
 
  <img src='http://dp2003.com/img/zj/MySQL16.png' width='480px'/>
 
@@ -28,7 +28,7 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
  <img src='http://dp2003.com/img/zj/MySQL17.png' width='480px'/>
 
-在Authentication Method页面下，选择第二项 Use Legacy Authentication Method（Retain MySQL 5.X compatibility），点击Next下一步
+在Authentication Method页面下，按照下图选择第二项 Use Legacy Authentication Method（Retain MySQL 5.X compatibility），点击Next下一步
 
 在Windows Service页面下，默认缺省不做修改。一路点击Next，直到安装结束。
 
