@@ -17,9 +17,9 @@
 
   _**（有两种方法启用MSMQ组件。**_
 
-  _**第一种是在dp2installer程序中，点击菜单下的library/工具/启动MSMQ**_
+  _**第一种是在dp2installer程序中，点击菜单下的library/工具/启动MSMQ。**_
 
-  _**第二种是在打开 控制面板/程序与功能，点击左上方的 启用或关闭windows功能，找到microsoft Message Queue,勾选MSMQ的服务组件）**_
+  _**第二种是在打开 控制面板/程序与功能，点击左上方的 启用或关闭windows功能，找到microsoft Message Queue,勾选MSMQ的服务组件。）**_
 
 
 ## 4 安装Microsoft .NET Framework
@@ -28,7 +28,7 @@
 `先装英文版，再装中文版，安装完.Net4.6.2后，会要求重启系统。`
 
 ## 5 安装底层数据库软件
-dp2系统支持MS SQL Server、Oracle、MySQL、SQLite等数据库底层，我们比较常用 MySQL。MySQL安装过程请参考 [MySQL安装步骤.doc](http://dp2003.com/share/1.2-MySQL%E5%AE%89%E8%A3%85%E6%AD%A5%E9%AA%A4.docx)
+dp2系统支持MS SQL Server、Oracle、MySQL、SQLite等数据库底层，我们比较常用 MySQL。MySQL安装过程请参考 [MySQL安装步骤](https://github.com/DigitalPlatform/dp2/wiki/MySQL8.0安装步骤及注意事项)
 
 MySQL下载地址：http://dev.mysql.com/downloads
 
