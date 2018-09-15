@@ -1,9 +1,28 @@
 # 升级dp2Installer
 
-在服务器上启动dp2Installer，如果有dp2Installer新版本，会出现更新提示，点【确定】升级dp2Installer，然后dp2Installer负责服务器模块的升级。
+### 一般升级步骤：
+
+1） 在服务器上启动dp2Installer，如果有dp2Installer新版本，会出现更新提示，点【确定】，出现更新dp2 Installer的进度条。
+
+2）dp2 Installer更新完成后，Windows弹出提示页面，点【仍要运行】。
+
+3）dp2 Installer被打开，弹出提示窗口，列出有新版本的模块，询问是否升级，点【是】。
+
+4）dp2 Installer会升级对应的服务器模块，窗口显示升级的过程，升级完成后，显示升级结束以及完成的时间。
+
+### 异常处理：
 
 如果没有出现更新提示，请退出dp2Installer，再次启动dp2Installer。如果依然没有出现提示，反复退出启动这样操作几次，直到出现更新提示为止。
 
 如果反复多次，一直没有出现dp2Installer更新提示，那么通过dp2003.com的ClickOnce安装地址重新安装一次dp2Installer，这样即强制升级dp2Installer，dp2Installer升级后会负责3个服务器模块的升级。
+
+
+
+
+
+
+
+
+
 
 
