@@ -1,8 +1,10 @@
+dp2Kernel, dp2Library, dp2OPAC这三个服务器的升级是通过dp2Installer工具完成的，在服务器上启动dp2Installer，如果dp2Installer有新版本，会出现更新提示，升级完dp2Installer之后，dp2Installer会负责3个服务器模块的升级。
+
 # 升级dp2Installer
 
 ### 一般升级步骤：
 
-1） 在服务器上启动dp2Installer，如果有dp2Installer新版本，会出现更新提示，点【确定】，出现更新dp2 Installer的进度条。
+1）启动dp2Installer，如果dp2Installer有新版本，会出现更新提示，点【确定】，显示更新dp2 Installer的进度条。
 
 2）dp2 Installer更新完成后，Windows弹出提示页面，点【仍要运行】。
 
