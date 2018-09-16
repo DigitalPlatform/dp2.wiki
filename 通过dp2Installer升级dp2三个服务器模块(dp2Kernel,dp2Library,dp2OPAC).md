@@ -16,7 +16,7 @@ dp2Kernel, dp2Library, dp2OPAC这三个服务器的升级是通过dp2Installer�
 
 如果没有出现更新提示，请退出dp2Installer，再次启动dp2Installer。如果依然没有出现提示，反复退出启动这样操作几次，直到出现更新提示为止。
 
-如果反复多次，一直没有出现dp2Installer更新提示，那么通过dp2003.com的ClickOnce安装地址重新安装一次dp2Installer，这样即强制升级dp2Installer，dp2Installer升级后会负责3个服务器模块的升级。
+如果反复多次，一直没有出现dp2Installer更新提示，那么通过dp2003.com的[ClickOnce安装地址](https://github.com/DigitalPlatform/dp2/wiki/dp2-系统各模块安装发行包地址)重新安装一次dp2Installer，这样即强制升级dp2Installer，dp2Installer升级后会负责3个服务器模块的升级。
 
 
 
