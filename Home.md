@@ -17,6 +17,7 @@
   * [dp2Circulation 书目查询窗](内务-书目查询-窗口)
   * [dp2Circulation 打印订单窗](内务-打印订单-窗口)
   * [dp2Circulation 打印装订单窗](内务-打印装订单-窗口)
+  * [dp2Circulation 打印财产帐窗](内务-打印财产帐-窗口)
 
 * 应用
   * [MarcQuery 脚本使用方法](MarcQuery-脚本使用方法)
