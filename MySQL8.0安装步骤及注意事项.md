@@ -95,4 +95,4 @@ socket=MYSQL
 
 3）修改my.ini配置完毕后，在windows服务下，需要重新启动一下MySQL服务。
 
-
+4）在dp2installer，创建dp2kernel实例，SQL服务器名地址应该填：```127.0.0.1;pipe=MYSQL;protocol=NamedPipe```），正常通过SQL连接验证，配置dp2kernel成功。
