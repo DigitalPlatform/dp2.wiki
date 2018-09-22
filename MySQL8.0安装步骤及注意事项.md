@@ -10,24 +10,24 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
 
 ### 2.软件安装
-  点击运行后，在弹出的安装界面，首先在License Agreement界面，勾选I accept the license terms，点击next。
+  1）点击运行后，在弹出的安装界面，首先在License Agreement界面，勾选I accept the license terms，点击next。
  
-  然后在Choosing a Setup Type 页面，选择Custom自定义选择安装需要的产品，然后点击next.
+  2）然后在Choosing a Setup Type 页面，选择Custom，然后点击next.
 
-在Select Products and Features页面，按照下图选择MySQL Servers 8.0.12 -X64,然后点击next.
+3）在Select Products and Features页面，按照下图选择MySQL Servers 8.0.12 -X64,然后点击next.
 
  <img src='http://dp2003.com/img/zj/MySQL09.png' width='480px'/>
 
-在path conflicts 界面下，可以根据磁盘容量的情况自行选择安装在c盘或者其他盘。点击next。
+4）在path conflicts 界面下，可以根据磁盘容量的情况自行选择安装在c盘或者其他盘。点击next。
 
-在点击两个NEXT后，到了Group Replication后，根据下图选择第一个选项Standalone MySQL Server/Classic MySQL Replication.然后点击下一步
+5）在点击两个NEXT后，到了Group Replication后，根据下图选择第一个选项Standalone MySQL Server/Classic MySQL Replication.然后点击下一步
 
  <img src='http://dp2003.com/img/zj/MySQL16.png' width='480px'/>
 
- 在Type and Networking 界面，按照下图所示同时勾选中TCP/IP和Named Pipe（如果不勾选TCT/IP，在MySQL8.0版本安装会导致后期卡住。
+ 6）在Type and Networking 界面，按照下图所示同时勾选中TCP/IP和Named Pipe（如果不勾选TCT/IP，在MySQL8.0版本安装会导致后期卡住。
 如果启用了TCP/IP选项，要使MySQL仅允许本机访问，加强安全性。）。
 
- 为了系统更加安全，注意不勾选Open Windows Firewall ports for network access.这样也能阻止外来的 TCP/IP 访问。如果安装中选择了，后期在防火墙出站规则中删除。
+ 7）为了系统更加安全，注意不勾选Open Windows Firewall ports for network access.这样也能阻止外来的 TCP/IP 访问。如果安装中选择了，后期在防火墙出站规则中删除。
 
 
 还可以在安装完成之后给防火墙加了一个入站规则，禁止 TCP 3306 端口入站。
@@ -35,21 +35,20 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
  <img src='http://dp2003.com/img/zj/MySQL17.png' width='480px'/>
 
-在Authentication Method页面下，按照下图选择第二项 Use Legacy Authentication Method（Retain MySQL 5.X compatibility），点击Next下一步
+8）在Authentication Method页面下，按照下图选择第二项 Use Legacy Authentication Method（Retain MySQL 5.X compatibility），点击Next下一步。
+（如果此项选择第一项 Use Strong Password Encrption For Authentication,在安装到后面的时候会在 Apple Configuration 下出现"starting Server错误。）
 
 在Windows Service页面下，默认缺省不做修改。一路点击Next，直到安装结束。
 
  <img src='http://dp2003.com/img/zj/MySQL20.png' width='480px'/>
 
 
-
-
 ### 3.设置一些必要参数。
 
-由于在安装的时候选择网络的时候是name pipe通道（优点是安全和访问速度快），所以需要设置一些参数以确保正常运行。
+1）由于在安装的时候选择网络的时候是name pipe通道（优点是安全和访问速度快），所以需要设置一些参数以确保正常运行。
 
 
-打开安装目录D:\ProgramData\MySQL\MySQL Server 8.0，打开文件my.ini
+2）打开安装目录D:\ProgramData\MySQL\MySQL Server 8.0，打开文件my.ini
 将文件内的这些代码
 
 将文件内：
@@ -94,7 +93,6 @@ socket=MYSQL
 # port=3306
 ```
 
-（注：在dp2install安装设置dp2kernel 配置实例的时候，SQL服务器名地址应该填：```127.0.0.1;pipe=MYSQL;protocol=NamedPipe```）
-配置完毕后，需要重新启动一下MySQL服务。
+3）修改my.ini配置完毕后，在windows服务下，需要重新启动一下MySQL服务。
 
 
