@@ -103,3 +103,4 @@ socket=MYSQL
 （注：在dp2install安装设置dp2kernel 配置实例的时候，SQL服务器名地址应该填：```127.0.0.1;pipe=MYSQL;protocol=NamedPipe```）
 配置完毕后，需要重新启动一下MySQL服务。
 
+
