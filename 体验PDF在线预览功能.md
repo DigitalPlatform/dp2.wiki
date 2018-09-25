@@ -1,21 +1,27 @@
-公司最新为dp2系统增加了PDF在线预览功能，用户可以通过下面方式体验PDF预览功能。
+最新的dp2系统增加了PDF在线预览功能，用户可以通过下面方式体验PDF预览功能。
 
 ***
 用户在浏览器输入公司服务器地址：http://dp2003.com/dp2opac/
 
 在检索界面，直接点 检索 按钮
-![image](https://user-images.githubusercontent.com/13568719/43766572-62796d04-9a65-11e8-96de-bf3b3dd476b6.png)
+
+<img src='https://user-images.githubusercontent.com/13568719/43766572-62796d04-9a65-11e8-96de-bf3b3dd476b6.png' width='480px'/>
 
 
 
 在命中结果中的 HTML资源手册 这条记录下有3个PDF文件，点击可以在线预览
-![](http://dp2003.com:8088/doc/Public/Uploads/2018-08-06/5b67f96b8b5ed.png)
+也可以点击 下载dp2res，下载此PDF文件。
+
+<img src='http://dp2003.com:8088/doc/Public/Uploads/2018-08-06/5b67f96b8b5ed.png' width='480px'/>
 
 预览效果
-![image](https://user-images.githubusercontent.com/13568719/43766680-b1807654-9a65-11e8-820b-921791e17ca0.png)
+
+<img src='https://user-images.githubusercontent.com/13568719/43766680-b1807654-9a65-11e8-820b-921791e17ca0.png' width='480px'/>
 
 下一页
-![](http://dp2003.com:8088/doc/Public/Uploads/2018-08-06/5b67fa2b33248.png)
+
+<img src='http://dp2003.com:8088/doc/Public/Uploads/2018-08-06/5b67fa2b33248.png' width='480px'/>
 
 末页
-![](http://dp2003.com:8088/doc/Public/Uploads/2018-08-06/5b67fab07d0dd.png)
+
+<img src='http://dp2003.com:8088/doc/Public/Uploads/2018-08-06/5b67fab07d0dd.png' width='480px'/>
