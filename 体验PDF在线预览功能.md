@@ -23,6 +23,13 @@
 
 <img src='http://dp2003.com:8088/doc/Public/Uploads/2018-08-06/5b67fa2b33248.png' width='480px'/>
 
-末页
+
+
+第11页以后就提示不能预览了。提示没有权限。
+
+
+PDF001.PNG
+
+
 
 <img src='http://dp2003.com:8088/doc/Public/Uploads/2018-08-06/5b67fab07d0dd.png' width='480px'/>
