@@ -30,6 +30,3 @@
 
 <img src='http://dp2003.com/img/zj/PDF001.png' width='480px'/>
 
-
-
-<img src='http://dp2003.com:8088/doc/Public/Uploads/2018-08-06/5b67fab07d0dd.png' width='480px'/>
