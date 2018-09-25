@@ -28,7 +28,7 @@
 第11页以后就提示不能预览了。提示没有权限。
 
 
-PDF001.PNG
+<img src='http://dp2003.com/img/zj/PDF001.png' width='480px'/>
 
 
 
