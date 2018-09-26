@@ -28,10 +28,16 @@
 
 3.到此MongoDB安装完毕。
 
-4.我们最后打开Mongo_data目录（默认安装在c盘根目录下），通过dp2installer安装实用工具 设置本机访问，详情参考下图。
-
-bindIp默认为127.0.0.1,   port默认为27017，不必修改（如果不是这个默认值，需要修改为图中参数）。
+4.我们最后打开Mongo_data目录（默认安装在c盘根目录下），通过dp2installer来安装MongoDB服务，具体我们可以打开dp2installer,选择菜单下的dp2library/工具/安装MongoDB,就可以自动启用MongoDB服务了，并且在Mongo_data目录下，我们可以查看到mongod.cfg文件打开后的参数如下
+ 
+bindIp默认为127.0.0.1,   port默认为27017。不必修改（如果不是这个默认值，需要修改为图中参数）。
 
 <img src='http://dp2003.com/img/zj/MongoDB16.png' width='480px'/>
 
 <img src='http://dp2003.com/img/zj/MongoDB17.png' width='480px'/>
+
+
+5.配置dp2library.xml，我们可以在dp2installer里面点击菜单下的dp2library
+
+
+
