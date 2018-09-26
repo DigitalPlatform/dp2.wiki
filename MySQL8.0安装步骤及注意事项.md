@@ -38,6 +38,12 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 8）在Authentication Method页面下，按照下图选择第二项 Use Legacy Authentication Method（Retain MySQL 5.X compatibility），点击Next下一步。
 （如果此项选择第一项 Use Strong Password Encrption For Authentication,在安装到后面的时候会在 Apple Configuration 下出现"starting Server错误。）
 
+
+
+ <img src='http://dp2003.com/img/zj/MySQL19.png' width='480px'/>
+
+
+
 在Windows Service页面下，默认缺省不做修改。一路点击Next，直到安装结束。
 
  <img src='http://dp2003.com/img/zj/MySQL20.png' width='480px'/>
