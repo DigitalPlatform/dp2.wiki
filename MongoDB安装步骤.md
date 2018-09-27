@@ -12,8 +12,6 @@
 在安装界面点击2次next,到了Choose Setup Type界面，点击custom可以根据硬盘空间自定义选择安装在C盘或者其他盘。
 
 
-<img src='http://dp2003.com/img/zj/MongoDB06.png' width='480px'/>
-
  在Service Configuration页面下，按照默认参数不做修改，然后点击next下一步
 
 
