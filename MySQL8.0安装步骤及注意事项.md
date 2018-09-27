@@ -40,7 +40,7 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
 
 
- <img src='http://dp2003.com/img/zj/MySQL19.png' width='480px'/>
+ <img src='http://dp2003.com/img/zj/my-18-1.png' width='480px'/>
 
 
 
