@@ -1,7 +1,8 @@
-1. 拷贝dp2对应的代码的URL
+### 1. 拷贝dp2对应的代码的URL
 
 打开Gitbub，拷贝dp2对应的代码的URL：https://github.com/DigitalPlatform/dp2.git
-2. 打开VS2017，按下面说明克隆dp2代码
+
+### 2. 打开VS2017，按下面说明克隆dp2代码
 
 在右侧点 团队资源管理器 切换到团队资源管理器，点 克隆，将从Github拷贝出来的URL粘贴到第一个输入框，在第二个输入框指定一个存储路径：
 
