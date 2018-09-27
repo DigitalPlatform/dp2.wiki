@@ -52,7 +52,7 @@
             out string strError)
 ```
 
-*参数说明请参考 参考手册第3.12节SearchReader() *
+_参数说明请参考 参考手册第3.12节SearchReader() _
 
 
 ### 应用示例
