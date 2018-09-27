@@ -33,7 +33,7 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 还可以在安装完成之后给防火墙加了一个入站规则，禁止 TCP 3306 端口入站。
 
 
- <img src='http://dp2003.com/img/zj/my-18-1.png' width='480px'/>
+ <img src='http://dp2003.com/img/zj/MySQL17.png' width='480px'/>
 
 8）在Authentication Method页面下，按照下图选择第二项 Use Legacy Authentication Method（Retain MySQL 5.X compatibility），点击Next下一步。
 （如果此项选择第一项 Use Strong Password Encrption For Authentication,在安装到后面的时候会在 Apple Configuration 下出现"starting Server错误。）
