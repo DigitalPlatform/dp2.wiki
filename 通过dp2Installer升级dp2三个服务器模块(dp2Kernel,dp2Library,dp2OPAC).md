@@ -2,7 +2,7 @@ dp2Kernel, dp2Library, dp2OPAC三个服务器的升级是通过 dp2Installer 实
 
 ## 升级 dp2Installer
 
-dp2Installer 有新版本时，启动的瞬间可能会提示升级，这个几率较小。更大的可能，总要反复启动 dp2Installer 几次，才会出现升级提示。如果启动 dp2Installer 没有出现更新提示，请退出 dp2Installer，再次启动 dp2Installer。如果依然没有出现提示，反复“退出-启动”这样操作两次以上，直到出现更新提示为止。
+dp2Installer 有新版本时，启动的瞬间可能会提示升级，这个几率较小。更大的可能，需要用户反复启动 dp2Installer 几次，才会出现升级提示。如果启动 dp2Installer 没有出现更新提示，请退出 dp2Installer，再次启动 dp2Installer。如果依然没有出现提示，反复“退出-启动”这样操作两次以上，直到出现更新提示为止。
 
 【说明】ClickOnce 可以设定每次启动 dp2installer 都先检查是否有新版本，但这样容易导致在网络不好的时候，很长时间启动不起来（因为正在检查版本）。为了避免这种情况，后来实际上配置成，ClickOnce 先主动启动 dp2installer，然后酝酿检查新版本。所谓酝酿，就是你第二次再启动 dp2installer，它就会检查新版本。
 
@@ -16,7 +16,7 @@ dp2Installer 有新版本时，启动的瞬间可能会提示升级，这个几�
 
 3）在 dp2Installer 窗口，弹出询问是否升级的对话框，点 是 关闭对话框。
 
-4）dp2Installer 逐个升级服务器，用户在窗口可以看到升级的过程。
+4）dp2Installer 逐个升级服务器，用户在 dp2Installer 窗口可以看到升级的过程。
 
 5）三个服务器升级完成后，打开 dp2 内务连上服务器，访问正常。
 
