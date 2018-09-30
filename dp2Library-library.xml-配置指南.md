@@ -1,3 +1,6 @@
+
+  * [library.xml 中脚本配置指南](library.xml-中脚本配置指南)
+
 dp2Library 数据目录中的 library.xml 配置文件，负责配置 dp2Library 模块的各种参数。下面介绍如何进行配置。
 
 如无特别说明，下面示范代码均为片段代码，处在 library.xml 整个 XML 结构的根元素下方。
