@@ -1,3 +1,5 @@
+【ryh注：分成三步：先从mongodb官网下载.msi文件，并进行安装。这个.msi安装的过程很粗糙，并没有包含配置数据目录和注册Windows Service的步骤。然后用dp2Installer里面的安装mongodb功能来完成配置和安装，最后再在library.xml设置对应的访问参加（通过library实例的设置按钮进行设置即可）】
+
 
 ### MongoDB下载地址
 
