@@ -92,3 +92,21 @@ itemRecord 是一个 ItemRecord 类型的变量：
 account 是一个 Acccount 类型的变量：
 (略)
 
+这是一段示范的脚本代码：
+```
+javascript:
+if (readerRecord == null)
+{
+	result = "no";
+	message = "因没有提供具体的读者记录，无法判断是否允许外借";
+}
+else
+{
+    if (readerRecord.ReaderType == "本科生")
+	result = "yes";
+    else
+	result = "no";
+
+    message = "读者类型为 " + readerRecord.ReaderType;
+}
+```
