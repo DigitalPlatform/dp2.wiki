@@ -64,3 +64,6 @@ v3:[http://dp2003.com/stackroomeditor/v3/publish.htm](http://dp2003.com/stackroo
 v2:[[http://dp2003.com/gcatlite/v2/publish.htm]]
 
 v3:[[http://dp2003.com/gcatlite/v3/publish.htm]]
+
+## ChordInstaller
+http://dp2003.com/chordinstaller/v1/publish.htm
