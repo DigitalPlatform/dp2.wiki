@@ -63,3 +63,32 @@ itemAdditionalFroms 属性定义了借书和还书时候可以使用的附加册
 unique 元素用于定义书目库的查重空间。unique 是个容器元素，其下可以包含一个或者多个 space 元素。每个 space 元素负责定义一个查重空间。
 
 space 元素的 dbnames 属性的值为数据库名称，多个数据库名以逗号分隔。space 元素 dbnames 属性中指定的若干书目库，这些书目库中的记录互相都不允许重复。也就是说，一旦其中一个书目库中有了一条书目记录，其它书目库中就不允许再创建同样的书目记录。同一个书目库中的记录之间也不允许重复。重复是靠书目记录中的 997 字段来比对判断的。dp2library 在创建或者覆盖书目记录的时候，会自动根据特征字段创建一个 997 字段。
+
+# locationTypes 元素 -- 定义馆藏地信息
+
+```
+    <locationTypes>
+        <item canborrow="yes" itemBarcodeNullable="yes">保存本库</item>
+        <item canborrow="no" itemBarcodeNullable="yes">阅览室</item>
+        <item canborrow="javascript:result='yes';" itemBarcodeNullable="yes">流通库</item>
+        <item canborrow="yes" itemBarcodeNullable="yes">测试库</item>
+        <library code="海淀分馆">
+            <item canborrow="yes" itemBarcodeNullable="no">流通库</item>
+            <item canborrow="yes" itemBarcodeNullable="no">班级书架</item>
+        </library>
+    </locationTypes>
+```
+其中 item/@canborrow 属性定义了一个馆藏地的图书是否允许外借。属性值可以是 'yes' 或 'no'，或者一段脚本，例如 `javascript:result='yes';`
+
+javascript 脚本被触发执行前，宿主给准备好了 account readerRecord itemRecord 三个变量。
+脚本通过 result 变量返回 'yes' 或 'no' 表示是否允许外借。如果脚本中没有定义这个变量，默认 'no' 的效果。
+此外，脚本返回前，可以设置变量 message 的值，这是一个字符串，宿主会用到 Borrow() 或者 GetEntities() API 的返回值中。
+注意脚本函数可能会被 GetEntities() API 调用(当 strStyle 中包含 'opac' 时)，但此种情况下 readerRecord 变量值为 null，需留意在 javascript 代码中用 if (readerRecord == null) 来处理此种状态。
+
+readerRecord 是一个 ReaderRecord 类型的变量：
+(略)
+itemRecord 是一个 ItemRecord 类型的变量：
+(略)
+account 是一个 Acccount 类型的变量：
+(略)
+
