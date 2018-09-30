@@ -1,34 +1,26 @@
-dp2Kernel, dp2Library, dp2OPAC这三个服务器的升级是通过dp2Installer工具完成的，在服务器上启动dp2Installer，如果dp2Installer有新版本，会出现更新提示，升级完dp2Installer之后，dp2Installer会负责3个服务器模块的升级。
+dp2Kernel, dp2Library, dp2OPAC三个服务器的升级是通过 dp2Installer 实用工具完成的，在服务器上启动 dp2Installer，如果有新版本，会出现更新提示，待 dp2Installer 完成升级后，会负责三个服务器模块的升级。
 
-# 升级dp2Installer
+## 升级 dp2Installer
 
-### 一般升级步骤：
+dp2Installer 有新版本时，启动的瞬间可能会提示升级，这个几率较小。更大的可能，总要反复启动 dp2Installer 几次，才会出现升级提示。如果启动 dp2Installer 没有出现更新提示，请退出 dp2Installer，再次启动 dp2Installer。如果依然没有出现提示，反复“退出-启动”这样操作两次以上，直到出现更新提示为止。
 
-1）启动dp2Installer，如果dp2Installer有新版本，会出现更新提示，点 确定 按钮，显示更新dp2 Installer的进度条。
+【说明】ClickOnce 可以设定每次启动 dp2installer 都先检查是否有新版本，但这样容易导致在网络不好的时候，很长时间启动不起来（因为正在检查版本）。为了避免这种情况，后来实际上配置成，ClickOnce 先主动启动 dp2installer，然后酝酿检查新版本。所谓酝酿，就是你第二次再启动 dp2installer，它就会检查新版本。
 
-2）dp2Installer更新完成后，Windows弹出提示页面，点 仍要运行。
+如果反复多次，始终没有出现 dp2Installer 更新提示，那么建议通过dp2003.com的[ClickOnce安装地址](http://dp2003.com/dp2Installer/v3/publish.htm)重新安装一次 dp2Installer，这样即强制升级 dp2Installer。
 
-3）dp2Installer被打开，弹出提示窗口，列出有新版本的模块，询问是否升级，点 是 按钮。
+## 通过 dp2Installer 升级dp2三个服务器模块
 
-4）dp2Installer会升级对应的服务器模块，窗口显示升级的过程，升级完成后，显示升级结束以及完成的时间。
+1）反复启动 dp2Installer，直至出现升级提示，点 确定 按钮，显示更新 dp2 Installer 的进度条。
 
-5）打开dp2内务连上服务器，访问正常。
+2）dp2Installer 更新完成后，Windows弹出提示页面，点 仍要运行 打开 dp2Installer。
 
-【注意】如果在第三步询问是否升级时点了 否 ，可以不用重新打开dp2Installer，点菜单 文件/自动升级全部产品，在弹出的窗口点 是 也可以完成三个服务器的升级。
+3）在 dp2Installer 窗口，弹出询问是否升级的对话框，点 是 关闭对话框。
 
-### 异常处理：
+4）dp2Installer 逐个升级服务器，用户在窗口可以看到升级的过程。
 
-如果没有出现更新提示，请退出dp2Installer，再次启动dp2Installer。如果依然没有出现提示，反复退出启动这样操作几次，直到出现更新提示为止。
+5）三个服务器升级完成后，打开 dp2 内务连上服务器，访问正常。
 
-如果反复多次，一直没有出现dp2Installer更新提示，那么通过dp2003.com的[ClickOnce安装地址](http://dp2003.com/dp2Installer/v3/publish.htm)重新安装一次dp2Installer，这样即强制升级dp2Installer，dp2Installer升级后会负责3个服务器模块的升级。
+至此，三个服务器的升级就顺利完成了！
 
-
-
-
-
-
-
-
-
-
+【注意】如果在第三步询问是否升级时点了 否 ，可以不用重新启动 dp2Installer，直接点菜单 文件/自动升级全部产品，在弹出的窗口点 是 也可以完成三个服务器的升级。
 
