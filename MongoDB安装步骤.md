@@ -23,7 +23,7 @@ ryh注：分成2步：先从mongodb官网下载.msi文件，并进行安装。�
 
 **（注意！一定要把下图 Install MongoDB Compasss这个勾选项去掉，否则安装将花费大量时间安装）**
 
-插图
+<img src='http://dp2003.com/img/zj/mongodb110.png' width='480px'/>
 
 点击next下一步后，在下一个页面下点击install,按照提示直到MongoDB安装成功结束。
 
