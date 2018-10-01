@@ -11,9 +11,9 @@ ryh注：分成2步：先从mongodb官网下载.msi文件，并进行安装。�
 ### 下载地址：
   https://www.mongodb.com/download-center?jmp=nav#community 
 
-点击Community Server,在打开的窗口下系统会自动选择对应的系统版本，按图示点击DOWNLOAD图标。
+点击Community Server,在打开的窗口下系统会自动选择对应的系统版本，点击DOWNLOAD图标。
 
-安装软件
+###安装软件
 
 在安装界面点击2次next,到了Choose Setup Type界面，点击custom可以根据硬盘空间自定义选择安装在C盘或者其他盘。
 
@@ -34,12 +34,9 @@ ryh注：分成2步：先从mongodb官网下载.msi文件，并进行安装。�
  
 bindIp默认为127.0.0.1,   port默认为27017。不必修改（如果不是这个默认值，需要修改为图中参数）。
 
-<img src='http://dp2003.com/img/zj/MongoDB16.png' width='480px'/>
-
 <img src='http://dp2003.com/img/zj/MongoDB17.png' width='480px'/>
 
-
-5.配置dp2library.xml，我们可以在dp2installer里面点击菜单下的dp2library下的配置实例，选中实例，点击修改按钮，进入到 修改一个实例 的窗口。在最下方有一个 配置dp2library.xml 按钮，点击后，就可以选择 自动配置MongoDB参数 了。
+配置dp2library.xml，我们可以在dp2installer里面点击菜单下的dp2library下的配置实例，选中实例，点击修改按钮，进入到 修改一个实例 的窗口。在最下方有一个 配置dp2library.xml 按钮，点击后，就可以选择 自动配置MongoDB参数 了。
 
 
 <img src='http://dp2003.com/img/zj/my18-2.png' width='480px'/>
