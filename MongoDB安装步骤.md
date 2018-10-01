@@ -28,12 +28,12 @@ ryh注：分成2步：先从mongodb官网下载.msi文件，并进行安装。�
 点击next下一步后，在下一个页面下点击install,按照提示直到MongoDB安装成功结束。
 
 
-## 2.MongoDB的配置和安装
+## 2.通过dp2installer给MongoDB安装和配置
 
-我们最后打开Mongo_data目录（默认安装在c盘根目录下），通过dp2installer来安装MongoDB服务，具体我们可以打开dp2installer,选择菜单下的dp2library/工具/安装MongoDB,就可以自动启用MongoDB服务了，并且在Mongo_data目录下，我们可以查看到mongod.cfg文件打开后的参数如下
+，通过dp2installer来安装MongoDB服务，具体我们可以打开dp2installer,选择菜单下的dp2library/工具/安装MongoDB,就可以自动启用MongoDB服务了，并且在Mongo_data目录下，我们可以查看到mongod.cfg文件打开后的参数如下
  
 bindIp默认为127.0.0.1,   port默认为27017。不必修改（如果不是这个默认值，需要修改为图中参数）。
-
+我们最后打开Mongo_data目录（默认安装在c盘根目录下）
 <img src='http://dp2003.com/img/zj/mongodb111.png' width='300px'/>
 
 配置dp2library.xml，我们可以在dp2installer里面点击菜单下的dp2library下的配置实例，选中实例，点击修改按钮，进入到 修改一个实例 的窗口。在最下方有一个 配置dp2library.xml 按钮，点击后，就可以选择 自动配置MongoDB参数 了。
