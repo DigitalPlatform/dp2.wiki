@@ -13,7 +13,7 @@ ryh注：分成2步：先从mongodb官网下载.msi文件，并进行安装。�
 
 点击Community Server,在打开的窗口下系统会自动选择对应的系统版本，点击DOWNLOAD图标。
 
-###安装软件
+### 安装软件
 
 在安装界面点击2次next,到了Choose Setup Type界面，点击custom可以根据硬盘空间自定义选择安装在C盘或者其他盘。
 
