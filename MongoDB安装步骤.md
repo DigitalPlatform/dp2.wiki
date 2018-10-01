@@ -34,7 +34,7 @@ ryh注：分成2步：先从mongodb官网下载.msi文件，并进行安装。�
  
 bindIp默认为127.0.0.1,   port默认为27017。不必修改（如果不是这个默认值，需要修改为图中参数）。
 
-<img src='http://dp2003.com/img/zj/mongodb111.png' width='480px'/>
+<img src='http://dp2003.com/img/zj/mongodb111.png' width='300px'/>
 
 配置dp2library.xml，我们可以在dp2installer里面点击菜单下的dp2library下的配置实例，选中实例，点击修改按钮，进入到 修改一个实例 的窗口。在最下方有一个 配置dp2library.xml 按钮，点击后，就可以选择 自动配置MongoDB参数 了。
 
