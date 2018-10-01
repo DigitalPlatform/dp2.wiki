@@ -30,9 +30,9 @@ ryh注：分成2步：先从mongodb官网下载.msi文件，并进行安装。�
 
 ## 2.通过dp2installer给MongoDB安装和配置
 
-通过dp2installer来安装MongoDB服务，注册为Windows Service，具体步骤可以启动dp2installer,选择菜单下的dp2library/工具，点击 安装MongoDB，注册为Windows Service，并配置生成了Mongo_data目录。
+通过dp2installer来安装MongoDB服务，注册为Windows Service，具体步骤是：启动dp2installer,选择菜单下的dp2library/工具，点击 安装MongoDB，注册为Windows Service，并配置生成了Mongo_data目录。
 
-c盘根目录下可以查看到Mongo_data目录，打开目录下的mongod.cfg文件，参数如下：
+c盘根目录下可以查看到Mongo_data目录（默认安装到c盘），打开目录下的mongod.cfg文件，参数如下：
  
 bindIp默认为127.0.0.1,   port默认为27017。不必修改（如果不是这个默认值，需要修改为图中参数）。
 
