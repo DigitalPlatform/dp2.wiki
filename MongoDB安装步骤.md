@@ -6,13 +6,14 @@ ryh注：分成2步：先从mongodb官网下载.msi文件，并进行安装。�
 
 *** 
 
-### 1.MongoDB下载和安装
+## 1.MongoDB下载和安装
 
-1）下载地址：  https://www.mongodb.com/download-center?jmp=nav#community 
+### 下载地址：
+  https://www.mongodb.com/download-center?jmp=nav#community 
 
 点击Community Server,在打开的窗口下系统会自动选择对应的系统版本，按图示点击DOWNLOAD图标。
 
-2）安装软件
+安装软件
 
 在安装界面点击2次next,到了Choose Setup Type界面，点击custom可以根据硬盘空间自定义选择安装在C盘或者其他盘。
 
@@ -24,14 +25,12 @@ ryh注：分成2步：先从mongodb官网下载.msi文件，并进行安装。�
 
 插图
 
-点击next下一步后，在下一个页面下点击install,按照提示直到结束。
-
-3）到此MongoDB安装完毕。
+点击next下一步后，在下一个页面下点击install,按照提示直到MongoDB安装成功结束。
 
 
-### 2.MongoDB的配置和安装
+## 2.MongoDB的配置和安装
 
-4.我们最后打开Mongo_data目录（默认安装在c盘根目录下），通过dp2installer来安装MongoDB服务，具体我们可以打开dp2installer,选择菜单下的dp2library/工具/安装MongoDB,就可以自动启用MongoDB服务了，并且在Mongo_data目录下，我们可以查看到mongod.cfg文件打开后的参数如下
+我们最后打开Mongo_data目录（默认安装在c盘根目录下），通过dp2installer来安装MongoDB服务，具体我们可以打开dp2installer,选择菜单下的dp2library/工具/安装MongoDB,就可以自动启用MongoDB服务了，并且在Mongo_data目录下，我们可以查看到mongod.cfg文件打开后的参数如下
  
 bindIp默认为127.0.0.1,   port默认为27017。不必修改（如果不是这个默认值，需要修改为图中参数）。
 
