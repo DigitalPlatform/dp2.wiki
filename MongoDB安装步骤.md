@@ -13,7 +13,6 @@ ryh注：分成2步：先从mongodb官网下载.msi文件，并进行安装。�
 
 点击Community Server,在打开的窗口下系统会自动选择对应的系统版本，按图示点击DOWNLOAD图标。
 
-<img src='http://dp2003.com/img/zj/MongoDB02.png' width='480px'/>
 
 
 2.安装软件
@@ -26,8 +25,6 @@ ryh注：分成2步：先从mongodb官网下载.msi文件，并进行安装。�
 <img src='http://dp2003.com/img/zj/MongoDB09.png' width='480px'/>
 
 **（注意！一定要把下图 Install MongoDB Compasss这个勾选项去掉，否则安装将花费大量时间安装）**
-
-<img src='http://dp2003.com/img/zj/MongoDB11-2.png' width='480px'/>
 
 
 点击next下一步后，在下一个页面下点击install,按照提示直到结束。
