@@ -82,16 +82,16 @@ space 元素的 dbnames 属性的值为数据库名称，多个数据库名以�
 
 其中 item/@canreturn 属性定义了一个馆藏地的图书是否允许还回。属性值可以是 'yes' 或 'no'，或者一段脚本，例如 `javascript:result='yes';`。如果 canreturn 属性缺省，表示可以还回。
 
-javascript 脚本被触发执行前，宿主给准备好了 account readerRecord itemRecord 三个变量。
+javascript 脚本被触发执行前，宿主给准备好了 account patron item 三个变量。
 脚本通过 result 变量返回 'yes' 或 'no' 表示是否允许外借或者还回。
 
 对于外借情况，如果脚本中没有定义这个 result 变量，默认 'no' 的效果。
 此外，脚本返回前，可以设置变量 message 的值，这是一个字符串，宿主会用到 Borrow() 或者 GetEntities() API 的返回值中。
-注意脚本函数可能会被 GetEntities() API 调用(当 strStyle 中包含 'opac' 时)，但此种情况下 readerRecord 变量值为 null，需留意在 javascript 代码中用 if (readerRecord == null) 来处理此种状态。
+注意脚本函数可能会被 GetEntities() API 调用(当 strStyle 中包含 'opac' 时)，但此种情况下 patron 变量值为 null，需留意在 javascript 代码中用 if (patron == null) 来处理此种状态。
 
 对于还回情况，如果脚本中没有定义这个 result 变量，默认 'yes' 效果。此外，脚本返回前，可以设置变量 message 的值，这是一个字符串，宿主会用到 Return() API 的返回值中。
 
-readerRecord 是一个 ReaderRecord 类型的变量：
+patron 是一个 patronRecord 类型的变量：
 
 ```
     public class ReaderRecord : XmlRecord
@@ -125,7 +125,7 @@ readerRecord 是一个 ReaderRecord 类型的变量：
         public string access {get;}
 ```
 
-itemRecord 是一个 ItemRecord 类型的变量：
+item 是一个 ItemRecord 类型的变量：
 
 ```
     public class ItemRecord : XmlRecord
@@ -155,14 +155,13 @@ itemRecord 是一个 ItemRecord 类型的变量：
     }
 ```
 
-account 是一个 Acccount 类型的变量：
+account 是一个 AcccountRecord 类型的变量：
 ```
 
     // 帐户信息
-    public class Account
+    public class AccountRecord
     {
         public string Location {get;}	// 工作台号
-        public XmlElement XmlNode {get;}	// library.xml 文件中 account 元素的节点
         public string LoginName {get;}  // 登录名 带有前缀的各种渠道的登录名字
         public string Type {get;}
         public string Rights {get;set;}	// 用户权限
@@ -171,11 +170,11 @@ account 是一个 Acccount 类型的变量：
         public string UserID {get;}  // 用户唯一标识。对于读者，这就是证条码号
         public string Binding {get;} // 
         public string Barcode {get;} // 证条码号。对于读者型的帐户有意义
-        public string Name {get}    // 姓名。对于读者型的帐户有意义
+        public string Name {get;}    // 姓名。对于读者型的帐户有意义
         public string DisplayName {get;} // 显示名。对于读者型的帐户有意义
         public string PersonalLibrary {get;}  // 书斋名。对于读者型的帐户有意义
-        public XmlDocument ReaderDom {get;};    // 如果是读者帐户，这里是读者记录的 XmlDocument 对象
-        public string ReaderDomPath {get;}   // 读者记录路径
+        public XmlDocument PatronDom {get;}    // 如果是读者帐户，这里是读者记录的 XmlDocument 对象
+        public string PatronDomPath {get;}   // 读者记录路径
         public string RightsOrigin {get;}	 // 最原始的权限定义
     }
 ```
@@ -183,18 +182,18 @@ account 是一个 Acccount 类型的变量：
 这是一段示范 canborrow 属性的脚本代码：
 ```
 javascript:
-if (readerRecord == null)
+if (patron == null)
 {
 	result = "no";
 	message = "因没有提供具体的读者记录，无法判断是否允许外借";
 }
 else
 {
-    if (readerRecord.ReaderType == "本科生")
+    if (patron.readerType == "本科生")
 	result = "yes";
     else
 	result = "no";
 
-    message = "读者类型为 " + readerRecord.ReaderType;
+    message = "读者类型为 " + patron.readerType;
 }
 ```
