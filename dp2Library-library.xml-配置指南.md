@@ -70,7 +70,7 @@ space 元素的 dbnames 属性的值为数据库名称，多个数据库名以�
     <locationTypes>
         <item canborrow="yes" itemBarcodeNullable="yes">保存本库</item>
         <item canborrow="no" itemBarcodeNullable="yes">阅览室</item>
-        <item canborrow="javascript:result='yes';" itemBarcodeNullable="yes">流通库</item>
+        <item canborrow="javascript:result='yes';" canreturn="javascript:result='yes';" itemBarcodeNullable="yes">流通库</item>
         <item canborrow="yes" itemBarcodeNullable="yes">测试库</item>
         <library code="海淀分馆">
             <item canborrow="yes" itemBarcodeNullable="no">流通库</item>
@@ -78,12 +78,18 @@ space 元素的 dbnames 属性的值为数据库名称，多个数据库名以�
         </library>
     </locationTypes>
 ```
-其中 item/@canborrow 属性定义了一个馆藏地的图书是否允许外借。属性值可以是 'yes' 或 'no'，或者一段脚本，例如 `javascript:result='yes';`
+其中 item/@canborrow 属性定义了一个馆藏地的图书是否允许外借。属性值可以是 'yes' 或 'no'，或者一段脚本，例如 `javascript:result='yes';`。如果 canborrow 属性缺省，表示不可以外借。
+
+其中 item/@canreturn 属性定义了一个馆藏地的图书是否允许还回。属性值可以是 'yes' 或 'no'，或者一段脚本，例如 `javascript:result='yes';`。如果 canreturn 属性缺省，表示可以还回。
 
 javascript 脚本被触发执行前，宿主给准备好了 account readerRecord itemRecord 三个变量。
-脚本通过 result 变量返回 'yes' 或 'no' 表示是否允许外借。如果脚本中没有定义这个变量，默认 'no' 的效果。
+脚本通过 result 变量返回 'yes' 或 'no' 表示是否允许外借或者还回。
+
+对于外借情况，如果脚本中没有定义这个 result 变量，默认 'no' 的效果。
 此外，脚本返回前，可以设置变量 message 的值，这是一个字符串，宿主会用到 Borrow() 或者 GetEntities() API 的返回值中。
 注意脚本函数可能会被 GetEntities() API 调用(当 strStyle 中包含 'opac' 时)，但此种情况下 readerRecord 变量值为 null，需留意在 javascript 代码中用 if (readerRecord == null) 来处理此种状态。
+
+对于还回情况，如果脚本中没有定义这个 result 变量，默认 'yes' 效果。此外，脚本返回前，可以设置变量 message 的值，这是一个字符串，宿主会用到 Return() API 的返回值中。
 
 readerRecord 是一个 ReaderRecord 类型的变量：
 (略)
