@@ -94,11 +94,39 @@ javascript 脚本被触发执行前，宿主给准备好了 account readerRecord
 readerRecord 是一个 ReaderRecord 类型的变量：
 (略)
 itemRecord 是一个 ItemRecord 类型的变量：
-(略)
+
+```
+    public class ItemRecord : XmlRecord
+    {
+        public string refID {get;}
+        public string parent {get;}
+        public string barcode {get;}
+        public string state {get;}
+        public string publishTime {get;}
+        public string location {get;}
+        // 加工后纯净的 location 内容，不包含 '#reservation' 部分
+        public string pureLocation {get;}
+        public string seller {get;}
+        public string source {get;}
+        public string price {get;}
+        public string bookType {get;}
+        public string registerNo {get;}
+        public string comment {get;}
+        public string mergeComment {get;}
+        public string batchNo {get;}
+        public string volume {get;}
+        public string accessNo {get;}
+        public string intact {get;}
+        public string bindingCost {get;}
+        public string oldRefID {get;}
+        public string shelfNo {get;}
+    }
+```
+
 account 是一个 Acccount 类型的变量：
 (略)
 
-这是一段示范的脚本代码：
+这是一段示范 canborrow 属性的脚本代码：
 ```
 javascript:
 if (readerRecord == null)
