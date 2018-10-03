@@ -156,7 +156,29 @@ itemRecord 是一个 ItemRecord 类型的变量：
 ```
 
 account 是一个 Acccount 类型的变量：
-(略)
+```
+
+    // 帐户信息
+    public class Account
+    {
+        public string Location {get;}	// 工作台号
+        public XmlElement XmlNode {get;}	// library.xml 文件中 account 元素的节点
+        public string LoginName {get;}  // 登录名 带有前缀的各种渠道的登录名字
+        public string Type {get;}
+        public string Rights {get;set;}	// 用户权限
+        public string AccountLibraryCode {get;} // 账户所从属的馆代码 
+        public string Access {get;}  // 存取权限代码
+        public string UserID {get;}  // 用户唯一标识。对于读者，这就是证条码号
+        public string Binding {get;} // 
+        public string Barcode {get;} // 证条码号。对于读者型的帐户有意义
+        public string Name {get}    // 姓名。对于读者型的帐户有意义
+        public string DisplayName {get;} // 显示名。对于读者型的帐户有意义
+        public string PersonalLibrary {get;}  // 书斋名。对于读者型的帐户有意义
+        public XmlDocument ReaderDom {get;};    // 如果是读者帐户，这里是读者记录的 XmlDocument 对象
+        public string ReaderDomPath {get;}   // 读者记录路径
+        public string RightsOrigin {get;}	 // 最原始的权限定义
+    }
+```
 
 这是一段示范 canborrow 属性的脚本代码：
 ```
