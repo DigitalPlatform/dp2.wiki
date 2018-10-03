@@ -92,7 +92,39 @@ javascript 脚本被触发执行前，宿主给准备好了 account readerRecord
 对于还回情况，如果脚本中没有定义这个 result 变量，默认 'yes' 效果。此外，脚本返回前，可以设置变量 message 的值，这是一个字符串，宿主会用到 Return() API 的返回值中。
 
 readerRecord 是一个 ReaderRecord 类型的变量：
-(略)
+
+```
+    public class ReaderRecord : XmlRecord
+    {
+        public string refID {get;}
+        public string libraryCode {get;}
+        public string barcode {get;}
+        public string state {get;}
+        public string readerType {get;}
+        public string createDate {get;}
+        public string expireDate {get;}
+        public string name {get;}
+        public string namePinyin {get;}
+        public string gender {get;}
+        public string dateOfBirth {get;}
+        public string idCardNumber {get;}
+        public string department {get;}
+        public string post {get;}
+        public string address {get;}
+        public string tel {get;}
+        public string email {get;}
+        public string comment {get;}
+        public string hire {get;}
+        public string cardNumber {get;}
+        public string preference {get;}
+        public string nation {get;}
+        public string fingerprint {get;}
+        public string rights {get;}
+        public string personalLibrary {get;}
+        public string friends {get;}
+        public string access {get;}
+```
+
 itemRecord 是一个 ItemRecord 类型的变量：
 
 ```
