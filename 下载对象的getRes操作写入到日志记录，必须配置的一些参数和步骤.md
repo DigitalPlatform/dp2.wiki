@@ -4,7 +4,7 @@
 
 2.给单机版library数据目录下的library.xml的元素  `<object writeGetResOperLog="false" /> `修改为`<object writeGetResOperLog="true" /> `   （配置完成后，要重启一下library服务。单机版退出xe，重启）
 
-3.给单机版OPAC的opac.xml根元素下配置参数`<searchLog enable="hitcount,log" />`，这样使得记录对象访问日志。(注意配置完成后，回收一下IIS的OPAC应用池）。
+3.给单机版OPAC的数据目录下的opac.xml文件的根元素配置参数`<searchLog enable="hitcount,log" />`，这样使得记录对象访问日志。(注意配置完成后，回收一下IIS的OPAC应用池）。
 
 4.在dp2内务，给一条书目下创建一个对象1.docx，并且创建856字段，对象和856字段不设置任何权限。
 
@@ -20,7 +20,7 @@
 
 2.给实例的library_data数据目录下的library.xml的元素  `<object writeGetResOperLog="false" /> `修改为`<object writeGetResOperLog="true" /> `   （配置完成后，要重启一下library服务。单机版退出xe，重启）
 
-3.给单机版OPAC的opac.xml根元素下配置参数`<searchLog enable="hitcount,log" />`，这样使得记录对象访问日志。(注意配置完成后，回收一下IIS的OPAC应用池）。
+3.给dp2OPAC数据目录中的opac.xml文件配置参数。打开opac.xml，在根元素下配置参数`<searchLog enable="hitcount,log" />`，这样使得记录对象访问日志。(注意配置完成后，回收一下IIS的OPAC应用池）。
 
 (上述第3步骤如果不配log,日志会记录到普通库，如果配置了log,日志会记录到MongoDB库。)
 
