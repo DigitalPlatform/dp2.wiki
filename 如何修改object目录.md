@@ -15,4 +15,4 @@
         </database>
 ```
 
-注意修改了object目录，要重启下dp2library服务。
+**注意:先今年dp2kernel服务，再修改object目录配置，最后重启dp2kernel服务。**
