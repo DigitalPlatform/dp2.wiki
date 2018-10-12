@@ -9,7 +9,7 @@
                 </datasource>
                 <seed>31</seed>
                 <sqlserverdb name="dp2kernel_t1_dprms_1_db" />
-                <object dir='C:\dp2\t1-object'/>
+                <object dir='C:\dp2\object'/>
             </property>
             ...
         </database>
