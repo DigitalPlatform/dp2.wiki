@@ -4,3 +4,4 @@
 |改进日期|相关功能|解决了什么问题|用户如何操作后，可以使用新功能|相关文档|
 |-|-|-|-|-|
 |2018.10.23|opac报表显示年份|-|-|-|
+|2018.10.23|dp2libraryxe从大备份恢复功能测试|解决单机版不能从大备份恢复的问题|dp2libraryxe升级到最新版本（library service 版本号 3.8.6869.36168以上）|https://github.com/DigitalPlatform/dp2/issues/166|
