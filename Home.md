@@ -117,7 +117,7 @@
   * [[OPAC检索数据库配置]]
 
 * dp2Catalog使用--基础操作（一级）
-  * [dp2Catalog用外部详细记录替换已有书目记录](https://github.com/DigitalPlatform/dp2/issues/169)
+  * [dp2Catalog用外部详细记录替换已有书目记录-issue169](https://github.com/DigitalPlatform/dp2/issues/169)
 
 * 应用--管理员（二级）
   * [如何在dp2内务的读者统计窗下新建一个统计方案](如何在dp2内务的读者统计窗下新建一个统计方案)
