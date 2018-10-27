@@ -26,6 +26,7 @@ dp2OPAC 数据目录中的 webui.xml 配置文件，负责配置页面外观方�
 		</library>
 	</libraries>
 ```
+(2018/10/27-renyh注：logoText属性值为OPAC左上角显示的图书馆名称）
 
 ## libraries 元素
 libraries 元素是个容器元素，其下有若干 library 元素定义分馆，每个 library 元素负责定义一个分馆。
