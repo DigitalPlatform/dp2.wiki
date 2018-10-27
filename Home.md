@@ -9,6 +9,7 @@
   * [[何时写Wiki何时写Issue]]
   * [GitHub Wiki 页面写作小知识](GitHub-Wiki-页面写作小知识)
   * [[维护知识]]
+  * [Microsoft .NET Framework 下载](https://github.com/DigitalPlatform/dp2/issues/121)
 
 * 安装--管理员（一级）
   * [dp2 系统各模块安装发行包地址](dp2-系统各模块安装发行包地址)
