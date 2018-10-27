@@ -1,1 +1,1 @@
-todo
+2018/10/26 [关于查重空间unique 元素的配置说明](https://github.com/DigitalPlatform/dp2/issues/179)
