@@ -29,6 +29,7 @@
   * [如何部署微信公众号](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
   * [如果部署Z39.50服务器](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
   * [如何安装著者号码服务功能](https://github.com/DigitalPlatform/dp2/issues/111)
+  * [dp2library 中如何安装拼音服务功能](https://github.com/DigitalPlatform/dp2/issues/98)
 
 * 备份与恢复--管理员（一级）
   * [[大备份操作说明]]
