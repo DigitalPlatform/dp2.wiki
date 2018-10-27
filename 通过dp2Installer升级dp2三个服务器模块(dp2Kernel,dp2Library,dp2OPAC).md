@@ -14,7 +14,7 @@ dp2Installer 有新版本时，启动的瞬间可能会提示升级，这个几�
 
 2）dp2Installer 更新完成后，Windows弹出提示页面，点 仍要运行 打开 dp2Installer。
 
-3）在 dp2Installer 窗口，弹出询问是否升级的对话框，点 是 关闭对话框。
+3）在 dp2Installer 窗口，弹出询问是否升级dp2Kernel、dp2Library、dp2OPAC三个模块的对话框，点 是 关闭对话框。
 
 4）dp2Installer 逐个升级服务器，用户在 dp2Installer 窗口可以看到升级的过程。
 
