@@ -49,6 +49,7 @@
   * [[下载对象的getRes操作写入到日志记录，必须配置的一些参数和步骤]]
   * [关于出纳操作的存取定义-issue178](https://github.com/DigitalPlatform/dp2/issues/178)
   * [配置用户对数据库及marc记录的访问权限-issue164](https://github.com/DigitalPlatform/dp2/issues/164)
+  * [班级书架简明应用指南](https://github.com/DigitalPlatform/dp2/issues/95)
 
 
 * 配置--管理员（一级）
