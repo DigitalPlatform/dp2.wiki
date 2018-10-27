@@ -6,9 +6,11 @@
 2018/10/23 21:41:30 dp2library 和 dp2libraryxe更新， GetBiblioSummary() API 可以用登录号获取书目摘要了。https://github.com/DigitalPlatform/dp2/issues/175 
 
 
-为了及时向用户单位公布dp2系统升级和改进进程，拟定本表格。
 
 ***
+为了及时向用户单位公布dp2系统升级和改进进程，拟定本表格。
+
+
 |改进日期|相关功能|解决了什么问题|用户如何操作后，可以使用新功能|相关文档|
 |-|-|-|-|-|
 |2018.10.23|opac统计报表图动态显示年份|可以自动更新最新年份了，不必手动更改配置文件|升级dp2installer到最新版本即可|[统计图启用宏函数](https://github.com/DigitalPlatform/dp2/issues/167)|
