@@ -9,12 +9,13 @@
   * [[何时写Wiki何时写Issue]]
   * [GitHub Wiki 页面写作小知识](GitHub-Wiki-页面写作小知识)
   * [[维护知识]]
-  * [Microsoft .NET Framework 下载](https://github.com/DigitalPlatform/dp2/issues/121)
+
 
 * 安装--管理员（一级）
   * [dp2 系统各模块安装发行包地址](dp2-系统各模块安装发行包地址)
   * [dp2 V2 整体介绍](dp2-V2-整体介绍)
   * [[dp2系统服务器环境准备]]
+  * [Microsoft .NET Framework 下载](https://github.com/DigitalPlatform/dp2/issues/121)
   * [MySQL8.0安装步骤及注意事项](MySQL8.0安装步骤及注意事项)
   * [MongoDB安装步骤](MongoDB安装步骤)
   * [服务器模块部署](dp2图书馆集成系统-V2—服务器模块部署)
