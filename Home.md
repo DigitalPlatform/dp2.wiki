@@ -126,10 +126,6 @@
   * [[SetReaderInfo()接口参数说明]]
   * [[如何修改object目录]]
 
-* API--管理员（二级）
-  * [dp2Library API 大全](dp2Library-API-大全)
-  * [[dp2library通道管理]]
-
 * 与第三方对接--管理员（二级）
   * 自助机对接
   * 一卡通对接
@@ -137,11 +133,16 @@
   * 读者同步
   * 单点登录
 
+
 * 编译流程--开发（一级）
   * [dp2Installer 编译流程说明](dp2Installer-编译流程说明)
   * [dp2LibraryXE 编译流程说明](dp2LibraryXE-编译流程说明)
   * [dp2Circulation 编译流程说明](dp2Circulation-编译流程说明)
   * [序列号机制说明](序列号机制说明)
+
+* API--开发（一级）
+  * [dp2Library API 大全](dp2Library-API-大全)
+  * [[dp2library通道管理]]
 
 * 安全策略
   * [[读者记录密码安全策略]]
