@@ -42,6 +42,8 @@
   * [[如何修改浏览列]]
   * [总分馆配置](创建分馆操作说明)
   * [[下载对象的getRes操作写入到日志记录，必须配置的一些参数和步骤]]
+  * 关于出纳操作的存取定义 https://github.com/DigitalPlatform/dp2/issues/178
+  * 配置用户对数据库及marc记录的访问权限 https://github.com/DigitalPlatform/dp2/issues/164
 
 
 * 配置--管理员（一级）
