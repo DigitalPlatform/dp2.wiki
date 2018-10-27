@@ -31,6 +31,8 @@
   * [如何安装著者号码服务功能](https://github.com/DigitalPlatform/dp2/issues/111)
   * [dp2library 中如何安装拼音服务功能](https://github.com/DigitalPlatform/dp2/issues/98)
   * [如何查看dp2library 和 dp2libraryxe 的失效期](https://github.com/DigitalPlatform/dp2/issues/181)
+  * [MSMQ配置说明](https://github.com/DigitalPlatform/dp2/issues/92)
+
 * 备份与恢复--管理员（一级）
   * [[大备份操作说明]]
   * [[如何用大备份恢复系统]]
