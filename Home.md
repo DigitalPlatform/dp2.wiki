@@ -142,10 +142,11 @@
 
 * API--开发（一级）
   * [dp2Library API 大全](dp2Library-API-大全)
-  * [[dp2library通道管理]]
+  * [[dp2library通道管理]](https://github.com/DigitalPlatform/dp2/issues/49)
 
 * 安全策略
   * [[读者记录密码安全策略]]
+  * [读者证号直接使用学籍号，是否有信息安全性问题]
 
 * 实用知识
   * [如何将一个函数库以 nuget 包发布](如何将一个函数库以-nuget-包发布)
