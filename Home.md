@@ -117,7 +117,7 @@
   * [[OPAC检索数据库配置]]
 
 * dp2Catalog使用--基础操作（一级）
-  * [[dp2Catalog 用外部详细记录替换已有书目记录]]
+  * [dp2Catalog用外部详细记录替换已有书目记录](https://github.com/DigitalPlatform/dp2/issues/169)
 
 * 应用--管理员（二级）
   * [MarcQuery 脚本使用方法](MarcQuery-脚本使用方法)
