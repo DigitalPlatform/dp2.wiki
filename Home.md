@@ -13,11 +13,7 @@
   * [[服务器多实例安装]]
 
 
-* 编译流程
-  * [dp2Installer 编译流程说明](dp2Installer-编译流程说明)
-  * [dp2LibraryXE 编译流程说明](dp2LibraryXE-编译流程说明)
-  * [dp2Circulation 编译流程说明](dp2Circulation-编译流程说明)
-  * [序列号机制说明](序列号机制说明)
+
 
 * 配置
   * [dp2Library library.xml 配置指南](dp2Library-library.xml-配置指南)
@@ -36,7 +32,11 @@
 * API
   * [dp2Library API 大全](dp2Library-API-大全)
   * [[dp2library通道管理]]
-
+* 编译流程
+  * [dp2Installer 编译流程说明](dp2Installer-编译流程说明)
+  * [dp2LibraryXE 编译流程说明](dp2LibraryXE-编译流程说明)
+  * [dp2Circulation 编译流程说明](dp2Circulation-编译流程说明)
+  * [序列号机制说明](序列号机制说明)
 * 安全策略
   * [[读者记录密码安全策略]]
 
