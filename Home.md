@@ -23,8 +23,8 @@
   * [[如何卸载dp2服务器模块]]
   * [单机版服务器的安装](文档-单机版服务器的安装)
   * [如何制作 dp2Installer 离线安装包](如何制作-dp2Installer-离线安装包)
-  * 如何部署微信公众号
-  * 如果部署Z39.50服务器
+  * [如何部署微信公众号](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
+  * [如果部署Z39.50服务器](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
 
 * 备份与恢复--管理员（一级）
   * [[大备份操作说明]]
