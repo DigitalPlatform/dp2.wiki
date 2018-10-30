@@ -20,7 +20,7 @@
   * [MongoDB安装步骤](MongoDB安装步骤)
   * [服务器模块部署](dp2图书馆集成系统-V2—服务器模块部署)
   * [dp2内务安装](dp2图书馆集成系统-V3—dp2内务安装)
-  * [dp2服务器模块升级](通过dp2Installer升级dp2三个服务器模块(dp2Kernel,dp2Library,dp2OPAC))
+  * [[通过dp2Installer升级dp2服务器模块]]
   * [[dp2内务如何升级]]
   * [[服务器多实例安装]]
   * [[如何卸载dp2服务器模块]]
