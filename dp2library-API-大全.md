@@ -1,3 +1,9 @@
+目录：
+
+[dp2library API GetMessage()](dp2library API GetMessage())
+
+
+
 ## GetSearchResult() -- 获得结果集内的记录
 
 然后用 API GetSearchResult() 获得结果集中的命中记录。
