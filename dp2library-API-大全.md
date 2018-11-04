@@ -1,6 +1,6 @@
 # 目录：
 
-* [GetMessage](dp2library-API-GetMessage())
+* [GetMessage 获取 dpmail 邮箱消息，或 MSMQ 消息](dp2library-API-GetMessage())
 
 
 
