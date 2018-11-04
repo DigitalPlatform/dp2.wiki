@@ -1,6 +1,6 @@
 # 目录：
 
-* [dp2library API GetMessage](dp2library-API-GetMessage)
+* [GetMessage](dp2library-API-GetMessage())
 
 
 
