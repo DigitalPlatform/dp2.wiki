@@ -154,6 +154,10 @@
   * [dp2Library API 大全](dp2Library-API-大全)
   * [[dp2library通道管理]](https://github.com/DigitalPlatform/dp2/issues/49)
 
+
+* 数据格式
+  * [[书目转储文件格式]]
+
 * 安全策略
   * [[读者记录密码安全策略]]
   * [读者证号直接使用学籍号，是否有信息安全性问题]
