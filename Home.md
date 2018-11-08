@@ -63,7 +63,7 @@
   * [dp2OPAC 中如何定制静态检索页面](dp2OPAC-中如何定制静态检索页面)
   * [dp2OPAC 统计图配置指南](dp2OPAC-统计图配置指南)
   * [dp2Circulation 书目查询窗](内务-书目查询-窗口)
-  * [dp2Circulation 实体查询窗-issue198](https://github.com/DigitalPlatform/dp2/issues/198)
+  * [dp2Circulation 如何在实体查询窗新增检索点-issue198](https://github.com/DigitalPlatform/dp2/issues/198)
   * [dp2Circulation 打印订单窗](内务-打印订单-窗口)
   * [dp2Circulation 打印装订单窗](内务-打印装订单-窗口)
   * [dp2Circulation 打印财产帐窗](内务-打印财产帐-窗口)
