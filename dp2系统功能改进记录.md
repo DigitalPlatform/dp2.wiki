@@ -1,3 +1,6 @@
+2018/11/07 dp2library 和 dp2libraryxe 更新，打印验收单从总价，总码洋，更改为总验收价，总码洋，总册价https://github.com/DigitalPlatform/dp2/issues/195
+
+
 2018/10/26 22:06:05 dp2library 和 dp2libraryxe 更新，当查重空间unique 元素检查超过1个时，系统报错和挂起 https://github.com/DigitalPlatform/dp2/issues/179 
 
 2018/10/23 21:46:42 dp2circulation 更新。最新版本消除了种册窗用摄像头(高拍仪)捕获封面图象时的内存泄露问题。https://github.com/DigitalPlatform/dp2/issues/176
