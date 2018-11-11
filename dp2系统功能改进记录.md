@@ -1,3 +1,6 @@
+2018/11/10 15:41:34 dp2circulation 更新了。改进了批修改册窗，在动作参数对话框，装入后输入焦点自动切换到增加了：册信息编辑器-登录号。方便对现有图书根据册条码登记RFID标签UID。
+https://github.com/DigitalPlatform/dp2/issues/205
+
 2018/11/10 15:25:08 dp2installer 和 dp2libraryxe 更新了，解决了dp2OPAC 新书通报刷新缓存的问题。https://github.com/DigitalPlatform/dp2/issues/207
 
 2018/11/07 dp2library 和 dp2libraryxe 更新，打印验收单从总价，总码洋，更改为总验收价，总码洋，总册价https://github.com/DigitalPlatform/dp2/issues/195
