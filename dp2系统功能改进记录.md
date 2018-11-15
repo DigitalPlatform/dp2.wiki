@@ -1,3 +1,6 @@
+2018/11/13 dp2installer 和 dp2libraryxe 更新了。改进了 dp2 系统中外部电子资源在 856 字段的著录方式，在不设置maps856u序列号的情况下，书目设置一个856字段，通过修改library.xml文件，可以实现一个856字段匹配一个锚点链接；配置maps856u序列号后，书目配置一个856字段，可以通过修改library.xml文件实现一个856字段匹配多个锚点链接。 
+https://github.com/DigitalPlatform/dp2/issues/43
+
 2018/11/10 15:41:34 dp2circulation 更新了。改进了批修改册窗，在动作参数对话框，装入后输入焦点自动切换到增加了：册信息编辑器-登录号。方便对现有图书根据册条码登记RFID标签UID。
 https://github.com/DigitalPlatform/dp2/issues/205
 
