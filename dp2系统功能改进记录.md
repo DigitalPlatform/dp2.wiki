@@ -1,3 +1,5 @@
+2018/11/16 19:05:27 dp2installer更新了，修改了 dp2kernel 里 CacellationToken 用法的地方，使得dp2kernel内存稳定。
+
 2018/11/13 dp2installer 和 dp2libraryxe 更新了。改进了 dp2 系统中外部电子资源在 856 字段的著录方式，在不设置maps856u序列号的情况下，书目设置一个856字段，通过修改library.xml文件，可以实现一个856字段匹配一个锚点链接；配置maps856u序列号后，书目配置一个856字段，可以通过修改library.xml文件实现一个856字段匹配多个锚点链接。 
 https://github.com/DigitalPlatform/dp2/issues/43
 
