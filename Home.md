@@ -36,7 +36,8 @@
 
 * 备份与恢复--管理员（一级）
   * [[如何进行系统大备份]]
-  * [[如何用大备份恢复系统]]
+  * [dp2LibraryXE 从大备份恢复系统-issue217](https://github.com/DigitalPlatform/dp2/issues/217)
+  * [dp2Installer 从大备份恢复系统-issue218](https://github.com/DigitalPlatform/dp2/issues/218)
   * [[用操作日志恢复系统过程]]
 
 * dp2library应用服务器基础配置--管理员（一级）
