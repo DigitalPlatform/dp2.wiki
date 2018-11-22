@@ -47,6 +47,11 @@ v2:[http://dp2003.com/UpgradeDt1000ToDp2/V2/publish.htm](http://dp2003.com/Upgra
 
 v3:[http://dp2003.com/UpgradeDt1000ToDp2/V3/publish.htm](http://dp2003.com/UpgradeDt1000ToDp2/V3/publish.htm)
 
+## fingerprintcenter
+
+v1:[[http://dp2003.com/fingerprintcenter/v1/publish.htm]]
+最新指纹接口模块，推荐使用
+
 ## zkfingerprint
 
 v2:[http://dp2003.com/zkfingerprint/v2/publish.htm](http://dp2003.com/zkfingerprint/v2/publish.htm)
