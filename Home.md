@@ -40,6 +40,7 @@
   * [dp2LibraryXE 从大备份恢复系统-issue217](https://github.com/DigitalPlatform/dp2/issues/217)
   * [dp2Installer 从大备份恢复系统-issue218](https://github.com/DigitalPlatform/dp2/issues/218)
   * [[用操作日志恢复系统过程]]
+  * [[如何修复操作日志]]
 
 * dp2library应用服务器基础配置--管理员（一级）
   * [[图书馆应用服务器的基础配置]]
