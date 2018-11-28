@@ -33,6 +33,7 @@
   * [dp2library 中如何安装拼音服务功能](https://github.com/DigitalPlatform/dp2/issues/98)
   * [如何查看dp2library 和 dp2libraryxe 的失效期](https://github.com/DigitalPlatform/dp2/issues/181)
   * [MSMQ配置说明](https://github.com/DigitalPlatform/dp2/issues/92)
+  * [[如何创建和更新报表]]
 
 * 备份与恢复--管理员（一级）
   * [[如何进行系统大备份]]
