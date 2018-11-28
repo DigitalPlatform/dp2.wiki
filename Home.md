@@ -33,7 +33,7 @@
   * [dp2library 中如何安装拼音服务功能](https://github.com/DigitalPlatform/dp2/issues/98)
   * [如何查看dp2library 和 dp2libraryxe 的失效期](https://github.com/DigitalPlatform/dp2/issues/181)
   * [MSMQ配置说明](https://github.com/DigitalPlatform/dp2/issues/92)
-  * [[如何创建和更新报表]]
+  
 
 * 备份与恢复--管理员（一级）
   * [[如何进行系统大备份]]
@@ -57,6 +57,7 @@
   * [班级书架简明应用指南](https://github.com/DigitalPlatform/dp2/issues/95)
   * [3D导航书架在 dp2opac 中的配置方法](https://github.com/DigitalPlatform/dp2/issues/59)
   * [如何从dp2003服务器安装统计方案？](https://github.com/DigitalPlatform/dp2/issues/193)
+  * [[如何创建和更新报表]]
 
 * 配置--管理员（一级）
   * [dp2Library library.xml 配置指南](dp2Library-library.xml-配置指南)
