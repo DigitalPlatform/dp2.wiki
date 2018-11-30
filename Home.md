@@ -20,10 +20,10 @@
   * [MongoDB安装步骤](MongoDB安装步骤)
   * [[dp2标准版服务器安装]]
   * [dp2内务安装](dp2图书馆集成系统-V3—dp2内务安装)
-  * [通过dp2Installer升级dp2服务器模块-issue194](https://github.com/DigitalPlatform/dp2/issues/194)
+  * [通过dp2Installer升级dp2服务器模块](https://github.com/DigitalPlatform/dp2/issues/194)
   * [[dp2内务如何升级]]
   * [[服务器多实例安装]]
-  * [[如何卸载dp2服务器模块]]
+  * [如何卸载dp2服务器模块](https://github.com/DigitalPlatform/dp2/issues/227)
   * [单机版服务器的安装](文档-单机版服务器的安装)
   * [如何制作 dp2Installer 离线安装包](如何制作-dp2Installer-离线安装包)
   * [[如何制作dp2内务安装包]]
