@@ -197,3 +197,20 @@ else
     message = "读者类型为 " + patron.readerType;
 }
 ```
+
+# globalResults 元素 -- 定义全局永久结果集
+
+globalResults 元素用于定义 dp2library 启动阶段自动创建的全局永久结果集。
+
+例：
+```
+	<globalResults>
+		<item name="biblio1" type="state" parameters="内部" resultsetName="内部" />
+	</globalResults>
+```
+
+其中 item 元素定义了一个永久结果集。name 属性值可以任意命名，只要多个 item 元素之间 name 属性值不重复即可。type 属性是结果集类型，目前只能使用 "state" 这个值。parameters 属性值是用于创建结果集的检索词。resultsetName 属性值是永久结果集的名字。
+
+当 dp2library 启动的时候，或者跨越了一天以后，会自动创建和重新创建这个永久结果集。永久结果集不会被自动清除，只要 dp2library 存活期间一直会存在。
+
+在内务前端的书目查询窗里面，可以为“馆藏地”输入“-内部”，这时候检索命中的结果，是排除了 998$s 中包含“内部”的那些书目记录(减号表示执行 SUB 逻辑运算)。而如果为“馆藏地”输入“内部”，则检索命中的结果，是那些 998$s 中包含“内部”的书目记录(没有减号，表示执行 AND 逻辑运算)。
