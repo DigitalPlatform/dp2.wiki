@@ -1,6 +1,12 @@
-2018/11/16 19:05:27 dp2installer更新了，修改了 dp2kernel 里 CacellationToken 用法的地方，使得dp2kernel内存稳定。
+2018/11/16 17:27:03 dp2内务最新版册登记窗增加了登录号字段
 
-2018-11-16 9:30:55 dp2circulation 已经更新了。增加了一个 checkbox，可以为登录号增加随机后缀。另外，也选了一种发生随机字符串的更短的算法
+2018/12/05 21:47:56 最新版 dp2library 和 dp2OPAC 中，可以经过适当配置，让 dp2OPAC 的全体访问者不能检索到书目库中的内部出版物。
+https://github.com/DigitalPlatform/dp2/issues/234
+
+2018/11/16 19:05:27 dp2installer更新了，修改了 dp2kernel 里 CacellationToken 用法的地方，使得dp2kernel内存稳定。
+https://github.com/DigitalPlatform/dp2/issues/215
+
+2018-11-16 9:30:55 dp2circulation更新了。增加了一个 checkbox，可以为登录号增加随机后缀。另外，也选了一种发生随机字符串的更短的算法
 
 2018/11/13 dp2installer 和 dp2libraryxe 更新了。改进了 dp2 系统中外部电子资源在 856 字段的著录方式，在不设置maps856u序列号的情况下，书目设置一个856字段，通过修改library.xml文件，可以实现一个856字段匹配一个锚点链接；配置maps856u序列号后，书目配置一个856字段，可以通过修改library.xml文件实现一个856字段匹配多个锚点链接。 
 https://github.com/DigitalPlatform/dp2/issues/43
