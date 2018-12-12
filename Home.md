@@ -118,7 +118,7 @@
   * [[dp2通道管理]]
   * [如何处理系统中的重复记录-issue186](https://github.com/DigitalPlatform/dp2/issues/186)
   * [如何用外源库的正式书目覆盖中央库的简编书目-issue185](https://github.com/DigitalPlatform/dp2/issues/185)
-  * [[如何批删除册记录为空的书目记录]]
+  * [[如何批删除下属记录为空的书目记录]]
 
 * dp2内务--数字资源管理--基础操作（二级）
   * 数字资源管理
