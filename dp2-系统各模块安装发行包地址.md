@@ -5,31 +5,31 @@ v2:[http://dp2003.com/dp2Installer/v1/publish.htm](http://dp2003.com/dp2Installe
 
 v3:[http://dp2003.com/dp2Installer/v3/publish.htm](http://dp2003.com/dp2Installer/v3/publish.htm)
 
-## dp2libraryxe
+## dp2libraryxe单机版服务器
 
 v2:[http://dp2003.com/dp2LibraryXE/v1/publish.htm](http://dp2003.com/dp2LibraryXE/v1/publish.htm)
 
 v3:[http://dp2003.com/dp2LibraryXE/v3/publish.htm](http://dp2003.com/dp2LibraryXE/v3/publish.htm)
 
-## dp2circulation
+## dp2circulation 内务
 
 v2:[http://dp2003.com/dp2Circulation/v2/publish.htm](http://dp2003.com/dp2Circulation/v2/publish.htm)
 
 v3:[http://dp2003.com/dp2Circulation/v3/publish.htm](http://dp2003.com/dp2Circulation/v3/publish.htm)
 
-## dp2catalog
+## dp2catalog 编目
 
 v2:[http://dp2003.com/dp2Catalog/V2/publish.htm](http://dp2003.com/dp2Catalog/V2/publish.htm)
 
 v3:[http://dp2003.com/dp2Catalog/V3/publish.htm](http://dp2003.com/dp2Catalog/V3/publish.htm)
 
-## dp2batch
+## dp2batch 批处理
 
 v2:[http://dp2003.com/dp2Batch/v2/publish.htm](http://dp2003.com/dp2Batch/v2/publish.htm)
 
 v3:[http://dp2003.com/dp2Batch/v3/publish.htm](http://dp2003.com/dp2Batch/v3/publish.htm)
 
-## dp2manager
+## dp2manager 
 
 v2:[http://dp2003.com/dp2Manager/v2/publish.htm](http://dp2003.com/dp2Manager/v2/publish.htm)
 
