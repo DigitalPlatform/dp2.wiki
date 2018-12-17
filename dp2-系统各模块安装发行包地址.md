@@ -1,5 +1,5 @@
 
-## dp2installer
+## dp2installer标准版服务器安装实用工具
 
 v2:[http://dp2003.com/dp2Installer/v1/publish.htm](http://dp2003.com/dp2Installer/v1/publish.htm)
 
