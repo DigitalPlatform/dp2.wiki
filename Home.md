@@ -67,14 +67,15 @@
   * [dp2OPAC webui.xml 配置指南](dp2OPAC-webui.xml-配置指南)
   * [dp2OPAC 中如何定制静态检索页面](dp2OPAC-中如何定制静态检索页面)
   * [dp2OPAC 统计图配置指南](dp2OPAC-统计图配置指南)
-  * [如何设置“以停代金”功能](https://github.com/DigitalPlatform/dp2/issues/209)
+  * [如何设置以停代金](https://github.com/DigitalPlatform/dp2/issues/209)
   * [如何进行租金管理](https://github.com/DigitalPlatform/dp2/issues/242)
   * [如何进行押金管理](https://github.com/DigitalPlatform/dp2/issues/243)
   * [dp2Circulation 书目查询窗](内务-书目查询-窗口)
-  * [dp2Circulation 如何在实体查询窗新增检索点-issue198](https://github.com/DigitalPlatform/dp2/issues/198)
+  * [dp2Circulation 如何在实体查询窗新增检索点](https://github.com/DigitalPlatform/dp2/issues/198)
   * [dp2Circulation 打印订单窗](内务-打印订单-窗口)
   * [dp2Circulation 打印装订单窗](内务-打印装订单-窗口)
   * [dp2Circulation 打印财产帐窗](内务-打印财产帐-窗口)
+  * [如何通过856字段配置锚点链接](https://github.com/DigitalPlatform/dp2/issues/249)
   * [[指纹识别模块安装与使用]]
   * [[如何修改微信公众号超期提醒日期]]
   
