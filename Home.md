@@ -101,6 +101,7 @@
   * [关于新建读者的缺省密码-issue88](https://github.com/DigitalPlatform/dp2/issues/88)
   * [为图书增加封面图像功能](https://github.com/DigitalPlatform/dp2/issues/138)
   * [[如何查看操作日志]]
+  [如何为书目设置批次号](https://github.com/DigitalPlatform/dp2/issues/238)
 
 * dp2内务--图书订购验收--基础操作（二级）
   * [[如何进行书目查重]]
