@@ -81,6 +81,7 @@
   * [如何通过856字段配置锚点链接](https://github.com/DigitalPlatform/dp2/issues/249)
   * [[指纹识别模块安装与使用]]
   * [[如何修改微信公众号超期提醒日期]]
+  * [dp2-指纹中心的安装与使用](https://github.com/DigitalPlatform/dp2/issues/258)
   
 
 * dp2内务--基础操作（一级）
@@ -161,7 +162,6 @@
   * 电子资源对接
   * 读者同步
   * 单点登录
-
 
 * 编译流程--开发（一级）
   * [dp2Installer 编译流程说明](dp2Installer-编译流程说明)
