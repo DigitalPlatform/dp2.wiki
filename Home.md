@@ -104,7 +104,7 @@
   * [关于新建读者的缺省密码-issue88](https://github.com/DigitalPlatform/dp2/issues/88)
   * [为图书增加封面图像功能](https://github.com/DigitalPlatform/dp2/issues/138)
   * [[如何查看操作日志]]
-  [如何为书目设置批次号](https://github.com/DigitalPlatform/dp2/issues/238)
+  * [如何为书目设置批次号](https://github.com/DigitalPlatform/dp2/issues/238)
 
 * dp2内务--图书订购验收--基础操作（二级）
   * [[如何进行书目查重]]
@@ -128,6 +128,7 @@
   * [如何处理系统中的重复记录-issue186](https://github.com/DigitalPlatform/dp2/issues/186)
   * [如何用外源库的正式书目覆盖中央库的简编书目-issue185](https://github.com/DigitalPlatform/dp2/issues/185)
   * [[如何批删除下属记录为空的书目记录]]
+  * [[如何批量导出指定书目记录下的册信息]]
 
 * dp2内务--数字资源管理--基础操作（二级）
   * 数字资源管理
