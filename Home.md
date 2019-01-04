@@ -36,6 +36,7 @@
   * [如何查看dp2library 和 dp2libraryxe 的失效期](https://github.com/DigitalPlatform/dp2/issues/181)
   * [MSMQ配置说明](https://github.com/DigitalPlatform/dp2/issues/92)
   * [如何迁移服务器](https://github.com/DigitalPlatform/dp2/issues/230)
+  * [[如何申请序列号]]
   
 
 * 备份与恢复--管理员（一级）
