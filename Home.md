@@ -25,7 +25,8 @@
   * [[dp2内务如何升级]]
   * [[服务器多实例安装]]
   * [如何卸载dp2服务器模块](https://github.com/DigitalPlatform/dp2/issues/227)
-  * [dp2installer 升级过程中，长时间卡在等待 kernel service 停止的阶段 的处理办法](https://github.com/DigitalPlatform/dp2/issues/266)
+  * [dp2installer 升级过程中，长时间卡在等待 kernel service 停止的阶段 的处理办法]
+(https://github.com/DigitalPlatform/dp2/issues/266)
   * [单机版服务器的安装](文档-单机版服务器的安装)
   * [如何制作 dp2Installer 离线安装包](如何制作-dp2Installer-离线安装包)
   * [[如何制作dp2内务安装包]]
@@ -37,7 +38,7 @@
   * [MSMQ配置说明](https://github.com/DigitalPlatform/dp2/issues/92)
   * [如何迁移服务器](https://github.com/DigitalPlatform/dp2/issues/230)
   * [[如何申请序列号]]
-  
+  * [如何打包dp2服务器的日志](https://github.com/DigitalPlatform/dp2/issues/268)
 
 * 备份与恢复--管理员（一级）
   * [[如何进行系统大备份]]
