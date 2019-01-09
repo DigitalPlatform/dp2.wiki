@@ -66,6 +66,7 @@
   * [3D导航书架在 dp2opac 中的配置方法](https://github.com/DigitalPlatform/dp2/issues/59)
   * [如何从dp2003服务器安装统计方案？](https://github.com/DigitalPlatform/dp2/issues/193)
   * [[如何创建和更新报表]]
+  * [创建报表停滞如何处理](https://github.com/DigitalPlatform/dp2/issues/270)
   * [导出读者详情时，如何保证输出完整的借阅历史？](https://github.com/DigitalPlatform/dp2/issues/252)
 
 * 配置--管理员（一级）
