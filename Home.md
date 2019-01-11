@@ -39,6 +39,7 @@
   * [如何迁移服务器](https://github.com/DigitalPlatform/dp2/issues/230)
   * [[如何申请序列号]]
   * [如何打包dp2服务器的日志](https://github.com/DigitalPlatform/dp2/issues/268)
+  * [[登录时提示“dp2 circulation被木马软件干扰，无法启动”的处理]]
 
 * 备份与恢复--管理员（一级）
   * [[如何进行系统大备份]]
