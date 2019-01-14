@@ -88,7 +88,6 @@
   * [dp2Circulation 打印装订单窗](内务-打印装订单-窗口)
   * [dp2Circulation 打印财产帐窗](内务-打印财产帐-窗口)
   * [如何通过856字段配置锚点链接](https://github.com/DigitalPlatform/dp2/issues/249)
-  * [[指纹识别模块安装与使用]]
   * [[如何修改微信公众号超期提醒日期]]
   * [dp2-指纹中心的安装与使用](https://github.com/DigitalPlatform/dp2/issues/258)
   
