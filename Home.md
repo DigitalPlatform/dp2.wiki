@@ -41,6 +41,7 @@
   * [[如何申请序列号]]
   * [如何打包dp2服务器的日志](https://github.com/DigitalPlatform/dp2/issues/268)
   * [[登录时提示“dp2 circulation被木马软件干扰，无法启动”的处理]]
+  * [如何解决opac.xml访问被拒绝的问题](https://github.com/DigitalPlatform/dp2/issues/276)
 
 * 备份与恢复--管理员（一级）
   * [[如何进行系统大备份]]
@@ -78,9 +79,10 @@
   * [dp2OPAC webui.xml 配置指南](dp2OPAC-webui.xml-配置指南)
   * [dp2OPAC 中如何定制静态检索页面](dp2OPAC-中如何定制静态检索页面)
   * [dp2OPAC 统计图配置指南](dp2OPAC-统计图配置指南)
-  * [dp2Circulation 如何设置以停代金](https://github.com/DigitalPlatform/dp2/issues/209)
-  * [dp2Circulation 如何进行租金管理](https://github.com/DigitalPlatform/dp2/issues/242)
-  * [dp2Circulation 如何进行押金管理](https://github.com/DigitalPlatform/dp2/issues/243)
+  * [dp2Library 如何设置以停代金](https://github.com/DigitalPlatform/dp2/issues/209)
+  * [dp2Library 如何进行租金管理](https://github.com/DigitalPlatform/dp2/issues/242)
+  * [dp2Library 如何进行押金管理](https://github.com/DigitalPlatform/dp2/issues/243)
+  * [dp2Library 如何设置预约保留期](https://github.com/DigitalPlatform/dp2/issues/277)
   * [dp2Circulation 书目查询窗](内务-书目查询-窗口)
   * [dp2Circulation 如何在实体查询窗新增检索点](https://github.com/DigitalPlatform/dp2/issues/198)
   * [dp2Circulation 打印订单窗](内务-打印订单-窗口)
@@ -144,7 +146,7 @@
 
 * dp2内务--数字资源管理--基础操作（二级）
   * 数字资源管理
-  * [如何将随书光盘的内容上传到dp2系统-issue91](https://github.com/DigitalPlatform/dp2/issues/91)
+  * [如何将随书光盘的内容上传到dp2系统](https://github.com/DigitalPlatform/dp2/issues/91)
   * [dp2 系统中外部电子资源在 856 字段的著录方式改进-管理员（一级）](https://github.com/DigitalPlatform/dp2/issues/43)
 
 
@@ -155,7 +157,7 @@
   * [[OPAC检索数据库配置]]
 
 * dp2Catalog使用--基础操作（一级）
-  * [dp2Catalog用外部详细记录替换已有书目记录-issue169](https://github.com/DigitalPlatform/dp2/issues/169)
+  * [dp2Catalog用外部详细记录替换已有书目记录](https://github.com/DigitalPlatform/dp2/issues/169)
 
 * 应用--管理员（二级）
   * [如何在dp2内务的读者统计窗下新建一个统计方案](如何在dp2内务的读者统计窗下新建一个统计方案)
