@@ -11,6 +11,7 @@
   * [GitHub Wiki 页面写作小知识](GitHub-Wiki-页面写作小知识)
   * [[维护知识]]
   * [URL编码工具](http://dp2003.com/dp2bbs/urlencode.aspx)
+  * [图书馆射频识别RFID](https://github.com/DigitalPlatform/dp2/issues/257)
 
 * 安装--管理员（一级）
   * [dp2 系统各模块安装发行包地址](dp2-系统各模块安装发行包地址)
