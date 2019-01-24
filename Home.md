@@ -5,11 +5,11 @@
   * [[dp2系统功能改进记录]]
   * [[云服务器维护与升级规范]]
   * [[更新云服务器配置文件注意事项]]
+  * [[为用户远程时的checklist]]
   * [[如何反馈问题]]
   * [dp2 系统应用视频集锦](dp2-系统视频)
   * [[何时写Wiki何时写Issue]]
   * [GitHub Wiki 页面写作小知识](GitHub-Wiki-页面写作小知识)
-  * [[维护知识]]
   * [URL编码工具](http://dp2003.com/dp2bbs/urlencode.aspx)
   * [图书馆射频识别RFID](https://github.com/DigitalPlatform/dp2/issues/257)
 
