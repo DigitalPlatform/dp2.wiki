@@ -29,10 +29,11 @@
   * [dp2installer 升级过程中，长时间卡在等待 kernel service 停止的阶段 的处理办法](https://github.com/DigitalPlatform/dp2/issues/266)
   * [单机版服务器的安装](文档-单机版服务器的安装)
   * [服务器没有响应的处理办法](https://github.com/DigitalPlatform/dp2/issues/272)
-  * [如何处理dp2capo桥接服务器失去联系？](https://github.com/DigitalPlatform/dp2/issues/171)
+  * [dp2系统升级到V3版本常见问题解答](https://github.com/DigitalPlatform/dp2/issues/117)
   * [如何制作 dp2Installer 离线安装包](如何制作-dp2Installer-离线安装包)
   * [[如何制作dp2内务安装包]]
   * [dp2Capo安装配置](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
+  * [如何处理dp2capo桥接服务器失去联系？](https://github.com/DigitalPlatform/dp2/issues/171)
   * [如何配置微信公众号](https://github.com/DigitalPlatform/chord/issues/222)
   * [如果部署Z39.50服务器](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
   * [如何安装著者号码服务功能](https://github.com/DigitalPlatform/dp2/issues/111)
@@ -66,6 +67,7 @@
   * [[如何修改浏览列]]
   * [总分馆配置](创建分馆操作说明)
   * [[下载对象的getRes操作写入到日志记录，必须配置的一些参数和步骤]]
+  * [书目格式报错的处理方法](https://github.com/DigitalPlatform/dp2/issues/118)
   * [关于出纳操作的存取定义-issue178](https://github.com/DigitalPlatform/dp2/issues/178)
   * [配置用户对数据库及marc记录的访问权限-issue164](https://github.com/DigitalPlatform/dp2/issues/164)
   * [班级书架简明应用指南](https://github.com/DigitalPlatform/dp2/issues/95)
