@@ -29,6 +29,7 @@
   * [dp2installer 升级过程中，长时间卡在等待 kernel service 停止的阶段 的处理办法](https://github.com/DigitalPlatform/dp2/issues/266)
   * [单机版服务器的安装](文档-单机版服务器的安装)
   * [服务器没有响应的处理办法](https://github.com/DigitalPlatform/dp2/issues/272)
+  * [如何处理dp2capo桥接服务器失去联系？](https://github.com/DigitalPlatform/dp2/issues/171)
   * [如何制作 dp2Installer 离线安装包](如何制作-dp2Installer-离线安装包)
   * [[如何制作dp2内务安装包]]
   * [dp2Capo安装配置](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
