@@ -1,5 +1,7 @@
 MarcQuery 脚本使用方法
 
+http://dp2003.com/marcquery/
+
 ## 如何执行一个现成的脚本
 
 ### 在 dp2Catalog(编目) 中
