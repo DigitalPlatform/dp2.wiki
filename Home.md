@@ -140,7 +140,6 @@
   * [如何导入书目转储bdf文件-issue224](https://github.com/DigitalPlatform/dp2/issues/224)
   * [[如何从excel档导入读者数据]]
   * [[如何从excel档导入书目数据]]
-  * [[如何检查借阅链并修复借阅链断链]]
   * [[dp2通道管理]]
   * [如何处理系统中的重复记录-issue186](https://github.com/DigitalPlatform/dp2/issues/186)
   * [如何用外源库的正式书目覆盖中央库的简编书目-issue185](https://github.com/DigitalPlatform/dp2/issues/185)
