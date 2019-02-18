@@ -16,6 +16,7 @@ dp2内务安装在图书馆各位工作老师的前端电脑上，前端电脑�
 
 5. 确保电脑上没有安装阻碍dp2系统运行的第三方软件。
 
+相关操作系统如何查看，请参考[前端电脑环境确认](https://github.com/DigitalPlatform/dp2/issues/233)
 ### dp2内务安装
 
 [dp2内务安装视频](http://dp2003.com/video/1.1%E5%9F%BA%E7%A1%80%E6%93%8D%E4%BD%9C-dp2%E5%86%85%E5%8A%A1%E5%AE%89%E8%A3%85.mp4)
