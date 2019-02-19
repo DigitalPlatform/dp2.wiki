@@ -91,6 +91,7 @@
   * [dp2Circulation 书目查询窗](内务-书目查询-窗口)
   * [dp2Circulation 如何在实体查询窗新增检索点](https://github.com/DigitalPlatform/dp2/issues/198)
   * [dp2Circulation 打印订单窗](内务-打印订单-窗口)
+  * [dp2Circulation 打印验收单窗](内务-打印验收单-窗口)
   * [dp2Circulation 如何让打印订单显示自定义的栏目](https://github.com/DigitalPlatform/dp2/issues/269)
   * [dp2Circulation 打印装订单窗](内务-打印装订单-窗口)
   * [dp2Circulation 打印财产帐窗](内务-打印财产帐-窗口)
