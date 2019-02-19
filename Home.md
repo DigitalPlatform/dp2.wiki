@@ -93,6 +93,7 @@
   * [dp2Circulation 打印订单窗](内务-打印订单-窗口)
   * [dp2Circulation 打印验收单窗](内务-打印验收单-窗口)
   * [dp2Circulation 如何让打印订单显示自定义的栏目](https://github.com/DigitalPlatform/dp2/issues/269)
+  * [打印订单环节如何修改打印列表的行高和列距](https://github.com/DigitalPlatform/dp2/issues/170)
   * [dp2Circulation 打印装订单窗](内务-打印装订单-窗口)
   * [dp2Circulation 打印财产帐窗](内务-打印财产帐-窗口)
   * [如何通过856字段配置锚点链接](https://github.com/DigitalPlatform/dp2/issues/249)
