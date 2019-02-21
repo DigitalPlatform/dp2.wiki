@@ -70,7 +70,7 @@ v3:[http://dp2003.com/UpgradeDt1000ToDp2/V3/publish.htm](http://dp2003.com/Upgra
 
 v2:[http://dp2003.com/zkfingerprint/v2/publish.htm](http://dp2003.com/zkfingerprint/v2/publish.htm)
 
-v3:[http://dp2003.com/zkfingerprint/v3/publish.htm](http://dp2003.com/zkfingerprint/v3/publish.htm)
+v3:[http://dp2003.com/zkfingerprint/v3/publish.htm](http://dp2003.com/zkfingerprint/v3/publish.htm)(暂缺)
 
 ## stackroomeditor
 
