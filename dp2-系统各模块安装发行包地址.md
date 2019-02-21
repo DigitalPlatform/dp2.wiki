@@ -17,6 +17,23 @@ v2:[http://dp2003.com/dp2Circulation/v2/publish.htm](http://dp2003.com/dp2Circul
 
 v3:[http://dp2003.com/dp2Circulation/v3/publish.htm](http://dp2003.com/dp2Circulation/v3/publish.htm)
 
+
+## fingerprintcenter dp2-指纹中心
+
+v1:[[http://dp2003.com/fingerprintcenter/v1/publish.htm]]
+最新指纹接口模块，推荐使用
+
+## rfidcenter dp2-RFID中心
+
+V1:[[https://dp2003.com/rfidcenter/v1/publish.htm]]
+RFID接口模块
+
+## dp2SSL 自助借还
+
+V1:[[https://dp2003.com/dp2SSL/v1/publish.htm]]
+自助借还模块
+
+
 ## dp2catalog 编目
 
 v2:[http://dp2003.com/dp2Catalog/V2/publish.htm](http://dp2003.com/dp2Catalog/V2/publish.htm)
@@ -47,10 +64,7 @@ v2:[http://dp2003.com/UpgradeDt1000ToDp2/V2/publish.htm](http://dp2003.com/Upgra
 
 v3:[http://dp2003.com/UpgradeDt1000ToDp2/V3/publish.htm](http://dp2003.com/UpgradeDt1000ToDp2/V3/publish.htm)
 
-## fingerprintcenter
 
-v1:[[http://dp2003.com/fingerprintcenter/v1/publish.htm]]
-最新指纹接口模块，推荐使用
 
 ## zkfingerprint
 
