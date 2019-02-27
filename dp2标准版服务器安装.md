@@ -137,36 +137,31 @@ dp2Kernel服务器信息需要按右边的“...”按钮来进行设置：
 即将要安装公共查询的计算机上，要已经安装好IIS，并已经安装好Microsoft .NET Framework 4.0或以上版本。
 
 安装步骤：
-在dp2Installer点菜单 dp2OPAC/安装dp2OPAC
- 
 
-弹出“实例设置”对话框，按“新增”按钮
+1）在dp2Installer点菜单 dp2OPAC/安装dp2OPAC，弹出“实例设置”对话框，按“新增”按钮。
 
- 
 
 如果只有一个图书馆系统，虚拟目录名可以保持不变，设置数据目录（与dp2kernel和dp2library放在一起）
  
 
-dp2Library服务器信息需要按右边的“...”按钮来进行设置：
-
+2）dp2Library服务器信息需要按右边的“...”按钮来进行设置：
  
 第一行输入dp2library服务器URL地址。
+
 代理帐户：dp2library实例安装时，已经自动创建了opac帐户，密码为空，这里直接使用即可。如果想检查确认一下，可以按“检测”按钮
  
 按“确定”按钮，回到“创建一个新实例”界面，信息已经填完整了。
  
 按“确定”按钮，系统创建dp2OPAC实例。
 
- 
 
-创建dp2OPAC实例完成，回到“实例设置”界面。
+3）创建dp2OPAC实例完成，回到“实例设置”界面。
  
 按“关闭”按钮，回到dp2Installer安装实用工具界面，框架信息里显示 安装dp2OPAC结束。
  
 
-在浏览器中输入对应地址“http://localhost/dp2OPAC/searchbiblio.aspx”
+4）在浏览器中输入对应地址“http://localhost/dp2OPAC/searchbiblio.aspx”
  
-
 注意在IIS里，为dp2OPAC的默认文档增加searchbiblio.aspx页面。
 
  
