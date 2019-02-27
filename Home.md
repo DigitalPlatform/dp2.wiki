@@ -149,11 +149,11 @@
   * [[如何批量导出指定书目记录下的册信息]]
   * [如何检查和自动修改册记录](https://github.com/DigitalPlatform/dp2/issues/267)
   * [[如何为书目批量添加封面]]
-   * [[如何按书目库分类统计册数量]]
+  * [[如何按书目库分类统计册数量]]
 
 * dp2内务--数字资源管理--基础操作（二级）
 
-  *[[数字资源权限管理]]
+  * [[数字资源权限管理]]
   * [如何将随书光盘的内容上传到dp2系统](https://github.com/DigitalPlatform/dp2/issues/91)
   * [dp2 系统中外部电子资源在 856 字段的著录方式改进-管理员（一级）](https://github.com/DigitalPlatform/dp2/issues/43)
 
