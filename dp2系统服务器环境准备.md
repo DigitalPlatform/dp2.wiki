@@ -5,7 +5,9 @@
 （培训练习的计算机要求：win7以上操作系统，64位）
 * 2）安装所有的Windows更新补丁包，可选更新也装上。
 * 3）启用防火墙_（在控制面板里面找到Windows Defender防火墙）_
-* 4）打开ping功能（培训练习的计算机 略过此步骤）
+* 4）打开ping功能
+![image](https://user-images.githubusercontent.com/13568719/53614367-ad899c00-3c14-11e9-981b-0b9624ee7c0a.png)
+
 ## 2 启用IIS
 * 由于要在IIS服务器上部署dp2OPAC系统，所以提前要把IIS组件启用。_(打开 控制面板/程序与功能，点击左上方的 启用或关闭windows功能，勾选下图中的服务组件）_
 
