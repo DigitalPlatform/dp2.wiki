@@ -36,7 +36,7 @@
   * [dp2Capo安装配置](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
   * [如何处理dp2capo桥接服务器失去联系？](https://github.com/DigitalPlatform/dp2/issues/171)
   * [如何配置微信公众号](https://github.com/DigitalPlatform/chord/issues/222)
-  * [如果部署Z39.50服务器](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
+  * [如何部署Z39.50服务器](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
   * [如何安装著者号码服务功能](https://github.com/DigitalPlatform/dp2/issues/111)
   * [dp2library 中如何安装拼音服务功能](https://github.com/DigitalPlatform/dp2/issues/98)
   * [如何查看dp2library 和 dp2libraryxe 的失效期](https://github.com/DigitalPlatform/dp2/issues/181)
