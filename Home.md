@@ -187,7 +187,7 @@
 
 * 与自助借还相关（二级）
   * [RFID使用指南](https://github.com/DigitalPlatform/dp2/issues/283)
-  * [[图书馆射频识别（RFID）]]
+  * [图书馆射频识别](https://github.com/DigitalPlatform/dp2/issues/257)
   * [各型号 RFID 读卡器的配置参数](https://github.com/DigitalPlatform/dp2/issues/284)
   * [RFID相关硬件设备](https://github.com/DigitalPlatform/dp2/issues/292)
 
