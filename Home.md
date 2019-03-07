@@ -187,6 +187,12 @@
   * [[SetReaderInfo()接口参数说明]]
   * [[如何修改object目录]]
 
+* 与自助借还相关（二级）
+  * [RFID使用指南](https://github.com/DigitalPlatform/dp2/issues/283)
+  * [[图书馆射频识别（RFID]]
+  * [各型号 RFID 读卡器的配置参数](https://github.com/DigitalPlatform/dp2/issues/284)
+  * [RFID相关硬件设备](https://github.com/DigitalPlatform/dp2/issues/292)
+
 * 与第三方对接--管理员（二级）
   * 自助机对接
   * 电子资源对接
