@@ -14,6 +14,7 @@
 <img src='http://dp2003.com/img/zj/IIS001.png' width='480px'/>
 
 
+
 ## 3 启用MSMQ组件
 * MSMQ消息队列用于dp2系统给微信公众号传递业务消息。
 
@@ -73,3 +74,5 @@ dp2installer安装实用工具下载地址
 http://dp2003.com/dp2portal/view.aspx?link=opensource.xml
 
 安装好dp2Installer之后，点击菜单“dp2library/工具/安装MongoDB” 来配置MongoDb.
+
+Windows Server 2008R2系统下相关环境部署问题参考：https://github.com/DigitalPlatform/dp2/issues/298
