@@ -158,7 +158,7 @@
 * dp2内务--数字资源管理--基础操作（二级）
   * [[如何上传本地数字资源到dp2系统]]
   * [如何将随书光盘的内容上传到dp2系统](https://github.com/DigitalPlatform/dp2/issues/91)
-  * [dp2 系统中外部电子资源在 856 字段的著录方式改进-管理员（一级）](https://github.com/DigitalPlatform/dp2/issues/43)
+  * [[dp2系统如何链接到外部的电子资源]]
   * [[数字资源权限管理]]
 
 * dp2OPAC公共查询系统--基础操作（一级）
