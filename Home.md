@@ -24,6 +24,7 @@
   * [通过dp2Installer升级dp2服务器模块](https://github.com/DigitalPlatform/dp2/issues/194)
   * [[dp2内务如何升级]]
   * [[服务器多实例安装]]
+  * [如何通过更改dp2libraryXE的目录，实现服务器实例的切换？](https://github.com/DigitalPlatform/dp2/issues/199)
   * [如何卸载dp2服务器模块](https://github.com/DigitalPlatform/dp2/issues/227)
   * [dp2installer 升级过程中，长时间卡在等待 kernel service 停止的阶段 的处理办法](https://github.com/DigitalPlatform/dp2/issues/266)
   * [单机版服务器的安装](文档-单机版服务器的安装)
@@ -76,6 +77,7 @@
   * [3D导航书架在 dp2opac 中的配置方法](https://github.com/DigitalPlatform/dp2/issues/59)
   * [如何从dp2003服务器安装统计方案？](https://github.com/DigitalPlatform/dp2/issues/193)
   * [[如何创建和更新报表]]
+  * [OPAC中使用统计报表的详细步骤](https://github.com/DigitalPlatform/dp2/issues/188)
   * [创建报表停滞如何处理](https://github.com/DigitalPlatform/dp2/issues/270)
   * [导出读者详情时，如何保证输出完整的借阅历史？](https://github.com/DigitalPlatform/dp2/issues/252)
 
@@ -93,15 +95,14 @@
   * [dp2Circulation 书目查询窗](内务-书目查询-窗口)
   * [dp2Circulation 如何在实体查询窗新增检索点](https://github.com/DigitalPlatform/dp2/issues/198)
   * [dp2Circulation 打印订单窗](内务-打印订单-窗口)
-  * [dp2Circulation 打印验收单窗如何定制统计页](内务-打印验收单-窗口)
   * [dp2Circulation 如何让打印订单显示自定义的栏目](https://github.com/DigitalPlatform/dp2/issues/269)
   * [打印订单环节如何修改打印列表的行高和列距](https://github.com/DigitalPlatform/dp2/issues/170)
   * [dp2Circulation 打印装订单窗](内务-打印装订单-窗口)
+  * [dp2Circulation 打印验收单窗如何定制统计页](内务-打印验收单-窗口)
   * [dp2Circulation 打印财产帐窗](内务-打印财产帐-窗口)
   * [[如何修改微信公众号超期提醒日期]]
-  * [dp2-指纹中心的安装与使用](https://github.com/DigitalPlatform/dp2/issues/258)
-  
-  
+  * [脚本：修改馆藏地脚本](https://github.com/DigitalPlatform/dp2/wiki/Home/_edit)
+  * [脚本：在列举值中增加或清除一个值](https://github.com/DigitalPlatform/dp2/issues/229)
 
 * dp2内务--基础操作（一级）
   * [[如何利用读者窗新建，修改读者信息]]
@@ -126,6 +127,7 @@
   * [[如何查看操作日志]]
   * [如何为书目设置批次号](https://github.com/DigitalPlatform/dp2/issues/238)
   * [[如何在OPAC里面查看报表]]
+  
 
 * dp2内务--图书订购验收--基础操作（二级）
   * [[如何进行书目查重]]
@@ -155,6 +157,7 @@
   * [如何检查和自动修改册记录](https://github.com/DigitalPlatform/dp2/issues/267)
   * [[如何为书目批量添加封面]]
   * [[如何按书目库分类统计册数量]]
+  * [使用分列功能在EXCEL中实现按中图法分类号或者种次号排序](https://github.com/DigitalPlatform/dp2/issues/189)
 
 * dp2内务--数字资源管理--基础操作（二级）
   * [[如何上传本地数字资源到dp2系统]]
@@ -187,6 +190,7 @@
   * [[如何修改object目录]]
 
 * 与自助借还相关（二级）
+  * [dp2-指纹中心的安装与使用](https://github.com/DigitalPlatform/dp2/issues/258)
   * [RFID使用指南](https://github.com/DigitalPlatform/dp2/issues/283)
   * [RFID相关的硬件设备](https://github.com/DigitalPlatform/dp2/issues/292)
   * [图书馆射频识别](https://github.com/DigitalPlatform/dp2/issues/257)
