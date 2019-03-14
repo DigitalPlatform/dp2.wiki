@@ -31,8 +31,10 @@
   * [如何卸载dp2服务器模块](https://github.com/DigitalPlatform/dp2/issues/227)
   * [dp2installer 升级过程中，长时间卡在等待 kernel service 停止的阶段 的处理办法](https://github.com/DigitalPlatform/dp2/issues/266)
   * [单机版服务器的安装](文档-单机版服务器的安装)
+  * [单机版服务器不能访问MongoDB时，报ERR002](https://github.com/DigitalPlatform/dp2/issues/149)
   * [服务器没有响应的处理办法](https://github.com/DigitalPlatform/dp2/issues/272)
   * [dp2系统升级到V3版本常见问题解答](https://github.com/DigitalPlatform/dp2/issues/117)
+
   * [如何制作 dp2Installer 离线安装包](如何制作-dp2Installer-离线安装包)
   * [[如何制作dp2内务安装包]]
   * [dp2Capo安装配置](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
@@ -69,6 +71,7 @@
   * [[如何新增馆藏地并设置是否参与流通]]
   * [规范记录](https://github.com/DigitalPlatform/dp2/issues/156)
   * [[如何配置排架体系]]
+  * [刊现刊的固定架位号怎么设置](https://github.com/DigitalPlatform/dp2/issues/31)
   * [图书馆排架体系相关建议](https://github.com/DigitalPlatform/dp2/wiki/%E5%9B%BE%E4%B9%A6%E9%A6%86%E6%8E%92%E6%9E%B6%E4%BD%93%E7%B3%BB)
   * [[如何设置开馆日历]]
   * [[如何配置流通权限]]
@@ -102,8 +105,10 @@
   * [dp2Circulation 如何在实体查询窗新增检索点](https://github.com/DigitalPlatform/dp2/issues/198)
   * [dp2Circulation 打印订单窗](内务-打印订单-窗口)
   * [dp2Circulation 如何让打印订单显示自定义的栏目](https://github.com/DigitalPlatform/dp2/issues/269)
+  * [系统配置：dp2内务打印订单内容中添加题名，作者，出版时间内容](https://github.com/DigitalPlatform/dp2/issues/71)
   * [打印订单环节如何修改打印列表的行高和列距](https://github.com/DigitalPlatform/dp2/issues/170)
   * [dp2Circulation 打印装订单窗](内务-打印装订单-窗口)
+  * [系统配置：定制期刊装订单打印格式](https://github.com/DigitalPlatform/dp2/issues/142)
   * [dp2Circulation 打印验收单窗如何定制统计页](内务-打印验收单-窗口)
   * [dp2Circulation 打印财产帐窗](内务-打印财产帐-窗口)
   * [[如何修改微信公众号超期提醒日期]]
@@ -220,6 +225,7 @@
   * [dp2LibraryXE 编译流程说明](dp2LibraryXE-编译流程说明)
   * [dp2Circulation 编译流程说明](dp2Circulation-编译流程说明)
   * [序列号机制说明](序列号机制说明)
+  * [Windows Form 程序如何支持高 DPI](https://github.com/DigitalPlatform/dp2/issues/115)
 
 * API--开发（一级）
   * [dp2Library API 大全](dp2Library-API-大全)
