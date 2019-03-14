@@ -85,7 +85,7 @@
   * [dp2OPAC webui.xml 配置指南](dp2OPAC-webui.xml-配置指南)
   * [dp2OPAC 中如何定制静态检索页面](dp2OPAC-中如何定制静态检索页面)
   * [dp2OPAC 统计图配置指南](dp2OPAC-统计图配置指南)
-  * [OPAC 页面计数功能的实现和重置(https://github.com/DigitalPlatform/dp2/issues/285)]
+  * [OPAC 页面计数功能的实现和重置](https://github.com/DigitalPlatform/dp2/issues/285)
   * [dp2Library 如何设置以停代金](https://github.com/DigitalPlatform/dp2/issues/209)
   * [dp2Library 如何进行租金管理](https://github.com/DigitalPlatform/dp2/issues/242)
   * [dp2Library 如何进行押金管理](https://github.com/DigitalPlatform/dp2/issues/243)
