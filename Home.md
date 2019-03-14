@@ -51,6 +51,7 @@
   * [[用操作日志恢复系统过程]]
   * [[如何修复操作日志]]
   * [如何通过操作日志修复书目记录](https://github.com/DigitalPlatform/dp2/issues/264)
+  * [如何处理服务器迁移后书目记录不一致的问题(https://github.com/DigitalPlatform/dp2/issues/285)]
 
 * dp2library应用服务器基础配置--管理员（一级）
   * [[图书馆应用服务器的基础配置]]
@@ -84,6 +85,7 @@
   * [dp2OPAC webui.xml 配置指南](dp2OPAC-webui.xml-配置指南)
   * [dp2OPAC 中如何定制静态检索页面](dp2OPAC-中如何定制静态检索页面)
   * [dp2OPAC 统计图配置指南](dp2OPAC-统计图配置指南)
+  * [OPAC 页面计数功能的实现和重置(https://github.com/DigitalPlatform/dp2/issues/285)]
   * [dp2Library 如何设置以停代金](https://github.com/DigitalPlatform/dp2/issues/209)
   * [dp2Library 如何进行租金管理](https://github.com/DigitalPlatform/dp2/issues/242)
   * [dp2Library 如何进行押金管理](https://github.com/DigitalPlatform/dp2/issues/243)
@@ -96,7 +98,6 @@
   * [打印订单环节如何修改打印列表的行高和列距](https://github.com/DigitalPlatform/dp2/issues/170)
   * [dp2Circulation 打印装订单窗](内务-打印装订单-窗口)
   * [dp2Circulation 打印财产帐窗](内务-打印财产帐-窗口)
-  * [如何通过856字段配置锚点链接](https://github.com/DigitalPlatform/dp2/issues/249)
   * [[如何修改微信公众号超期提醒日期]]
   * [dp2-指纹中心的安装与使用](https://github.com/DigitalPlatform/dp2/issues/258)
   
@@ -159,6 +160,7 @@
   * [[如何上传本地数字资源到dp2系统]]
   * [如何将随书光盘的内容上传到dp2系统](https://github.com/DigitalPlatform/dp2/issues/91)
   * [[dp2系统如何链接到外部的电子资源]]
+  * [如何通过856字段配置锚点链接](https://github.com/DigitalPlatform/dp2/issues/249)
   * [[数字资源权限管理]]
 
 * dp2OPAC公共查询系统--基础操作（一级）
