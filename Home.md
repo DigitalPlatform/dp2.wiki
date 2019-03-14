@@ -5,14 +5,11 @@
   * [GitHub Wiki 页面写作小知识](GitHub-Wiki-页面写作小知识)
   * [[如何反馈问题]]
   * [dp2OPAC 用户单位网址大全](dp2OPAC-用户单位网址大全)
-
   * [[dp2系统功能改进记录]]
   * [[云服务器维护与升级规范]]
   * [[为用户远程时的checklist]]
   * [[常见小问题解答]]
- 
   * [dp2 系统应用视频集锦](dp2-系统视频)
-  
   * [URL编码工具](http://dp2003.com/dp2bbs/urlencode.aspx)
   
 * 安装--管理员（一级）
@@ -34,7 +31,6 @@
   * [单机版服务器不能访问MongoDB时，报ERR002](https://github.com/DigitalPlatform/dp2/issues/149)
   * [服务器没有响应的处理办法](https://github.com/DigitalPlatform/dp2/issues/272)
   * [dp2系统升级到V3版本常见问题解答](https://github.com/DigitalPlatform/dp2/issues/117)
-
   * [如何制作 dp2Installer 离线安装包](如何制作-dp2Installer-离线安装包)
   * [[如何制作dp2内务安装包]]
   * [dp2Capo安装配置](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
@@ -57,7 +53,7 @@
   * [[用操作日志恢复系统过程]]
   * [[如何修复操作日志]]
   * [如何通过操作日志修复书目记录](https://github.com/DigitalPlatform/dp2/issues/264)
-  * [如何处理服务器迁移后书目记录不一致的问题(https://github.com/DigitalPlatform/dp2/issues/285)]
+  * [如何处理服务器迁移后书目记录不一致的问题](https://github.com/DigitalPlatform/dp2/issues/285)
 
 * dp2library应用服务器基础配置--管理员（一级）
   * [[更新云服务器配置文件注意事项]]
