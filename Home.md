@@ -1,17 +1,20 @@
 # 目录
 
 * 服务信息
-  * [[dp2系统功能改进记录]]
-  * [[云服务器维护与升级规范]]
-  * [[更新云服务器配置文件注意事项]]
-  * [[为用户远程时的checklist]]
-  * [[常见小问题解答]]
-  * [[如何反馈问题]]
-  * [dp2 系统应用视频集锦](dp2-系统视频)
   * [[何时写Wiki何时写Issue]]
   * [GitHub Wiki 页面写作小知识](GitHub-Wiki-页面写作小知识)
-  * [URL编码工具](http://dp2003.com/dp2bbs/urlencode.aspx)
+  * [[如何反馈问题]]
   * [dp2OPAC 用户单位网址大全](dp2OPAC-用户单位网址大全)
+
+  * [[dp2系统功能改进记录]]
+  * [[云服务器维护与升级规范]]
+  * [[为用户远程时的checklist]]
+  * [[常见小问题解答]]
+ 
+  * [dp2 系统应用视频集锦](dp2-系统视频)
+  
+  * [URL编码工具](http://dp2003.com/dp2bbs/urlencode.aspx)
+  
 * 安装--管理员（一级）
   * [dp2 系统各模块安装发行包地址](dp2-系统各模块安装发行包地址)
   * [dp2 V2 整体介绍](dp2-V2-整体介绍)
@@ -55,6 +58,7 @@
   * [如何处理服务器迁移后书目记录不一致的问题(https://github.com/DigitalPlatform/dp2/issues/285)]
 
 * dp2library应用服务器基础配置--管理员（一级）
+  * [[更新云服务器配置文件注意事项]]
   * [[图书馆应用服务器的基础配置]]
   * [[如何给服务器配置自动检查前端杀毒软件功能]]
   * [dp2内务各项功能基础权限-issue201](https://github.com/DigitalPlatform/dp2/issues/201)
@@ -101,8 +105,10 @@
   * [dp2Circulation 打印验收单窗如何定制统计页](内务-打印验收单-窗口)
   * [dp2Circulation 打印财产帐窗](内务-打印财产帐-窗口)
   * [[如何修改微信公众号超期提醒日期]]
+  * [微信公众号查询书目出现“加载table格式出错，缺少根元素”处理](https://github.com/DigitalPlatform/dp2/issues/174)
   * [脚本：修改馆藏地脚本](https://github.com/DigitalPlatform/dp2/wiki/Home/_edit)
   * [脚本：在列举值中增加或清除一个值](https://github.com/DigitalPlatform/dp2/issues/229)
+  * [关于出纳操作的存取定义](https://github.com/DigitalPlatform/dp2/issues/178)
 
 * dp2内务--基础操作（一级）
   * [[如何利用读者窗新建，修改读者信息]]
