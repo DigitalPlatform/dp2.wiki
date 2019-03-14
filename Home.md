@@ -62,10 +62,12 @@
   * [[图书馆应用服务器的基础配置]]
   * [[如何给服务器配置自动检查前端杀毒软件功能]]
   * [dp2内务各项功能基础权限-issue201](https://github.com/DigitalPlatform/dp2/issues/201)
+  * [配置用户对数据库及marc记录的访问权限](https://github.com/DigitalPlatform/dp2/issues/164)
   * [[如何创建工作人员账户]]
   * [[如何创建或删除书目库]]
   * [[如何创建或删除读者库]]
   * [[如何新增馆藏地并设置是否参与流通]]
+  * [规范记录](https://github.com/DigitalPlatform/dp2/issues/156)
   * [[如何配置排架体系]]
   * [图书馆排架体系相关建议](https://github.com/DigitalPlatform/dp2/wiki/%E5%9B%BE%E4%B9%A6%E9%A6%86%E6%8E%92%E6%9E%B6%E4%BD%93%E7%B3%BB)
   * [[如何设置开馆日历]]
