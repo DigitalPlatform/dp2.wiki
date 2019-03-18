@@ -9,7 +9,7 @@
 [2.2自助借还（surface平板-RFID读定器）-借书和经过门禁.mp4](http://dp2003.com/video/rfid/2.2自助借还（surface平板-RFID读定器）-借书和经过门禁.mp4)   
 [2.3自助借还（surface平板-RFID读定器）-还书.mp4](http://dp2003.com/video/rfid/2.3自助借还（surface平板-RFID读定器）-还书.mp4)   
 [3.1经过门禁-未办理借书手续.mp4](http://dp2003.com/video/rfid/3.1经过门禁-未办理借书手续.mp4)   
-[4.1门禁测试-AFI 07报警.mp4](http://dp2003.com/video/rfid/4.1门禁测试-AFI 07报警.mp4)   
+[4.1门禁测试-AFI 07报警.mp4](http://dp2003.com/video/rfid/4.1门禁测试-AFI-07报警.mp4)   
 [4.2门禁测试-AFI-EAS报警.mp4](http://dp2003.com/video/rfid/4.2门禁测试-AFI-EAS报警.mp4)   
 [4.3门禁测试-EAS报警.mp4](http://dp2003.com/video/rfid/4.3门禁测试-EAS报警.mp4)   
 
