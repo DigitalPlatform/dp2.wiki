@@ -5,7 +5,7 @@
 （培训练习的计算机要求：win7以上操作系统，64位）
 * 2）安装所有的Windows更新补丁包，可选更新也装上。
 * 3）启用防火墙_（在控制面板里面找到Windows Defender防火墙）_
-* 4）打开ping功能
+* 4）打开ping功能（路径：【设置】-【更新和安全】-【windows安全】-【打开windows defender安全中心】-【防火墙和网络保护】-【高级设置】-【入站规则】）
 ![image](https://user-images.githubusercontent.com/13568719/53614367-ad899c00-3c14-11e9-981b-0b9624ee7c0a.png)
 
 ## 2 启用IIS
