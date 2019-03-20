@@ -17,6 +17,7 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 3）在Select Products and Features页面，按照下图选择MySQL Servers 8.0.12 -X64,然后点击next.
 
  <img src='http://dp2003.com/img/zj/MySQL09.png' width='480px'/>
+   若系统中未安装VC++2015,安装选项中会提示,此时点击Execult执行安装即可
 
 4）在path conflicts 界面下，可以根据磁盘容量的情况自行选择安装在c盘或者其他盘。点击next。
 
