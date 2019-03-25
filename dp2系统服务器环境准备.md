@@ -14,7 +14,9 @@
 win10中路径：【控制面板】-【程序】-【程序与功能】-点击左上方【 启用或关闭windows功能】，勾选下图中的服务组件。【万维网服务】-【应用程序开发】下面两个选项必须勾选：【.NET Extensibility 3.5】、【.NET Extensibility 4.7】
 
 <img src='http://dp2003.com/img/zj/IIS001.png' width='480px'/>
-
+windows server2012中的路径为:服务器管理器-添加角色-Web服务器(IIS),其中【.NET Extensibility 3.5】、【.NET Extensibility 4.7】在子菜单[应用程序开发]中
+![IIS安装界面](http://112.4.71.29:8000/wp-content/uploads/2019/03/2.png)
+<img src='http://112.4.71.29:8000/wp-content/uploads/2019/03/2.png'/>
 
 
 ## 3 启用MSMQ组件
