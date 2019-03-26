@@ -82,17 +82,11 @@
   * [3D导航书架在 dp2opac 中的配置方法](https://github.com/DigitalPlatform/dp2/issues/59)
   * [如何从dp2003服务器安装统计方案？](https://github.com/DigitalPlatform/dp2/issues/193)
   * [[如何创建和更新报表]]
-  * [OPAC中使用统计报表的详细步骤](https://github.com/DigitalPlatform/dp2/issues/188)
   * [创建报表停滞如何处理](https://github.com/DigitalPlatform/dp2/issues/270)
   * [导出读者详情时，如何保证输出完整的借阅历史？](https://github.com/DigitalPlatform/dp2/issues/252)
 
 * 配置--管理员（一级）
   * [dp2Library library.xml 配置指南](dp2Library-library.xml-配置指南)
-  * [dp2OPAC opac.xml 配置指南](dp2OPAC-opac.xml-配置指南)
-  * [dp2OPAC webui.xml 配置指南](dp2OPAC-webui.xml-配置指南)
-  * [dp2OPAC 中如何定制静态检索页面](dp2OPAC-中如何定制静态检索页面)
-  * [dp2OPAC 统计图配置指南](dp2OPAC-统计图配置指南)
-  * [OPAC 页面计数功能的实现和重置](https://github.com/DigitalPlatform/dp2/issues/285)
   * [dp2Library 如何设置以停代金](https://github.com/DigitalPlatform/dp2/issues/209)
   * [dp2Library 如何进行租金管理](https://github.com/DigitalPlatform/dp2/issues/242)
   * [dp2Library 如何进行押金管理](https://github.com/DigitalPlatform/dp2/issues/243)
@@ -183,6 +177,12 @@
   * [工作人员如何管理书评](工作人员如何管理书评)
   * [[体验PDF在线预览功能]]
   * [[OPAC检索数据库配置]]
+  * [OPAC中使用统计报表的详细步骤](https://github.com/DigitalPlatform/dp2/issues/188)
+  * [dp2OPAC opac.xml 配置指南](dp2OPAC-opac.xml-配置指南)
+  * [dp2OPAC webui.xml 配置指南](dp2OPAC-webui.xml-配置指南)
+  * [dp2OPAC 中如何定制静态检索页面](dp2OPAC-中如何定制静态检索页面)
+  * [dp2OPAC 统计图配置指南](dp2OPAC-统计图配置指南)
+  * [OPAC 页面计数功能的实现和重置](https://github.com/DigitalPlatform/dp2/issues/285)
 
 * dp2Catalog使用--基础操作（一级）
   * [dp2Catalog用外部详细记录替换已有书目记录](https://github.com/DigitalPlatform/dp2/issues/169)
