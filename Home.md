@@ -177,6 +177,7 @@
   * [工作人员如何管理书评](工作人员如何管理书评)
   * [[体验PDF在线预览功能]]
   * [[OPAC检索数据库配置]]
+  * [如何修改opac中用户的名称](https://github.com/DigitalPlatform/dp2/issues/304)
   * [OPAC中使用统计报表的详细步骤](https://github.com/DigitalPlatform/dp2/issues/188)
   * [dp2OPAC opac.xml 配置指南](dp2OPAC-opac.xml-配置指南)
   * [dp2OPAC webui.xml 配置指南](dp2OPAC-webui.xml-配置指南)
