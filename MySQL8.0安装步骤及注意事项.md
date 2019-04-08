@@ -29,10 +29,7 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
  6）在Type and Networking 界面，按照下图所示同时勾选中TCP/IP和Named Pipe（如果不勾选TCT/IP，在MySQL8.0版本安装会导致后期卡住。
 如果启用了TCP/IP选项，要使MySQL仅允许本机访问，加强安全性。）。
 
- 7）为了系统更加安全，注意不勾选Open Windows Firewall ports for network access.这样也能阻止外来的 TCP/IP 访问。如果安装中选择了，后期在防火墙出站规则中删除。
-
-
-还可以在安装完成之后给防火墙加了一个入站规则，禁止 TCP 3306 端口入站。
+ 7）为了系统更加安全，注意不勾选Open Windows Firewall ports for network access.这样也能阻止外来的 TCP/IP 访问。如果安装中选中了，则会给防火墙的入站规则中增加允许3306端口项目，在安装完成之后可以在防火墙入站规则禁止 TCP 3306 端口入站。
 
 
  <img src='http://dp2003.com/img/zj/MySQL17.png' width='480px'/>
