@@ -51,11 +51,6 @@ MySQL安装过程请参考 [MySQL安装步骤](https://github.com/DigitalPlatfor
 
 `127.0.0.1;pipe=MYSQL;protocol=NamedPipe`
 
-如果启用了TCP/IP选项，注意设置后面4），5）两项，使MySQL仅允许本机访问，加强安全性。
-
-* 4）安装中不选Open Fire Wall port，这样也能阻止外来的 TCP/IP 访问。如果安装中选择了，后期在防火墙出站规则中删除。
-
-* 5）给防火墙加了一个入站规则，禁止 TCP 3306 端口入站。
 
 ## 6 安装MongoDB数据库
 
