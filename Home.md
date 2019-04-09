@@ -241,7 +241,7 @@
   * [数据转移导入到其他服务器中的操作步骤](https://github.com/DigitalPlatform/dp2/wiki/%E4%BB%8Edp2%E5%86%85%E5%8A%A1%E4%B8%AD%E5%AF%BC%E5%87%BA%E7%9A%84%E6%95%B0%E6%8D%AE%E8%BD%AC%E7%A7%BB%E5%AF%BC%E5%85%A5%E5%88%B0%E5%85%B6%E4%BB%96%E6%9C%8D%E5%8A%A1%E5%99%A8%E4%B8%AD%E7%9A%84%E6%93%8D%E4%BD%9C%E6%AD%A5%E9%AA%A4)
 * 安全策略
   * [[读者记录密码安全策略]]
-  * [读者证号直接使用学籍号，是否有信息安全性问题]
+  * [读者证号直接使用学籍号，是否有信息安全性问题](https://github.com/DigitalPlatform/dp2/issues/49)
 
 * 实用知识
   * [如何将一个函数库以 nuget 包发布](如何将一个函数库以-nuget-包发布)
