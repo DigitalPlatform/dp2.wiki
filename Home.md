@@ -221,6 +221,7 @@
   * 单点登录
 
 * 编译流程--开发（一级）
+  * [[源代码指南]]
   * [dp2Installer 编译流程说明](dp2Installer-编译流程说明)
   * [dp2LibraryXE 编译流程说明](dp2LibraryXE-编译流程说明)
   * [dp2Circulation 编译流程说明](dp2Circulation-编译流程说明)
