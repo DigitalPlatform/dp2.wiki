@@ -206,6 +206,7 @@
 * 与自助借还相关（二级）
   * [旧版指纹模块 维护知识](https://github.com/DigitalPlatform/dp2/issues/236)
   * [dp2-新版指纹中心的安装与使用](https://github.com/DigitalPlatform/dp2/issues/258)
+  * [[新版指纹模块维护知识]]
   * [RFID使用指南](https://github.com/DigitalPlatform/dp2/issues/283)
   * [RFID相关的硬件设备](https://github.com/DigitalPlatform/dp2/issues/292)
   * [图书馆射频识别](https://github.com/DigitalPlatform/dp2/issues/257)
