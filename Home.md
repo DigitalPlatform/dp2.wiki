@@ -230,7 +230,7 @@
 
 * API--开发（一级）
   * [dp2Library API 大全](dp2Library-API-大全)
-  * [dp2library通道管理](https://github.com/DigitalPlatform/dp2/issues/49)
+  * [[dp2library通道管理]]
 
 * 二次开发
   * [hacking dp2OPAC](hacking-dp2OPAC)
