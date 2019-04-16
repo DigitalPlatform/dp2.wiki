@@ -37,7 +37,7 @@ dp2Installer安装地址：http://dp2003.com/dp2Installer/v3/publish.htm
 安装数据库内核前，请确保对服务器机器的环境完成了准备工作，确保安装了底层数据库（例如MySQL）
 
 安装步骤：
-在dp2Installer里，点击菜单 dp2Kernel/安装dp2Kernel，弹出实例设置界面
+在dp2Installer里，点击菜单 dp2Kernel/安装dp2Kernel，弹出实例设置界面（若已经安装安装dp2Kernel，点击菜单 dp2Kernel/配置实例）
 
 点“新增”按钮，弹出创建一个新实例的界面，如果只安装一套图书馆系统，则实例名可以不输入。 （如果云服务器管理多套图书馆系统，需要为每套系统设置不同的实例名称）
 
