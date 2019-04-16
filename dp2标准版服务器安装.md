@@ -162,7 +162,7 @@ dp2Kernel服务器信息需要按右边的“...”按钮来进行设置：
 
 4）在浏览器中输入对应地址“http://localhost/dp2OPAC/searchbiblio.aspx”
  
-注意在IIS里，为dp2OPAC的默认文档增加searchbiblio.aspx页面。
+注意在IIS里，为dp2OPAC的默认文档增加searchbiblio.aspx页面。[文档地址](https://github.com/DigitalPlatform/dp2/issues/334)
 
  
 
