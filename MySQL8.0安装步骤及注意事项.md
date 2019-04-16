@@ -41,6 +41,8 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 
  <img src='http://dp2003.com/img/zj/my-18-1.png' width='480px'/>
 
+在Accounts and Roles 页面下，设置密码，点击Next。
+
 
 
 在Windows Service页面下，默认缺省不做修改。一路点击Next，直到安装结束。
