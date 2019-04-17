@@ -63,7 +63,7 @@
   * [[如何给服务器配置自动检查前端杀毒软件功能]]
   * [dp2内务各项功能基础权限-issue201](https://github.com/DigitalPlatform/dp2/issues/201)
   * [配置用户对数据库及marc记录的访问权限](https://github.com/DigitalPlatform/dp2/issues/164)
-  * [[如何创建工作人员账户]]
+  * [[如何为馆员建立账号]]
   * [[如何创建SIP账户]]
   * [[如何创建或删除书目库]]
   * [[如何创建或删除读者库]]
@@ -109,7 +109,6 @@
   * [脚本：修改馆藏地脚本](https://github.com/DigitalPlatform/dp2/wiki/Home/_edit)
   * [脚本：在列举值中增加或清除一个值](https://github.com/DigitalPlatform/dp2/issues/229)
   * [关于出纳操作的存取定义](https://github.com/DigitalPlatform/dp2/issues/178)
-  * [[如何新建为馆员建立账号]]
 
 * dp2内务--基础操作（一级）
   * [[如何利用读者窗新建，修改读者信息]]
