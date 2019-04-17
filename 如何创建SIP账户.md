@@ -46,6 +46,6 @@ B. 为自助借还机配置的权限一般包含：borrow,getbiblioinfo,getitemi
 
 具体创建过程请参考文档[如何建立账号](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E4%B8%BA%E9%A6%86%E5%91%98%E5%BB%BA%E7%AB%8B%E8%B4%A6%E5%8F%B7)
 
-3. 提供SIP账户信息给相关用户
+## 3. 提供SIP账户信息给相关用户
 
 提供SIP账户信息给相关用户时，要一并提供服务器IP地址，账户名，初始密码，以及端口号。
