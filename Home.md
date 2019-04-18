@@ -64,7 +64,7 @@
   * [dp2内务各项功能基础权限-issue201](https://github.com/DigitalPlatform/dp2/issues/201)
   * [配置用户对数据库及marc记录的访问权限](https://github.com/DigitalPlatform/dp2/issues/164)
   * [[如何为馆员建立账号]]
-  * [[如何创建SIP账户]]
+  * [[如何创建SIP2账户]]
   * [[如何创建或删除书目库]]
   * [[如何创建或删除读者库]]
   * [[如何新增馆藏地并设置是否参与流通]]
