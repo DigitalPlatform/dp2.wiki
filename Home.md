@@ -93,7 +93,7 @@
   * [dp2Library 如何设置以停代金](https://github.com/DigitalPlatform/dp2/issues/209)
   * [dp2Library 如何进行租金管理](https://github.com/DigitalPlatform/dp2/issues/242)
   * [dp2Library 如何进行押金管理](https://github.com/DigitalPlatform/dp2/issues/243)
-  * [dp2Library 如何设置预约保留期](https://github.com/DigitalPlatform/dp2/issues/277)
+  * [dp2Library 如何设置图书预约](https://github.com/DigitalPlatform/dp2/issues/277)
   * [dp2Circulation 书目查询窗](内务-书目查询-窗口)
   * [dp2Circulation 如何在实体查询窗新增检索点](https://github.com/DigitalPlatform/dp2/issues/198)
   * [dp2Circulation 打印订单窗](内务-打印订单-窗口)
