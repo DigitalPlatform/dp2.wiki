@@ -214,3 +214,16 @@ globalResults 元素用于定义 dp2library 启动阶段自动创建的全局永
 当 dp2library 启动的时候，或者跨越了一天以后，会自动创建和重新创建这个永久结果集。永久结果集不会被自动清除，只要 dp2library 存活期间一直会存在。
 
 在内务前端的书目查询窗里面，可以为“馆藏地”输入“-内部”，这时候检索命中的结果，是排除了 998$s 中包含“内部”的那些书目记录(减号表示执行 SUB 逻辑运算)。而如果为“馆藏地”输入“内部”，则检索命中的结果，是那些 998$s 中包含“内部”的书目记录(没有减号，表示执行 AND 逻辑运算)。
+
+# cataloging 元素 -- 定义编目参数
+
+cataloging 元素用于定义一些和编目功能有关的参数。
+
+例：
+```
+    <cataloging deleteBiblioSubRecords="false" biblioSearchMaxCount="1000" />
+```
+
+deleteBiblioSubRecords 属性定义是否允许删除带有下级记录的书目记录。缺省值为 "true"。如果为 "false"，表示不允许删除带有下既记录的书目记录，如果确实要删除这样的书目记录，要先想办法删除它的下级记录，然后再删除它。
+
+biblioSearchMaxCount 属性定义书目检索(SearchBiblio() API)允许的最大命中记录数。缺省值为 "-1"，表示不限制。如果检索请求的最大命中记录数超过这个定义值，会返回失败。但，具有 searchbiblio_unlimited 权限的用户，可以不受这个参数的限制。
