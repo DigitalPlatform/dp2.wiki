@@ -224,6 +224,6 @@ cataloging 元素用于定义一些和编目功能有关的参数。
     <cataloging deleteBiblioSubRecords="false" biblioSearchMaxCount="1000" />
 ```
 
-deleteBiblioSubRecords 属性定义是否允许删除带有下级记录的书目记录。缺省值为 "true"。如果为 "false"，表示不允许删除带有下既记录的书目记录，如果确实要删除这样的书目记录，要先想办法删除它的下级记录，然后再删除它。
+deleteBiblioSubRecords 属性定义是否允许删除带有下级记录的书目记录。缺省值为 "true"。如果为 "false"，表示不允许删除带有下级记录的书目记录，如果确实要删除这样的书目记录，要先想办法删除它的全部下级记录，然后才能请求删除它。
 
 biblioSearchMaxCount 属性定义书目检索(SearchBiblio() API)允许的最大命中记录数。缺省值为 "-1"，表示不限制。如果检索请求的最大命中记录数超过这个定义值，会返回失败。但，具有 searchbiblio_unlimited 权限的用户，可以不受这个参数的限制。
