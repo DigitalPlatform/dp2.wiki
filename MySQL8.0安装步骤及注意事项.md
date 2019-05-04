@@ -54,50 +54,8 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
 1）由于在安装的时候选择网络的时候是name pipe通道（优点是安全和访问速度快），所以需要设置一些参数以确保正常运行。
 
 
-2）打开安装目录D:\ProgramData\MySQL\MySQL Server 8.0，windows系统默认将C:\"ProgramData文件夹设置为隐藏,需设置显示隐藏文件才能找到此文件夹.打开文件my.ini
-将文件内的这些代码
-
-将文件内：
-```
-# The following options will be read by the MySQL Server. Make sure that
-# you have installed the server correctly (see above) so it reads this 
-# file.
-#
-# server_type=3
-[mysqld]
-# The next three options are mutually exclusive to SERVER_PORT below.
-# skip-networking
-enable-named-pipe
-# shared-memory
-# shared-memory-base-name=MYSQL
-# The Pipe the MySQL Server will use
-socket=mysql=MYSQL
-# The TCP/IP Port the MySQL Server will listen on
-port=3306
-```
-修改为
-
-```
-# The following options will be read by the MySQL Server. Make sure that
-# you have installed the server correctly (see above) so it reads this 
-# file.
-#
-# server_type=3
-[mysqld]
-
-# The next three options are mutually exclusive to SERVER_PORT below.
-skip-networking
-enable-named-pipe
-# shared-memory
-
-# shared-memory-base-name=MYSQL
-
-# The Pipe the MySQL Server will use
-socket=MYSQL
-
-# The TCP/IP Port the MySQL Server will listen on
-# port=3306
-```
+2）打开安装目录D:\ProgramData\MySQL\MySQL Server 8.0，windows系统默认将C:\"ProgramData文件夹设置为隐藏,需设置显示隐藏文件才能找到此文件夹.修改文件my.ini如下
+![image](https://user-images.githubusercontent.com/13568719/45911581-cca32700-be47-11e8-8f39-e6d820239445.png)
 
 3）修改my.ini配置完毕后，在windows服务下，需要重新启动一下MySQL服务。
 
