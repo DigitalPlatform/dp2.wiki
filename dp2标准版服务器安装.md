@@ -44,6 +44,7 @@ dp2Installer安装地址：http://dp2003.com/dp2Installer/v3/publish.htm
 设置数据目录，根据经验一般为一套图书馆系统先建一个总的目录，然后下级是各实例的数据目录，例如下图的结构。
 
 设置底层SQL服务器，例如选择MySQL，然后点后面…按钮，输入MySQL的连接和帐户信息（SQL服务器名：127.0.0.1;pipe=MYSQL;protocol=NamedPipe）。
+SSL模式选择 None。
 
 下面设置root账户信息。按右边的“…”按钮：
 这是数据库内核层面的账户(注意，不再是指SQL Server里面的账户了)，这也是数据库内核的第一个账户。创建好它，是为了在数据库内核安装好以后，利用它进行必要的管理操作。
