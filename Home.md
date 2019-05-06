@@ -26,6 +26,7 @@
   * [通过dp2Installer升级dp2服务器模块](https://github.com/DigitalPlatform/dp2/issues/194)
   * [[dp2内务如何升级]]
   * [[服务器多实例安装]]
+  * [[dp2系统增加Z39.50功能后，升级注意事项]]
   * [如何通过更改dp2libraryXE的目录，实现服务器实例的切换？](https://github.com/DigitalPlatform/dp2/issues/199)
   * [如何卸载dp2服务器模块](https://github.com/DigitalPlatform/dp2/issues/227)
   * [dp2installer 升级过程中，长时间卡在等待 kernel service 停止的阶段 的处理办法](https://github.com/DigitalPlatform/dp2/issues/266)
