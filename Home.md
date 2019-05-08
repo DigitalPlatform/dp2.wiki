@@ -192,6 +192,7 @@
   * [dp2OPAC 中如何定制静态检索页面](dp2OPAC-中如何定制静态检索页面)
   * [dp2OPAC 统计图配置指南](dp2OPAC-统计图配置指南)
   * [OPAC 页面计数功能的实现和重置](https://github.com/DigitalPlatform/dp2/issues/285)
+  * [dp2系统报表汇总](https://github.com/DigitalPlatform/dp2/issues/375)
 
 * dp2Catalog使用--基础操作（一级）
   * [dp2Catalog用外部详细记录替换已有书目记录](https://github.com/DigitalPlatform/dp2/issues/169)
