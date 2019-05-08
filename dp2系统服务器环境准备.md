@@ -12,7 +12,7 @@
 ## 2 启用IIS
 * 由于要在IIS服务器上部署dp2OPAC系统，所以提前要把IIS组件启用。
 
-win10中路径：【控制面板】-【程序】-【程序与功能】-点击左上方【 启用或关闭windows功能】，勾选下图中的服务组件。【万维网服务】-【应用程序开发】下面两个选项必须勾选：【.NET Extensibility 3.5】、【.NET Extensibility 4.7】
+win10中路径：【控制面板】-【程序】-【程序与功能】-点击左上方【 启用或关闭windows功能】，勾选下图中的服务组件。【万维网服务】-【应用程序开发】下面两个选项必须勾选：【.NET Extensibility 3.5】、【.NET Extensibility 4.7】、【ASP.NET 3.5】、【ASP.NET 4.7】
 
 <img src='http://dp2003.com/img/zj/IIS001.png' width='480px'/>
 
