@@ -138,7 +138,6 @@
   * [为图书增加封面图像功能](https://github.com/DigitalPlatform/dp2/issues/138)
   * [[如何查看操作日志]]
   * [如何为书目设置批次号](https://github.com/DigitalPlatform/dp2/issues/238)
-  * [[如何在OPAC里面查看报表]]
   * [[如何打印出纳流水]]
   
 
@@ -192,6 +191,7 @@
   * [dp2OPAC 中如何定制静态检索页面](dp2OPAC-中如何定制静态检索页面)
   * [dp2OPAC 统计图配置指南](dp2OPAC-统计图配置指南)
   * [OPAC 页面计数功能的实现和重置](https://github.com/DigitalPlatform/dp2/issues/285)
+  * [[如何在OPAC里面查看报表]]
   * [dp2系统报表汇总](https://github.com/DigitalPlatform/dp2/issues/375)
 
 * dp2Catalog使用--基础操作（一级）
