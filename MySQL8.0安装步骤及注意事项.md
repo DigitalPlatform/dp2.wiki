@@ -20,7 +20,10 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
    
 若系统中未安装VC++2015,安装选项中会提示,此时点击Execult执行安装即可
 
-4）在path conflicts 界面下，可以根据磁盘容量的情况自行选择安装在c盘或者其他盘。点击next。
+4）在path conflicts 界面下，可以根据磁盘容量的情况自行选择安装在c盘或者其他盘。
+（todo marui更新一下）
+MySQL数据目录一般安装到D盘，系统目录酌情考虑c盘或d盘。（如果系统只有一个盘符，则不用考虑此步骤）
+点击next。
 
 5）在点击两个NEXT后，到了Group Replication后，根据下图选择第一个选项Standalone MySQL Server/Classic MySQL Replication.然后点击下一步
 
