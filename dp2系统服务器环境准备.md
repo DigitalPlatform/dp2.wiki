@@ -6,15 +6,8 @@
 * 4）打开ping功能。
 
 ## 2 启用IIS
-* 由于要在IIS服务器上部署dp2OPAC系统，所以提前要把IIS组件启用。
-
-win10中路径：【控制面板】-【程序】-【程序与功能】-点击左上方【 启用或关闭windows功能】，勾选下图中的服务组件。【万维网服务】-【应用程序开发】下面两个选项必须勾选：【.NET Extensibility 3.5】、【.NET Extensibility 4.7】、【ASP.NET 3.5】、【ASP.NET 4.7】
-
-<img src='http://dp2003.com/img/zj/IIS001.png' width='480px'/>
-
-windows server2012中的路径为:服务器管理器-添加角色-Web服务器(IIS),其中【.NET Extensibility 3.5】、【.NET Extensibility 4.7】在子菜单[应用程序开发]中
-<img src='http://112.4.71.29:8000/wp-content/uploads/2019/03/2.png' width='600px'/>
-
+如果部署OPAC系统，那么要提前启用windows的IIS组件。
+参考：https://github.com/DigitalPlatform/dp2/issues/393
 
 ## 3 启用MSMQ组件
 * MSMQ消息队列用于dp2系统给微信公众号传递业务消息。
