@@ -20,7 +20,7 @@ dp2 installer安装时会自动检查并安装.NET framework 4.7.2。如果自�
 ## 5 安装底层数据库软件
 dp2系统支持MS SQL Server、Oracle、MySQL、SQLite等数据库底层。   
 如果用户单位有正版授权许可的MS SQL Server或Oracle，可以优先作为底层数据库。   
-数字平台缺省安装MySQL社区版。MySQL安装过程请参考 [MySQL安装步骤](https://github.com/DigitalPlatform/dp2/wiki/MySQL8.0安装步骤及注意事项)    
+数字平台缺省安装MySQL社区版。MySQL安装步骤请参考 https://github.com/DigitalPlatform/dp2/wiki/MySQL8.0安装步骤及注意事项。   
 SQLite一般用于单机版服务器。   
 
 
