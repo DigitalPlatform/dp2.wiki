@@ -21,6 +21,7 @@ dp2（最上级目录）
 **上述服务器端的3个模块的数据目录，应放在空间充足的磁盘上，不要放在C盘。**   
 
 # 二、	安装 dp2Installer安装实用工具
+
 dp2服务器模块通过dp2Installer安装和进行实例配置，所以首先要安装dp2Installer安装实用工具。
 dp2Installer安装地址：http://dp2003.com/dp2Installer/v3/publish.htm
 
@@ -30,31 +31,21 @@ dp2Installer安装地址：http://dp2003.com/dp2Installer/v3/publish.htm
 也可以点“保存”，先将setup.exe保存到在本地目录，再运行setup.exe。   
 
 # 三、安装 数据库内核（dp2kernel）
-1.  准备工作   
-安装数据库内核前，请确保对服务器机器的环境完成了准备工作，确保安装了底层数据库（例如MySQL）
+1) 打开dp2Installer，点击菜单 dp2Kernel/安装dp2Kernel，系统开始安装dp2kernel数据内核，dp2instlaler框架窗口中的背景上显示安装的一些文件，然后弹出 实例设置 界面。
+（如果以前已经安装过dp2Kernel，可以直接点击菜单 dp2Kernel/配置实例 进入实例设置界面。）
 
-2.  安装路径   
-安装路径： 打开dp2Installer，点击菜单 【dp2Kernel】，点击【安装dp2Kernel】，弹出实例设置界面（若已经安装安装dp2Kernel，点击菜单 dp2Kernel/配置实例）
+2）在实例设置界面点【新增】按钮，弹出创建一个新实例的界面。   
+（如果云服务器管理多套图书馆系统，）   
 
-3.  新增配置实例   
-实例设置界面点【新增】按钮，弹出创建一个新实例的界面。   
-（如果云服务器管理多套图书馆系统，需要为每套系统设置不同的实例名称，）   
-**注意：多套系统需要分别单独建立kernel，library，opac的实例，kernel，library，opac是一对一对一的关系。绝对不能出现一个kernel实例对应多个library实例这种情况。**   
-3.1 实例名   
-3.2 设置数据目录      
+**实例名**
+需要为每套系统设置不同的实例名称，
+  
+**设置数据目录**      
 根据经验一般为一套图书馆系统先建一个总的目录，然后下级是各实例的数据目录。   
 这里建议设置为c:\dp2\实例名\kernel_data，可以参考数据目录规则：   
-dp2（最上级目录）
---lib1（第一个图书馆）
-----kernel_data（dp2library实例的数据目录）
-----library_data（dp2kernel实例的数据目录）
-----opac_data（dp2opac实例的数据目录）
---lib2（第二个图书馆）
-----kernel_data
-----library_data
-----opac_data
 
-3.3 设置SQL服务器   
+
+**设置SQL服务器 **  
 例如选择MySQL，然后点后面【…】按钮   
 输入SQL服务器名：127.0.0.1;pipe=MYSQL;protocol=NamedPipe   
 
