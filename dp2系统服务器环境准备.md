@@ -1,9 +1,9 @@
 ## 1. 操作系统
-1）操作系统安装最低要求为Windows Server 2008 R2（64位）或以上版本，建议安装Windows Server 2012标准版（或数据中心版）。
-2）安装所有的Windows更新补丁包，可选更新也装上。
-3）启用防火墙。
-4）打开ping功能。
-具体操作参考：https://github.com/DigitalPlatform/dp2/issues/390
+1）操作系统安装最低要求为Windows Server 2008 R2（64位）或以上版本，建议安装Windows Server 2012标准版（或数据中心版）。    
+2）安装所有的Windows更新补丁包，可选更新也装上。    
+3）启用防火墙。    
+4）打开ping功能。   
+具体操作参考：https://github.com/DigitalPlatform/dp2/issues/390   
 
 ## 2. 启用windows的IIS组件
 如果部署OPAC系统，那么要提前启用windows的IIS组件。
