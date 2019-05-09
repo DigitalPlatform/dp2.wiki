@@ -1,7 +1,7 @@
 
 
 ## 1 操作系统
-* 1. 操作系统安装最低要求为Windows Server 2008 R2（64位）或以上版本，建议安装Windows Server 2012标准版（或数据中心版）；
+* 1) 操作系统安装最低要求为Windows Server 2008 R2（64位）或以上版本，建议安装Windows Server 2012标准版（或数据中心版）；
 参见：https://github.com/DigitalPlatform/dp2/issues/392
 
 * 2）安装所有的Windows更新补丁包，可选更新也装上。
