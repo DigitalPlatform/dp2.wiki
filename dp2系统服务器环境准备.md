@@ -1,11 +1,12 @@
 
 
 ## 1 操作系统
-* 1）操作系统安装最低要求为Windows Server 2008 R2（64位）或以上版本，建议安装Windows Server 2012标准版（或数据中心版）；
-参见 https://github.com/DigitalPlatform/dp2/issues/392
+* 1. 操作系统安装最低要求为Windows Server 2008 R2（64位）或以上版本，建议安装Windows Server 2012标准版（或数据中心版）；
+参见：https://github.com/DigitalPlatform/dp2/issues/392
 
 * 2）安装所有的Windows更新补丁包，可选更新也装上。
-     Windows更新补丁包方法：控制面板-windows更新-检查更新，将检查出的所有可更新项全部更新（20190505-1440-maruimarui）
+  参见：https://github.com/DigitalPlatform/dp2/issues/390
+
 * 3）启用防火墙_（在控制面板里面找到Windows Defender防火墙）_
 * 4）打开ping功能（win10中的路径：【设置】-【更新和安全】-【windows安全】-【打开windows defender安全中心】-【防火墙和网络保护】-【高级设置】-【入站规则】-【文件和打印机共享（回显请求-ICMPv4-In）】-[常规]-勾选【已启用】，【操作】下选择【允许链接】）。
 ![image](https://user-images.githubusercontent.com/13568719/53614367-ad899c00-3c14-11e9-981b-0b9624ee7c0a.png)
