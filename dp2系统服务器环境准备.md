@@ -31,21 +31,3 @@ dp2系统支持MS SQL Server、Oracle、MySQL、SQLite等数据库底层。
 MongoDB数据库主要用于存储访问日志，访问计数，出纳历史，书目摘要等。
 
 详细安装步骤请参考 [MongoDB安装步骤](https://github.com/DigitalPlatform/dp2/wiki/MongoDB安装步骤)
-
-注意事项：
-* 1）下载最新版本。
-
-* 2）注意安装到空间大的磁盘，比如D盘。
-
-* 3）mongodb限制只有本机访问。
-
-* 4）防火墙入站规则加禁用mongodb的TCP访问端口27017。
-
-* 5）通过dp2installer设置mongodb。~
-
-dp2installer安装实用工具下载地址
-http://dp2003.com/dp2portal/view.aspx?link=opensource.xml
-
-安装好dp2Installer之后，点击菜单“dp2library/工具/安装MongoDB” 来配置MongoDb.
-
-Windows Server 2008R2系统下相关环境部署问题参考：https://github.com/DigitalPlatform/dp2/issues/298
