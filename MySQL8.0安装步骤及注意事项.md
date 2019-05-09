@@ -3,7 +3,7 @@ MySQL安装步骤
 
 ### 1. 软件下载
 MySQL下载地址：https://dev.mysql.com/downloads/mysql/   
-目前我们使用过MySQL8.0.16及以下版本。
+目前我们测试过MySQL8.0.16及以下版本。
 
 在网页下方点击 'Go to Download Page"，在弹出的页面下方有两个可供下载的文件，一个是(mysql-installer-web-community-8.0.12.0.msl),表示是在网页上直接安装。另外一个是（mysql-installer-community-8.0.12.0.msl），表示下载到本机后在安装。
 
