@@ -5,11 +5,11 @@
 * 3）启用防火墙。
 * 4）打开ping功能。
 
-## 2 启用IIS
+## 2 启用windows的IIS组件
 如果部署OPAC系统，那么要提前启用windows的IIS组件。
 参考：https://github.com/DigitalPlatform/dp2/issues/393
 
-## 3 启用MSMQ组件
+## 3 启用windows的MSMQ组件
 如果部署公众号模块，那么要启用windows的MSMQ组件。MSMQ消息队列用于dp2系统给微信公众号传递业务消息。
 https://github.com/DigitalPlatform/dp2/issues/92
 
