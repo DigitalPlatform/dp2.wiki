@@ -10,14 +10,8 @@
 参考：https://github.com/DigitalPlatform/dp2/issues/393
 
 ## 3 启用MSMQ组件
-* MSMQ消息队列用于dp2系统给微信公众号传递业务消息。
-
-  _**（有两种方法启用MSMQ组件。**_
-
-  _**第一种是在dp2installer程序中，点击菜单下的library/工具/启动MSMQ。**_
-
-  _**第二种是在打开 控制面板/程序与功能，点击左上方的 启用或关闭windows功能，找到microsoft Message Queue,勾选MSMQ的服务组件。）**_
-
+如果部署公众号模块，那么要启用windows的MSMQ组件。MSMQ消息队列用于dp2系统给微信公众号传递业务消息。
+https://github.com/DigitalPlatform/dp2/issues/92
 
 ## 4 安装Microsoft .NET Framework
 目前[最新版本4.6.2下载地址](https://www.microsoft.com/zh-cn/download/details.aspx?id=53323)
