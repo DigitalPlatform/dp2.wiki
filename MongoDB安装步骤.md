@@ -12,13 +12,14 @@ ryh注：
 ## 1.MongoDB下载和安装
 
 ### 下载地址：
-  https://www.mongodb.com/download-center?jmp=nav#community 
-
-点击Community Server,在打开的窗口下系统会自动选择对应的系统版本，点击DOWNLOAD图标。
+https://www.mongodb.com/download-center?jmp=nav#community 
+在打开的窗口下，检查一下操作系统版是否对应，点击DOWNLOAD图标。
+目前公司测试过的4.0.9。
 
 ### 安装软件
 
-在安装界面点击2次next,到了Choose Setup Type界面，点击custom可以根据硬盘空间自定义选择安装在C盘或者其他盘。
+在安装界面点击2次next,
+到了Choose Setup Type界面，点击custom可以根据硬盘空间自定义选择安装在C盘或者其他盘。
 
  在Service Configuration页面下，按照默认参数不做修改，然后点击next下一步
 
