@@ -31,16 +31,16 @@ dp2Installer安装地址：http://dp2003.com/dp2Installer/v3/publish.htm
 也可以点“保存”，先将setup.exe保存到在本地目录，再运行setup.exe。   
 
 # 三、安装 数据库内核（dp2kernel）
-1) 打开dp2Installer，点击菜单 dp2Kernel/安装dp2Kernel，系统开始安装dp2kernel数据内核，dp2instlaler框架窗口中的背景上显示安装的一些文件，然后弹出 实例设置 界面。
+1）打开dp2Installer，点击菜单 dp2Kernel/安装dp2Kernel，系统开始安装dp2kernel数据内核，dp2instlaler框架窗口中的背景上显示安装的一些文件，然后弹出 实例设置 界面。
 （如果以前已经安装过dp2Kernel，可以直接点击菜单 dp2Kernel/配置实例 进入实例设置界面。）
 
 2）在实例设置界面点【新增】按钮，弹出创建一个新实例的界面。   
 （如果云服务器管理多套图书馆系统，）   
 
-**实例名**
+3）实例名
 需要为每套系统设置不同的实例名称，
   
-**设置数据目录**      
+4）设置数据目录**      
 根据经验一般为一套图书馆系统先建一个总的目录，然后下级是各实例的数据目录。   
 这里建议设置为c:\dp2\实例名\kernel_data，可以参考数据目录规则：   
 
