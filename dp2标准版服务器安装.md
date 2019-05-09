@@ -54,11 +54,11 @@ dp2（最上级目录）
 ----library_data
 ----opac_data
 
-3.3设置SQL服务器   
+ 3.3设置SQL服务器   
 例如选择MySQL，然后点后面【…】按钮   
 输入SQL服务器名：127.0.0.1;pipe=MYSQL;protocol=NamedPipe   
 
-3.4SSL模式：选择 None   
+ 3.4SSL模式：选择 None   
 输入MySQL帐户信息：用户名和密码   
 内核实例名：使用系统默认名   
 
