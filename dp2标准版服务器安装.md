@@ -2,25 +2,23 @@
 ## 服务器安装环境
 详见 [新服务器环境准备](dp2系统服务器环境准备)
 
-## 软件提供方式
-1）dp2图书馆集成系统软件主要通过http://dp2003.com 网站以ClickOnce方式提供的安装页面进行安装，dp2系统介绍主页为http://dp2003.com/dp2portal/view.aspx?link=opensource.xml
+## 模块层次关系及数据目录规划 
 
-2）对于封闭网络，通过绿色安装包安装。
-
-## 模块层次关系
-本次培训重点下面三个服务器模块：   
-1)	数据库内核。常称为dp2Kernel。这是一个Windows Service形式的服务器模块；
-2)	图书馆应用服务器。常称为dp2Library。这是一个Windows Service形式的服务器模块。它利用WebService接口访问数据库内核；
-3)	公共查询(OPAC)。常称为dp2OPAC。这是一个宿主于IIS的Web Application，采用ASP.NET技术创建。它利用WebService接口访问图书馆应用服务器；
-
-为节省服务器硬件，可以将数据库内核、图书馆应用服务器、公共查询都安装在同一台服务器计算机上。这台服务器计算机要求Windows Server 2008 R2（64位）或以上操作系统版本，并安装有IIS服务器软件。   
-
-上述三个服务器模块通过dp2Installer安装实用工具，按顺次依次安装，在安装dp2kernel之前，需要预先安装好底层数据库软件（例如MySQL）。
-
-## 前端软件
-业务前端模块主要是dp2内务，常称为dp2circulation，囊括了图书馆全部内部业务功能，和一些针对图书馆应用服务器的管理功能。这是一个基于.NET Framework的Windows Form图形界面程序。它利用WebService接口访问图书馆应用服务器。
-
-dp2内务的安装详见 [dp2内务安装](https://github.com/DigitalPlatform/dp2/wiki/dp2图书馆集成系统-V3—内务前端安装)
+dp2图书馆系统服务器基础部分由3个模块组成：dp2kernel、dp2library、dp2OPAC。
+dp2kernel模块是dp2library的底层模块，可以将两者看为一个整体。数据目录规划时，dp2kernel数据目录和dp2library数据目录应放在同一上级目录下。
+同样OPAC模块也属于服务器端模块，dp2OPAC访问dp2library，OPAC数据目录也应放在一起。一般数据目录规则为如下层次结构：
+```
+dp2（最上级目录）
+--lib1（第一个图书馆）
+----kernel_data（dp2library实例的数据目录）
+----library_data（dp2kernel实例的数据目录）
+----opac_data（dp2opac实例的数据目录）
+--lib2（第二个图书馆）
+----kernel_data
+----library_data
+----opac_data
+```
+**上述服务器端的3个模块的数据目录，应放在空间充足的磁盘上，不要放在C盘。**
 
 # 二、	安装 dp2Installer安装实用工具
 dp2服务器模块通过dp2Installer安装和进行实例配置，所以首先要安装dp2Installer安装实用工具。
