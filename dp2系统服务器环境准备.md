@@ -15,12 +15,10 @@ https://github.com/DigitalPlatform/dp2/issues/92
 
 ## 4. 检查电脑上.NET Framework版本是否达到4.7.2  
 如何检查.NET版本参考：https://github.com/DigitalPlatform/dp2/issues/294  
-dp2 installer安装时会自动检查并安装.NET framework 4.7.2。如果自动安装不成功，再手动安装。   
+dp2 installer安装时会自动检查并安装.NET framework 4.7.2。如果自动安装不成功，再考虑手动安装 https://github.com/DigitalPlatform/dp2/issues/329。   
 
-## 4 安装Microsoft .NET Framework
-目前[最新版本4.6.2下载地址](https://www.microsoft.com/zh-cn/download/details.aspx?id=53323)
 
-`先装英文版，再装中文版，安装完.Net4.6.2后，会要求重启系统。`
+
 
 ## 5 安装底层数据库软件
 dp2系统支持MS SQL Server、Oracle、MySQL、SQLite等数据库底层，我们比较常用 MySQL。
