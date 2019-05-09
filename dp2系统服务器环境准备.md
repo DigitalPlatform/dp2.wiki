@@ -13,6 +13,11 @@
 如果部署公众号模块，那么要启用windows的MSMQ组件。MSMQ消息队列用于dp2系统给微信公众号传递业务消息。
 https://github.com/DigitalPlatform/dp2/issues/92
 
+## 检查电脑上.NET Framework版本
+检查电脑上.NET Framework版本是否是.NET framework 4.7.2。
+如何参考：https://github.com/DigitalPlatform/dp2/issues/294
+（dp2 installer安装时会自动检查并安装.NET framework 4.7.2。如果自动安装不成功，再手动安装）
+
 ## 4 安装Microsoft .NET Framework
 目前[最新版本4.6.2下载地址](https://www.microsoft.com/zh-cn/download/details.aspx?id=53323)
 
