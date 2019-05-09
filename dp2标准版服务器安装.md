@@ -4,9 +4,9 @@
 
 ### 模块层次关系及数据目录规划
 
-dp2图书馆系统服务器基础部分由3个模块组成：dp2kernel、dp2library、dp2OPAC。
-dp2kernel模块是dp2library的底层模块，可以将两者看为一个整体。数据目录规划时，dp2kernel数据目录和dp2library数据目录应放在同一上级目录下。
-同样OPAC模块也属于服务器端模块，dp2OPAC访问dp2library，OPAC数据目录也应放在一起。一般数据目录规则为如下层次结构：
+dp2图书馆系统服务器基础部分由3个模块组成：dp2kernel、dp2library、dp2OPAC。   
+dp2kernel模块是dp2library的底层模块，可以将两者看为一个整体。数据目录规划时，dp2kernel数据目录和dp2library数据目录应放在同一上级目录下。   
+同样OPAC模块也属于服务器端模块，dp2OPAC访问dp2library，OPAC数据目录也应放在一起。一般数据目录规则为如下层次结构：   
 ```
 dp2（最上级目录）
 --lib1（第一个图书馆）
