@@ -17,25 +17,12 @@ https://github.com/DigitalPlatform/dp2/issues/92
 如何检查.NET版本参考：https://github.com/DigitalPlatform/dp2/issues/294  
 dp2 installer安装时会自动检查并安装.NET framework 4.7.2。如果自动安装不成功，再考虑手动安装 https://github.com/DigitalPlatform/dp2/issues/329。   
 
-
-
-
 ## 5 安装底层数据库软件
-dp2系统支持MS SQL Server、Oracle、MySQL、SQLite等数据库底层，我们比较常用 MySQL。
-
+dp2系统支持MS SQL Server、Oracle、MySQL、SQLite等数据库底层。
+如果用户单位有正版授权许可的MS SQL Server或Oracle，可以优先作为底层数据库。
+数字平台缺省安装MySQL社区版。
+SQLite一般用于单机版服务器。
 MySQL安装过程请参考 [MySQL安装步骤](https://github.com/DigitalPlatform/dp2/wiki/MySQL8.0安装步骤及注意事项)
-
-
-注意事项：
-* 1）下载最新版本
-
-* 2）MySQL数据目录一般安装到D盘，系统目录酌情考虑c盘或d盘。（如果系统只有一个盘符，则不用考虑此步骤）
-
-* 3）建议安装时选择命名管道方式访问，同时启用TCP。（如果不启用TCP，在安装MYSQL8.0版本过程中，后期安装过程中会卡住）
-
-`后面安装dp2kernel时，访问仅启用命名管道方式MySQL对应的连接字符串`
-
-`127.0.0.1;pipe=MYSQL;protocol=NamedPipe`
 
 
 ## 6 安装MongoDB数据库
