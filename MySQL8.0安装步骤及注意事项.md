@@ -1,4 +1,4 @@
-MySQL安装步骤
+如果电脑上已经安装过MySQL,需要卸载的话，参考 https://github.com/DigitalPlatform/dp2/issues/374 。
 
 
 ### 1. 软件下载
