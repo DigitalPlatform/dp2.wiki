@@ -20,13 +20,11 @@ dp2（最上级目录）
 **上述服务器端的3个模块的数据目录，应放在空间充足的磁盘上，不要放在C盘。**   
 
 # 二、	安装 dp2Installer安装实用工具
-    dp2服务器模块通过dp2Installer安装和进行实例配置，所以首先要安装dp2Installer安装实用工具。
+1. dp2服务器模块通过dp2Installer安装和进行实例配置，所以首先要安装dp2Installer安装实用工具。
 dp2Installer安装地址：http://dp2003.com/dp2Installer/v3/publish.htm
 
-* 安装步骤：
-在浏览器中输入上述安装地址，然后出现下图安装界面，点“安装”按钮   
-在页面下方弹出“你想怎么处理setup.exe”的提示，点击“运行”。   
-也可以点“保存”，先将setup.exe保存到在本地目录，再运行setup.exe。   
+2. 在浏览器中输入上述安装地址，然后出现下图安装界面，点“安装”按钮      
+在页面下方弹出“你想怎么处理setup.exe”的提示，点击“运行”。也可以点“保存”，先将setup.exe保存到在本地目录，再运行setup.exe。   
 
 # 三、安装 数据库内核（dp2kernel）
 1. 打开dp2Installer，点击菜单 dp2Kernel/安装dp2Kernel，系统开始安装dp2kernel数据内核，dp2instlaler框架窗口中的背景上显示安装的一些文件，然后弹出 实例设置 界面。
@@ -123,19 +121,19 @@ HTTP方式注意要点:在图书馆业务应用中，一般情况下只是本馆
 
 * 安装步骤：   
 
-1.  在dp2Installer点菜单 dp2OPAC/安装dp2OPAC，弹出“实例设置”对话框，按“新增”按钮。   
+1. 在dp2Installer点菜单 dp2OPAC/安装dp2OPAC，弹出“实例设置”对话框，按“新增”按钮。   
 如果只有一个图书馆系统，虚拟目录名可以保持不变，设置数据目录（与dp2kernel和dp2library放在一起）   
  
-2.  dp2Library服务器信息需要按右边的“...”按钮来进行设置：   
+2. dp2Library服务器信息需要按右边的“...”按钮来进行设置：   
  第一行输入dp2library服务器URL地址。   
 代理帐户：dp2library实例安装时，已经自动创建了opac帐户，密码为空，这里直接使用即可。如果想检查确认一下，可以按“检测”按钮   
  按“确定”按钮，回到“创建一个新实例”界面，信息已经填完整了。    
  按“确定”按钮，系统创建dp2OPAC实例。   
 
-3.  创建dp2OPAC实例完成，回到“实例设置”界面。    
+3. 创建dp2OPAC实例完成，回到“实例设置”界面。    
  按“关闭”按钮，回到dp2Installer安装实用工具界面，框架信息里显示 安装dp2OPAC结束。    
  
-4.  在浏览器中输入对应地址“http://localhost/dp2OPAC/searchbiblio.aspx”
+4. 在浏览器中输入对应地址“http://localhost/dp2OPAC/searchbiblio.aspx”
  注意在IIS里，为dp2OPAC的默认文档增加searchbiblio.aspx页面。[文档地址](https://github.com/DigitalPlatform/dp2/issues/334)
 
  
