@@ -20,7 +20,7 @@ dp2（最上级目录）
 **上述服务器端的3个模块的数据目录，应放在空间充足的磁盘上，不要放在C盘。**   
 
 # 二、	安装 dp2Installer安装实用工具
-****dp2服务器模块通过dp2Installer安装和进行实例配置，所以首先要安装dp2Installer安装实用工具。
+    dp2服务器模块通过dp2Installer安装和进行实例配置，所以首先要安装dp2Installer安装实用工具。
 dp2Installer安装地址：http://dp2003.com/dp2Installer/v3/publish.htm
 
 * 安装步骤：
