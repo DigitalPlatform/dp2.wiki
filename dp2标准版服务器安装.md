@@ -121,7 +121,7 @@ HTTP方式注意要点:在图书馆业务应用中，一般情况下只是本馆
 
 * 安装步骤：   
 
-1. 在dp2Installer点菜单 dp2OPAC/安装dp2OPAC，弹出“实例设置”对话框，按“新增”按钮。   
+1. 在dp2Installer点击菜单 dp2OPAC/安装dp2OPAC，弹出“实例设置”对话框，按“新增”按钮。   
 如果只有一个图书馆系统，虚拟目录名可以保持不变，设置数据目录（与dp2kernel和dp2library放在一起）   
 2. 实例的数据目录。这里建议设置为c:\dp2\实例名\opac_data    
 3. 设置dp2Library服务器信息，需要按右边的“...”按钮来进行：   
@@ -131,9 +131,9 @@ HTTP方式注意要点:在图书馆业务应用中，一般情况下只是本馆
  按“确定”按钮，系统创建dp2OPAC实例。   
 
 3. 创建dp2OPAC实例完成，回到“实例设置”界面。    
- 按“关闭”按钮，回到dp2Installer安装实用工具界面，框架信息里显示 安装dp2OPAC结束。    
- 
-4. 在浏览器中输入对应地址“http://localhost/dp2OPAC/searchbiblio.aspx”
+ 按“关闭”按钮，回到dp2Installer安装实用工具界面，框架信息里显示 安装dp2OPAC结束。
+4. 在dp2Installer点击菜单 dp2OPAC/工具/启用IIS，整个过程耗费的时间可能较长，请耐心等待，框架信息里显示 结束启用 IIS，表示IIS启用成功 
+5. 在浏览器中输入对应地址“http://localhost/dp2OPAC/searchbiblio.aspx”
 注意在IIS里，为dp2OPAC的默认文档增加searchbiblio.aspx页面。    
 [文档地址]：https://github.com/DigitalPlatform/dp2/issues/334    
 
