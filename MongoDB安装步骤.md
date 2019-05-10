@@ -18,27 +18,21 @@ https://www.mongodb.com/download-center?jmp=nav#community
 
 ### 安装软件
 
-在安装界面点击2次next,
-到了Choose Setup Type界面，点击custom可以根据硬盘空间自定义选择安装在C盘或者其他盘。
+下载完成后双击下载文件，在Welcome to the MongoDB 4.0.9 2008R2Plus SSL(64 bit) Setup Wizard界面点击next按钮,
+在End-User License Agreement页面勾选 I accept the terms in the License  Agreement，点击next按钮，到了Choose Setup Type界面，点击custom按钮，在Custom Setup页面点击Browse...按钮可以根据硬盘空间自定义选择安装在C盘或者其他盘，选择完路径之后，点击next按钮
 
  在Service Configuration页面下，按照默认参数不做修改，然后点击next下一步
 
 <img src='http://dp2003.com/img/zj/MongoDB09.png' width='480px'/>
 
-**到了MongoDB Compass界面，一定要把下图 Install MongoDB Compasss这个勾选项去掉，否则安装将花费大量时间安装，**
+**到了Install MongoDB Compass界面，一定要把下图 Install MongoDB Compasss这个勾选项去掉，否则安装将花费大量时间安装，**
 
 <img src='http://dp2003.com/img/zj/mongodb110.png' width='480px'/>
 
-点击next下一步后，在下一个页面下点击install,按照提示直到MongoDB安装成功结束。
+点击next下一步后，在Ready to install MongoDB 4.0.9 2008R2Plus SSL(64 bit)页面下点击install,按照提示直到MongoDB安装成功结束,点击finish按钮。
 
 
-## 2.通过dp2installer给MongoDB安装和配置
-
-通过dp2installer来安装MongoDB服务，注册为Windows Service，具体步骤是：启动dp2installer,选择菜单下的dp2library/工具，点击 安装MongoDB，注册为Windows Service，并配置生成了Mongo_data目录。
-
-c盘根目录下可以查看到Mongo_data目录（默认安装到c盘），打开目录下的mongod.cfg文件，参数如下：
+## 2.MongoDB配置
+打开刚刚保存的MongoDB安装路径，打开目录bin文件下的mongod.cfg文件，参数如下：
  
-bindIp默认为127.0.0.1,   port默认为27017。不必修改（如果不是这个默认值，需要修改为图中参数）。
-
-<img src='http://dp2003.com/img/zj/mongodb111.png' width='300px'/>
-
+bindIp默认为127.0.0.1,   port默认为27017。不必修改（如果不是这个默认值，bindlp需要修改为127.0.0.1，port修改为27017）。
