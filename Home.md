@@ -141,6 +141,7 @@
   * [如何为书目设置批次号](https://github.com/DigitalPlatform/dp2/issues/238)
   * [[如何打印出纳流水]]
   * [dp2系统现有批处理和统计方案](https://github.com/DigitalPlatform/dp2/issues/382)
+  * [[如何在种册窗自定义编目模板]]
   
 
 * dp2内务--图书订购验收--基础操作（二级）
