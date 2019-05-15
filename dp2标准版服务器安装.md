@@ -37,8 +37,9 @@ dp2Installer安装地址：http://dp2003.com/dp2Installer/v3/publish.htm
 根据经验一般为一套图书馆系统先建一个总的目录，然后下级是各实例的数据目录。   
 这里建议设置为c:\dp2\实例名\kernel_data
 
-4. 设置SQL服务器   
-例如选择MySQL，然后点后面【…】按钮   
+4. 设置SQL服务器
+使用SQL SERVER 详情请看 https://github.com/DigitalPlatform/dp2/issues/416   
+选择MySQL，然后点后面【…】按钮   
 输入SQL服务器名：127.0.0.1;pipe=MYSQL;protocol=NamedPipe   
 SQL服务器名下面的SSL模式：选择 None   
 输入MySQL帐户信息：用户名和密码
