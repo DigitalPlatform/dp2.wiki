@@ -86,6 +86,7 @@
   * [关于出纳操作的存取定义-issue178](https://github.com/DigitalPlatform/dp2/issues/178)
   * [配置用户对数据库及marc记录的访问权限-issue164](https://github.com/DigitalPlatform/dp2/issues/164)
   * [班级书架简明应用指南](https://github.com/DigitalPlatform/dp2/issues/95)
+  * [如何在 dp2OPAC 中限制全体访问者检索内部出版物](https://github.com/DigitalPlatform/dp2/issues/234?tdsourcetag=s_pcqq_aiomsg)
   * [3D导航书架在 dp2opac 中的配置方法](https://github.com/DigitalPlatform/dp2/issues/59)
   * [如何从dp2003服务器安装统计方案？](https://github.com/DigitalPlatform/dp2/issues/193)
   * [[如何创建和更新报表]]
