@@ -73,6 +73,7 @@
 [云服务器简介-0419](http://www.dp2003.com/share/%E4%BA%91%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%AE%80%E4%BB%8B-0419.mp4)
 
 [dp2内务界面介绍-0419](http://www.dp2003.com/share/dp2%E5%86%85%E5%8A%A1%E7%95%8C%E9%9D%A2%E4%BB%8B%E7%BB%8D-0419.mp4)
+
 [服务器基础配置简介 -0419](http://www.dp2003.com/share/%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE%E7%AE%80%E4%BB%8B%20-0419.mp4)
 
 [dp2系统的升级0510](http://www.dp2003.com/share/dp2%E7%B3%BB%E7%BB%9F%E7%9A%84%E5%8D%87%E7%BA%A70510.mp4)
