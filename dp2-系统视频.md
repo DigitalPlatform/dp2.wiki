@@ -64,6 +64,10 @@
 
 [dp2系统简介-0517](http://www.dp2003.com/share/dp2%E7%B3%BB%E7%BB%9F%E7%AE%80%E4%BB%8B-0517.mp4)
 
+[dp2系统电脑环境-0419](http://www.dp2003.com/share/dp2%E7%B3%BB%E7%BB%9F%E7%94%B5%E8%84%91%E7%8E%AF%E5%A2%83-0419.mp4)
+
+[关于文档系统 如何反馈问题](http://www.dp2003.com/share/%E5%85%B3%E4%BA%8E%E6%96%87%E6%A1%A3%E7%B3%BB%E7%BB%9F%20%E5%A6%82%E4%BD%95%E5%8F%8D%E9%A6%88%E9%97%AE%E9%A2%98%20-0419.mp4)
+
 ## 二、系统管理员系列
 
 [2.1 如何用内务前端进行大备份](http://dp2003.com/video/2.1系统管理员-如何在dp2内务进行大备份.mp4)
