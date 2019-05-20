@@ -68,6 +68,10 @@
 
 [关于文档系统 如何反馈问题](http://www.dp2003.com/share/%E5%85%B3%E4%BA%8E%E6%96%87%E6%A1%A3%E7%B3%BB%E7%BB%9F%20%E5%A6%82%E4%BD%95%E5%8F%8D%E9%A6%88%E9%97%AE%E9%A2%98%20-0419.mp4)
 
+[自有服务器用户如何找回supervisor密码](http://www.dp2003.com/share/%E8%87%AA%E6%9C%89%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%94%A8%E6%88%B7%E5%A6%82%E4%BD%95%E6%89%BE%E5%9B%9Esupervisor%E5%AF%86%E7%A0%81.mp4)
+
+[服务器基础配置简介 -0419](http://www.dp2003.com/share/%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE%E7%AE%80%E4%BB%8B%20-0419.mp4)
+
 ## 二、系统管理员系列
 
 [2.1 如何用内务前端进行大备份](http://dp2003.com/video/2.1系统管理员-如何在dp2内务进行大备份.mp4)
