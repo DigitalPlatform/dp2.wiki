@@ -60,7 +60,7 @@
 
 [内务配置Z39.50 视频二](http://dp2003.com/share/Z39.50%E8%A7%86%E9%A2%912.mp4)
 
-线上培训
+1.21 线上基础操作培训
 
 [dp2系统简介-0517](http://www.dp2003.com/share/dp2%E7%B3%BB%E7%BB%9F%E7%AE%80%E4%BB%8B-0517.mp4)
 
