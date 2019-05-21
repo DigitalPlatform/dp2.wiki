@@ -86,12 +86,13 @@
   * [关于出纳操作的存取定义-issue178](https://github.com/DigitalPlatform/dp2/issues/178)
   * [配置用户对数据库及marc记录的访问权限-issue164](https://github.com/DigitalPlatform/dp2/issues/164)
   * [班级书架简明应用指南](https://github.com/DigitalPlatform/dp2/issues/95)
-  * [如何在 dp2OPAC 中限制全体访问者检索内部出版物](https://github.com/DigitalPlatform/dp2/issues/234?tdsourcetag=s_pcqq_aiomsg)
+  * [如何在OPAC中隐藏部分书目信息，让读者检索不到](https://github.com/DigitalPlatform/dp2/issues/427)
   * [3D导航书架在 dp2opac 中的配置方法](https://github.com/DigitalPlatform/dp2/issues/59)
   * [如何从dp2003服务器安装统计方案？](https://github.com/DigitalPlatform/dp2/issues/193)
   * [[如何创建和更新报表]]
   * [创建报表停滞如何处理](https://github.com/DigitalPlatform/dp2/issues/270)
   * [导出读者详情时，如何保证输出完整的借阅历史？](https://github.com/DigitalPlatform/dp2/issues/252)
+  
 
 * 配置--管理员（一级）
   * [dp2Library library.xml 配置指南](dp2Library-library.xml-配置指南)
