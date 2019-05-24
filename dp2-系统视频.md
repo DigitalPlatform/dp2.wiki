@@ -76,9 +76,18 @@
 
 [服务器基础配置简介 -0419](http://www.dp2003.com/share/%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE%E7%AE%80%E4%BB%8B%20-0419.mp4)
 
+[dp2系统中书目和册的概念](http://www.dp2003.com/share/%E4%B9%A6%E7%9B%AE%E5%92%8C%E5%86%8C%E7%9A%84%E6%A6%82%E5%BF%B5-0524.mp4)
+
+[如何创建书目库](http://www.dp2003.com/share/%E5%A6%82%E4%BD%95%E5%88%9B%E5%BB%BA%E4%B9%A6%E7%9B%AE%E5%BA%93-0524.mp4)
+
+[导入数目记录-0524](http://www.dp2003.com/share/%E5%AF%BC%E5%85%A5%E4%B9%A6%E7%9B%AE%E8%AE%B0%E5%BD%95-0524.mp4)
+
+[书目查询窗介绍-0524](http://www.dp2003.com/share/%E4%B9%A6%E7%9B%AE%E6%9F%A5%E8%AF%A2%E7%AA%97%E4%BB%8B%E7%BB%8D-0524.mp4)
+
 [dp2系统的升级0510](http://www.dp2003.com/share/dp2%E7%B3%BB%E7%BB%9F%E7%9A%84%E5%8D%87%E7%BA%A70510.mp4)
 
 [如何配置访问服务器的其他协议形式-0517](http://www.dp2003.com/share/%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE%E8%AE%BF%E9%97%AE%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%9A%84%E5%85%B6%E4%BB%96%E5%8D%8F%E8%AE%AE%E5%BD%A2%E5%BC%8F-0517.mp4)
+
 
 ## 二、系统管理员系列
 
