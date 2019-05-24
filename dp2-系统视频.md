@@ -80,7 +80,7 @@
 
 [如何创建书目库](http://www.dp2003.com/share/%E5%A6%82%E4%BD%95%E5%88%9B%E5%BB%BA%E4%B9%A6%E7%9B%AE%E5%BA%93-0524.mp4)
 
-[导入数目记录-0524](http://www.dp2003.com/share/%E5%AF%BC%E5%85%A5%E4%B9%A6%E7%9B%AE%E8%AE%B0%E5%BD%95-0524.mp4)
+[导入书目记录-0524](http://www.dp2003.com/share/%E5%AF%BC%E5%85%A5%E4%B9%A6%E7%9B%AE%E8%AE%B0%E5%BD%95-0524.mp4)
 
 [书目查询窗介绍-0524](http://www.dp2003.com/share/%E4%B9%A6%E7%9B%AE%E6%9F%A5%E8%AF%A2%E7%AA%97%E4%BB%8B%E7%BB%8D-0524.mp4)
 
