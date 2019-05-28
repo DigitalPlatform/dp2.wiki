@@ -1,17 +1,4 @@
-# dp2图书馆集成系统视频地址
-
-## 自助借还功能
-
-[1.1自助借还（触摸屏电脑-RFID读写器）-借书（使用读者卡）.mp4](http://dp2003.com/video/rfid/1.1自助借还（触摸屏电脑-RFID读写器）-借书（使用读者卡）.mp4)   
-[1.2自助借还（触摸屏电脑-RFID读写器）-借书（使用指纹）.mp4](http://dp2003.com/video/rfid/1.2自助借还（触摸屏电脑-RFID读写器）-借书（使用指纹）.mp4)   
-[1.3自助借还（触摸屏电脑-RFID读写器）-还书.mp4](http://dp2003.com/video/rfid/1.3自助借还（触摸屏电脑-RFID读写器）-还书.mp4)   
-[2.1自助借还（surface平板-RFID读定器）-借还书.mp4](http://dp2003.com/video/rfid/2.1自助借还（surface平板-RFID读定器）-借还书.mp4)   
-[2.3自助借还（surface平板-RFID读定器）-还书.mp4](http://dp2003.com/video/rfid/2.3自助借还（surface平板-RFID读定器）-还书.mp4)  
-[2.2自助借还（surface平板-RFID读定器）-借书和经过门禁.mp4](http://dp2003.com/video/rfid/2.2自助借还（surface平板-RFID读定器）-借书和经过门禁.mp4)    
-[3.1经过门禁-未办理借书手续.mp4](http://dp2003.com/video/rfid/3.1经过门禁-未办理借书手续.mp4)   
-[4.1门禁测试-AFI 07报警.mp4](http://dp2003.com/video/rfid/4.1门禁测试-AFI-07报警.mp4)   
-[4.2门禁测试-AFI-EAS报警.mp4](http://dp2003.com/video/rfid/4.2门禁测试-AFI-EAS报警.mp4)   
-[4.3门禁测试-EAS报警.mp4](http://dp2003.com/video/rfid/4.3门禁测试-EAS报警.mp4)   
+# dp2图书馆集成系统视频地址 
 
 
 ## 一、基础操作系列
@@ -104,3 +91,17 @@
 [3.4 期刊操作-期刊验收-直接种册窗期刊记到](http://dp2003.com/video/3.4期刊操作-期刊验收-直接种册窗期刊记到.mp4)
 
 [3.5 基础操作_期刊催缺_打印催询单](http://dp2003.com/video/3.5基础操作_期刊催缺_打印催询单.mp4)
+
+
+## 自助借还功能
+
+[1.1自助借还（触摸屏电脑-RFID读写器）-借书（使用读者卡）.mp4](http://dp2003.com/video/rfid/1.1自助借还（触摸屏电脑-RFID读写器）-借书（使用读者卡）.mp4)   
+[1.2自助借还（触摸屏电脑-RFID读写器）-借书（使用指纹）.mp4](http://dp2003.com/video/rfid/1.2自助借还（触摸屏电脑-RFID读写器）-借书（使用指纹）.mp4)   
+[1.3自助借还（触摸屏电脑-RFID读写器）-还书.mp4](http://dp2003.com/video/rfid/1.3自助借还（触摸屏电脑-RFID读写器）-还书.mp4)   
+[2.1自助借还（surface平板-RFID读定器）-借还书.mp4](http://dp2003.com/video/rfid/2.1自助借还（surface平板-RFID读定器）-借还书.mp4)   
+[2.3自助借还（surface平板-RFID读定器）-还书.mp4](http://dp2003.com/video/rfid/2.3自助借还（surface平板-RFID读定器）-还书.mp4)  
+[2.2自助借还（surface平板-RFID读定器）-借书和经过门禁.mp4](http://dp2003.com/video/rfid/2.2自助借还（surface平板-RFID读定器）-借书和经过门禁.mp4)    
+[3.1经过门禁-未办理借书手续.mp4](http://dp2003.com/video/rfid/3.1经过门禁-未办理借书手续.mp4)   
+[4.1门禁测试-AFI 07报警.mp4](http://dp2003.com/video/rfid/4.1门禁测试-AFI-07报警.mp4)   
+[4.2门禁测试-AFI-EAS报警.mp4](http://dp2003.com/video/rfid/4.2门禁测试-AFI-EAS报警.mp4)   
+[4.3门禁测试-EAS报警.mp4](http://dp2003.com/video/rfid/4.3门禁测试-EAS报警.mp4)  
