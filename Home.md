@@ -180,7 +180,6 @@
   * [[dp2通道管理]]
   * [如何处理系统中的重复记录-issue186](https://github.com/DigitalPlatform/dp2/issues/186)
   * [如何用外源库的正式书目覆盖中央库的简编书目-issue185](https://github.com/DigitalPlatform/dp2/issues/185)
-  * [在dp2catalog，用从Z39.50服务器下载的书目数据替换dp2系统里的书目数据](https://github.com/DigitalPlatform/dp2/issues/169)
   * [如何在dp2内务中使用Z39.50 服务器书目记录替换原有的简编书目](https://github.com/DigitalPlatform/dp2/issues/452)
   * [[如何批删除下属记录为空的书目记录]]
   * [[如何批量导出指定书目记录下的册信息]]
@@ -219,6 +218,7 @@
   * [[如何在dp2编目里面设置显示登录界面]]
   * [[如何通过dp2编目导入iso书目记录到服务器]]
   * [[如何利用dp2编目批检索]]
+  * [在dp2catalog，用从Z39.50服务器下载的书目数据替换dp2系统里的书目数据](https://github.com/DigitalPlatform/dp2/issues/169)
 
 * 应用--管理员（二级）
   * [如何在dp2内务的读者统计窗下新建一个统计方案](如何在dp2内务的读者统计窗下新建一个统计方案)
@@ -239,8 +239,9 @@
   * [RFID相关的硬件设备](https://github.com/DigitalPlatform/dp2/issues/292)
   * [图书馆射频识别](https://github.com/DigitalPlatform/dp2/issues/257)
   * [各型号 RFID 读卡器的配置参数](https://github.com/DigitalPlatform/dp2/issues/284)
-  
-  * 相关视频
+  * [一体机使用说明](https://github.com/DigitalPlatform/dp2/issues/447)
+
+* 相关视频
     * [最简单的RFID借书](https://v.youku.com/v_show/id_XNDA4ODY2MjUxNg==.html?spm=a2h3j.8428770.3416059.1)
     * [最简单的RFID还书](https://v.youku.com/v_show/id_XNDA4ODY2NDYxMg==.html?spm=a2h3j.8428770.3416059.1)
 
