@@ -4,7 +4,7 @@
   * [[内部文档目录]]
   * [[测试版本安装地址]]
   * [[何时写Wiki何时写Issue]]
-  * [GitHub Wiki 页面写作小知识](GitHub-Wiki-页面写作小知识)
+  * [Markdown语法参考](GitHub-Wiki-页面写作小知识)
   * [[如何反馈问题]]
   * [dp2OPAC 用户单位网址大全](dp2OPAC-用户单位网址大全)
   * [[dp2系统功能改进记录]]
