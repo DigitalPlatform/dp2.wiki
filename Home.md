@@ -183,6 +183,7 @@
   * [[如何批删除下属记录为空的书目记录]]
   * [[如何批量导出指定书目记录下的册信息]]
   * [[如何移动书目以及下属记录]]
+  * [如何恢复误删除的书目记录](https://github.com/DigitalPlatform/dp2/issues/440)
   * [如何检查和自动修改册记录](https://github.com/DigitalPlatform/dp2/issues/267)
   * [[如何为书目批量添加封面]]
   * [[如何按书目库分类统计册数量]]
