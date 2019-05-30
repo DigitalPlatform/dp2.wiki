@@ -73,6 +73,7 @@
   * [[如何创建或删除书目库]]
   * [[如何创建或删除读者库]]
   * [[如何新增馆藏地并设置是否参与流通]]
+  * [如何对不同读者设置不同馆藏地的借阅权限](https://github.com/DigitalPlatform/dp2/issues/451)
   * [规范记录](https://github.com/DigitalPlatform/dp2/issues/156)
   * [[如何配置排架体系]]
   * [刊现刊的固定架位号怎么设置](https://github.com/DigitalPlatform/dp2/issues/31)
@@ -123,19 +124,24 @@
   * [如何利用读者窗新建读者头像](新建读者头像)
   * [[如何批量导入读者照片]]
   * [[如何使用读者查询窗查询读者信息]]
+  * [如何打印预留照片位置的读者证](https://github.com/DigitalPlatform/dp2/issues/369)
   * [[如何批处理读者信息]]
   * [[如何处理读者跨分馆移动]]
   * [[如何批量删除读者记录]]
   * [[如何利用读者查询窗导出读者记录到excel档]]
   * [[如何过滤并导出未还读者信息]]
-  * [[如何处理图书丢失]]
   * [[如何为读者办理超期或丢失的交费]]
+  * [如何查询读者借阅历史信息](https://github.com/DigitalPlatform/dp2/issues/438)
+  * [如何查询读者在借信息](https://github.com/DigitalPlatform/dp2/issues/437)  
+  * [如何查询读者超期信息](https://github.com/DigitalPlatform/dp2/issues/439)
+  * [[如何处理图书丢失]]
   * [如何进行图书册登记1-套录书目册登记](册登记窗的使用-书目套录和册登记)
   * [如何进行图书册登记2-新建书目册登记](册登记窗的使用-新建书目和册登记)
   * [[如何在种册窗进行册登记]]
   * [[如何批处理册记录]]
   * [[种册窗编目的自动填充功能]]
   * [[如何利用书目记录信息检索册信息]]
+  * [制作导入文件 并在内务导入以实现批量检索](https://github.com/DigitalPlatform/dp2/issues/429)
   * [如何进行图书借还](如何进行图书借还-基本操作)
   * [[如何调拨班级书架]]
   * [[如何设置借还中的朗读和条码识别功能]]
@@ -143,11 +149,13 @@
   * [关于新建读者的缺省密码-issue88](https://github.com/DigitalPlatform/dp2/issues/88)
   * [为图书增加封面图像功能](https://github.com/DigitalPlatform/dp2/issues/138)
   * [[如何查看操作日志]]
+  * [如何查看服务器模块dp2kernel/dp2library/dp2opac的日志](https://github.com/DigitalPlatform/dp2/issues/364)
   * [如何为书目设置批次号](https://github.com/DigitalPlatform/dp2/issues/238)
   * [[如何打印出纳流水]]
   * [dp2系统现有批处理和统计方案](https://github.com/DigitalPlatform/dp2/issues/382)
   * [[如何在种册窗自定义编目模板]]
-  
+  * [MARC编辑器左侧的汉字是怎么配置?](https://github.com/DigitalPlatform/dp2/issues/321)
+  * [如何在种册窗801b字段增加显示一项缺省值](https://github.com/DigitalPlatform/dp2/issues/366)
 
 * dp2内务--图书订购验收--基础操作（二级）
   * [[如何进行书目查重]]
@@ -179,6 +187,7 @@
   * [[如何为书目批量添加封面]]
   * [[如何按书目库分类统计册数量]]
   * [使用分列功能在EXCEL中实现按中图法分类号或者种次号排序](https://github.com/DigitalPlatform/dp2/issues/189)
+  * [如何解决还书时出现：馆藏地错误、此册不允许还回](https://github.com/DigitalPlatform/dp2/issues/410)
 
 * dp2内务--数字资源管理--基础操作（二级）
   * [[如何上传本地数字资源到dp2系统]]
