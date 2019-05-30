@@ -117,7 +117,6 @@
   * [脚本：修改馆藏地脚本](https://github.com/DigitalPlatform/dp2/wiki/Home/_edit)
   * [脚本：在列举值中增加或清除一个值](https://github.com/DigitalPlatform/dp2/issues/229)
   * [关于出纳操作的存取定义](https://github.com/DigitalPlatform/dp2/issues/178)
-  * [内务Z39.50检索功能-使用指南](https://github.com/DigitalPlatform/dp2/issues/376)
 
 * dp2内务--基础操作（一级）
   * [[如何利用读者窗新建，修改读者信息]]
@@ -151,6 +150,7 @@
   * [[如何查看操作日志]]
   * [如何查看服务器模块dp2kernel/dp2library/dp2opac的日志](https://github.com/DigitalPlatform/dp2/issues/364)
   * [如何为书目设置批次号](https://github.com/DigitalPlatform/dp2/issues/238)
+  * [内务Z39.50检索功能-使用指南](https://github.com/DigitalPlatform/dp2/issues/376)
   * [[如何打印出纳流水]]
   * [dp2系统现有批处理和统计方案](https://github.com/DigitalPlatform/dp2/issues/382)
   * [[如何在种册窗自定义编目模板]]
@@ -180,6 +180,8 @@
   * [[dp2通道管理]]
   * [如何处理系统中的重复记录-issue186](https://github.com/DigitalPlatform/dp2/issues/186)
   * [如何用外源库的正式书目覆盖中央库的简编书目-issue185](https://github.com/DigitalPlatform/dp2/issues/185)
+  * [在dp2catalog，用从Z39.50服务器下载的书目数据替换dp2系统里的书目数据](https://github.com/DigitalPlatform/dp2/issues/169)
+  * [如何在dp2内务中使用Z39.50 服务器书目记录替换原有的简编书目](https://github.com/DigitalPlatform/dp2/issues/452)
   * [[如何批删除下属记录为空的书目记录]]
   * [[如何批量导出指定书目记录下的册信息]]
   * [[如何移动书目以及下属记录]]
