@@ -73,6 +73,7 @@
   * [[如何创建或删除书目库]]
   * [[如何创建或删除读者库]]
   * [[如何新增馆藏地并设置是否参与流通]]
+  * [馆藏地命名说明](https://github.com/DigitalPlatform/dp2/issues/216)
   * [如何对不同读者设置不同馆藏地的借阅权限](https://github.com/DigitalPlatform/dp2/issues/451)
   * [规范记录](https://github.com/DigitalPlatform/dp2/issues/156)
   * [[如何配置排架体系]]
