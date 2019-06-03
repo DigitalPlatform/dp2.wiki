@@ -25,6 +25,7 @@
   * [[dp2标准版服务器安装]]
   * [dp2标准版服务器安装（使用 SQL SERVER 2017 Develop）](https://github.com/DigitalPlatform/dp2/issues/416?tdsourcetag=s_pcqq_aiomsg)
   * [如何为标准版服务器绑定net.tcp协议](https://github.com/DigitalPlatform/dp2/issues/314)
+  * [如何为服务器启用加密 http 以外的其他协议](https://github.com/DigitalPlatform/dp2/issues/381)
   * [dp2内务安装](dp2图书馆集成系统-V3—dp2内务安装)
   * [通过dp2Installer升级dp2服务器模块](https://github.com/DigitalPlatform/dp2/issues/194)
   * [[dp2内务如何升级]]
