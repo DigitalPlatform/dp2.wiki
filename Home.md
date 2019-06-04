@@ -222,6 +222,12 @@
   * [[如何利用dp2编目批检索]]
   * [在dp2catalog，用从Z39.50服务器下载的书目数据替换dp2系统里的书目数据](https://github.com/DigitalPlatform/dp2/issues/169)
 
+* “我爱图书馆”公众号
+  * [我爱图书馆 使用说明](https://github.com/DigitalPlatform/chord/wiki/%E6%88%91%E7%88%B1%E5%9B%BE%E4%B9%A6%E9%A6%86-%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
+  * [好书推荐 功能](https://github.com/DigitalPlatform/chord/wiki/%E5%A5%BD%E4%B9%A6%E6%8E%A8%E8%8D%90-%E5%8A%9F%E8%83%BD)
+  * [如何绑定读者账户](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E7%BB%91%E5%AE%9A%E8%AF%BB%E8%80%85%E8%B4%A6%E6%88%B7)
+  *[读者预约图书](https://github.com/DigitalPlatform/chord/wiki/%E8%AF%BB%E8%80%85%E5%A6%82%E4%BD%95%E9%A2%84%E7%BA%A6%E5%9B%BE%E4%B9%A6)
+
 * 应用--管理员（二级）
   * [如何在dp2内务的读者统计窗下新建一个统计方案](如何在dp2内务的读者统计窗下新建一个统计方案)
   * [如何新增一个框架窗口统计方案](如何新增一个框架窗口统计方案)
