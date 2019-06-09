@@ -158,7 +158,8 @@
   * [[如何在种册窗自定义编目模板]]
   * [MARC编辑器左侧的汉字是怎么配置?](https://github.com/DigitalPlatform/dp2/issues/321)
   * [如何在种册窗801b字段增加显示一项缺省值](https://github.com/DigitalPlatform/dp2/issues/366)
-
+  * [[如何盘点]]
+ 
 * dp2内务--图书订购验收--基础操作（二级）
   * [[如何进行书目查重]]
   * [[如何配置查重方案]]
