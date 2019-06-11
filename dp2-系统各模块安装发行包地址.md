@@ -28,10 +28,15 @@ v1:[[http://dp2003.com/fingerprintcenter/v1/publish.htm]]
 V1:[[https://dp2003.com/rfidcenter/v1/publish.htm]]
 RFID接口模块
 
+## facecenter dp2-人脸中心
+
+V1:[[https://dp2003.com/facecenter/v1/publish.htm]]
+人脸识别接口模块
+
 ## dp2SSL 自助借还
 
 V1:[[https://dp2003.com/dp2SSL/v1/publish.htm]]
-自助借还模块
+读者自助借还模块
 
 
 ## dp2catalog 编目
@@ -67,18 +72,19 @@ v3:[http://dp2003.com/UpgradeDt1000ToDp2/V3/publish.htm](http://dp2003.com/Upgra
 
 
 ## zkfingerprint
+(注：这是旧的指纹接口模块。建议用 fingerprintcenter 这个新的模块替代)
 
 v2:[http://dp2003.com/zkfingerprint/v2/publish.htm](http://dp2003.com/zkfingerprint/v2/publish.htm)
 
 v3:[http://dp2003.com/zkfingerprint/v3/publish.htm](http://dp2003.com/zkfingerprint/v3/publish.htm)(暂缺)
 
-## stackroomeditor
+## stackroomeditor 书库编辑器
 
 v2:[http://dp2003.com/stackroomeditor/publish.htm](http://dp2003.com/stackroomeditor/publish.htm)
 
 v3:[http://dp2003.com/stackroomeditor/v3/publish.htm](http://dp2003.com/stackroomeditor/v3/publish.htm)
 
-## GcatLite
+## GcatLite 通用汉语著者号码表取号小程序
 
 v2:[[http://dp2003.com/gcatlite/v2/publish.htm]]
 
