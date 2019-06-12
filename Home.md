@@ -131,6 +131,7 @@
   * [[如何批量删除读者记录]]
   * [[如何利用读者查询窗导出读者记录到excel档]]
   * [[如何过滤并导出未还读者信息]]
+  * [关于快捷出纳窗扫码的说明](https://github.com/DigitalPlatform/dp2/wiki/%E5%85%B3%E4%BA%8E%E5%BF%AB%E6%8D%B7%E5%87%BA%E7%BA%B3%E7%AA%97%E7%9A%84%E6%89%AB%E7%A0%81)
   * [[如何为读者办理超期或丢失的交费]]
   * [如何查询读者借阅历史信息](https://github.com/DigitalPlatform/dp2/issues/438)
   * [如何查询读者在借信息](https://github.com/DigitalPlatform/dp2/issues/437)  
