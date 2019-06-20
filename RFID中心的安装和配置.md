@@ -61,6 +61,6 @@ dp2-RFID中心安装好了，需要连接RFID读写器与dp2内务进行操作�
 
 3）在dp2内务中配置RFID读卡器接口 URL，首先dp2内务也需要升级到最近版本（重新打开内务会自动更新）
 
-   如果没有定义这个 URL，那么内务就不具备 RFID 相关功能，定义了RFID读卡器接口 URL内务才有RFID相关功能。
+    如果没有定义这个 URL，那么内务就不具备 RFID 相关功能，定义了RFID读卡器接口 URL内务才有RFID相关功能。
  
-* 打开内务点菜单 帮助/参数配置，打开【参数配置】对话框，切换到【读卡器】属性页，在 RFID读卡器接口 URL 文本框输入URL，也可以点 设为常用值 按钮，常用值为 ipc://RfidChannel/RfidServer。这个参数是RfidCenter.exe 这个 .NET Remoting Server 的地址，内务使用该地址访问rfidcenter。
+    打开内务点菜单 帮助/参数配置，打开【参数配置】对话框，切换到【读卡器】属性页，在 RFID读卡器接口 URL 文本框输入URL，也可以点 设为常用值 按钮，常用值为 ipc://RfidChannel/RfidServer。这个参数是RfidCenter.exe 这个 .NET Remoting Server 的地址，内务使用该地址访问rfidcenter。
