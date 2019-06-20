@@ -249,6 +249,8 @@
   * [RFID使用指南](https://github.com/DigitalPlatform/dp2/issues/283)
   * [RFID相关的硬件设备](https://github.com/DigitalPlatform/dp2/issues/292)
   * [[RFID中心的安装和配置]]
+  * [[如何加工RFID标签]]
+  * [[如何给读者绑定RFID卡]]
   * [图书馆射频识别](https://github.com/DigitalPlatform/dp2/issues/257)
   * [各型号 RFID 读卡器的配置参数](https://github.com/DigitalPlatform/dp2/issues/284)
   * [一体机使用说明](https://github.com/DigitalPlatform/dp2/issues/447)
