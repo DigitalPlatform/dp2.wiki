@@ -13,6 +13,7 @@
   * [[常见小问题解答]]
   * [dp2 系统应用视频集锦](dp2-系统视频)
   * [URL编码工具](http://dp2003.com/dp2bbs/urlencode.aspx)
+  * [Win10远程协助](https://jingyan.baidu.com/article/a501d80c40158eec630f5e06.html?qq-pf-to=pcqq.group)
   
 * 安装部署--管理员（一级）
   * [dp2 系统各模块安装发行包地址](dp2-系统各模块安装发行包地址)
