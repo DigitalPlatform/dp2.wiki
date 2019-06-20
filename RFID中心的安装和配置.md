@@ -8,3 +8,9 @@
 如果在上述过程中系统自动下载Microsoft.NET Framework 4.7.2不成功，RFID 中心将无法正常安装。用户也可以手动下载。下载地址：https://github.com/DigitalPlatform/dp2/issues/121。 下载完后再回到 RFID 中心安装地址继续安装。
 
 2）安装完系统弹出橙色 dp2-RFID 中心 窗口，有灰色块提示：正在初始化 RFID 设备，同时有语音提示：RFID 中心启动，很快窗口会变红色，窗口的【操作历史】属性页记录了：版本号、更新捕获信息，有红色块提示：当前尚未连接读卡器。
+
+### **RFID读写器**
+
+dp2-RFID中心安装好了，需要通过RFID读写器和dp2内务
+
+RFID读写器，dp2-RFID中心，dp2内务三者关系
