@@ -33,7 +33,7 @@ dp2-RFID中心安装好了，需要连接RFID读写器与dp2内务进行操作�
 
 1）首先要确认dp2Library服务器为最新版本：dp2Library标准版服务器通过dp2installer升级，单机版服务器dp2libraryxe直接升级。
 
-2）在dp2Library服务器library.xml配置本馆机构代码:打开 dp2Installer,点击菜单：dp2Library/打开数据文件夹，选择相应的配置实例，找到library.xml文件，该根元素下的 rfid 元素，其下用 ownerInstitution 元素定义馆藏地和 RFID 所属机构代码的映射关系。
+2）为dp2Library服务器library.xml配置本馆机构代码:打开 dp2Installer,点击菜单：dp2Library/打开数据文件夹，选择相应的配置实例，找到library.xml文件，该根元素下的 rfid 元素，其下用 ownerInstitution 元素定义馆藏地和 RFID 所属机构代码的映射关系。
 
 
 例1:
@@ -60,5 +60,7 @@ dp2-RFID中心安装好了，需要连接RFID读写器与dp2内务进行操作�
 **注：如果用户单位还不确定本馆的机构代码，可以先不配置，先加工标签，后面确定的机构代码之后，再重新修改一下标签。**
 
 3）在dp2内务中配置RFID读卡器接口 URL，首先dp2内务也需要升级到最近版本（重新打开内务会自动更新）
+
+   如果没有定义这个 URL，那么内务就不具备 RFID 相关功能，定义了RFID读卡器接口 URL内务才有RFID相关功能。
  
 * 打开内务点菜单 帮助/参数配置，打开【参数配置】对话框，切换到【读卡器】属性页，在 RFID读卡器接口 URL 文本框输入URL，也可以点 设为常用值 按钮，常用值为 ipc://RfidChannel/RfidServer。这个参数是RfidCenter.exe 这个 .NET Remoting Server 的地址，内务使用该地址访问rfidcenter。
