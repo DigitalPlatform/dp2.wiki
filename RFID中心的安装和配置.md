@@ -11,6 +11,6 @@
 
 ### **RFID读写器**
 
-dp2-RFID中心安装好了，需要通过RFID读写器和dp2内务
+dp2-RFID中心安装好了，需要连接RFID读写器与dp2内务进行操作。
 
-RFID读写器，dp2-RFID中心，dp2内务三者关系
+RFID 读卡器的分类
