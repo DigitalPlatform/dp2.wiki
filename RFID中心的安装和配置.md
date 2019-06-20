@@ -30,3 +30,31 @@ dp2-RFID中心安装好了，需要连接RFID读写器与dp2内务进行操作�
  （一些小读写器出厂设备盘点时蜂鸣，或者前面设置了主动模式模拟键盘输入的话。建议如果RFID读写器是首次使用，请在在dp2-RFID中心 通过菜单 帮助/恢复读写器初始值，将读写器置为被动模式和取消蜂鸣。）
 
 ### **三、dp2内务中配置RFID读写器**
+
+1）首先要确认dp2Library服务器为最新版本：dp2Library标准版服务器通过dp2installer升级，单机版服务器dp2libraryxe直接升级。
+
+2）在dp2Library服务器library.xml配置本馆机构代码:打开 dp2Installer,点击菜单：dp2Library/打开数据文件夹，选择相应的配置实例，找到library.xml文件，该根元素下的 rfid 元素，其下用 ownerInstitution 元素定义馆藏地和 RFID 所属机构代码的映射关系。
+
+
+例1:
+```
+<rfid>
+	<ownerInstitution>
+		<item map="/" isil="CN-110108-1-NLC" />
+	</ownerInstitution>
+</rfid>
+```
+上面代码定义了总馆模式下馆藏地的映射关系。馆藏地“流通库”、“阅览室”等都会被映射为 `CN-110108-NLC`。
+
+例2:
+```
+<rfid>
+	<ownerInstitution>
+		<item map="海淀分馆/" isil="CN-000001-1-HD" />
+		<item map="西城分馆/" isil="CN-000001-1-XC"/>
+	</ownerInstitution>
+</rfid>
+```
+上面代码定义了分馆模式下的映射关系。馆藏地“海淀分馆/阅览室”会被映射到 `CN-000001-HD`，"西城分馆/流通库"会被映射到 `CN-000001-XC`。都是 ISIL 代码。
+
+**注：如果用户单位还不确定本馆的机构代码，可以先不配置，先加工标签，后面确定的机构代码之后，再重新修改一下标签。**
