@@ -1,5 +1,8 @@
 ### **一、新书册登记RFID标签加工**
 
+相关视频可参考：[1.12 如何在种册窗进行册登记](http://dp2003.com/video/1.12基础操作-如何在种册窗进行册登记.mp4)
+
+
 ### **准备工作**
 
 1. 安装 dp2-RFID中心 模块，可参考：[RFID中心的安装和配置](https://github.com/DigitalPlatform/dp2/wiki/RFID%E4%B8%AD%E5%BF%83%E7%9A%84%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE)中的第一章节。
