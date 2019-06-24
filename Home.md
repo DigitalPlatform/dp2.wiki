@@ -182,6 +182,7 @@
   * [[如何导入ISO2709文件]]
   * [如何导入书目转储bdf文件-issue224](https://github.com/DigitalPlatform/dp2/issues/224)
   * [[如何从excel档导入读者数据]]
+  * [批处理修改读者记录，使用连续号码](https://github.com/DigitalPlatform/dp2/issues/385)
   * [[如何从excel档导入书目数据]]
   * [[dp2通道管理]]
   * [如何处理系统中的重复记录-issue186](https://github.com/DigitalPlatform/dp2/issues/186)
