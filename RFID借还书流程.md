@@ -60,4 +60,7 @@
 
 5. 已为读者绑定RFID读者卡，参考：[如何给读者绑定RFID卡](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E7%BB%99%E8%AF%BB%E8%80%85%E7%BB%91%E5%AE%9ARFID%E5%8D%A1)。
 
-6. 安装 dp2SSL-自助前端，升级到最近版本，参考：[dp2SSL的安装与配置](https://github.com/DigitalPlatform/dp2/wiki/dp2SSL%E7%9A%84%E5%AE%89%E8%A3%85%E4%B8%8E%E9%85%8D%E7%BD%AE)。
+6. 安装 dp2SSL-自助前端，升级到最近版本，并设置好参数，参考：[dp2SSL的安装与配置](https://github.com/DigitalPlatform/dp2/wiki/dp2SSL%E7%9A%84%E5%AE%89%E8%A3%85%E4%B8%8E%E9%85%8D%E7%BD%AE)。
+
+### **操作步骤**
+
