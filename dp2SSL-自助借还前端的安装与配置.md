@@ -1,3 +1,5 @@
+安装 dp2SSL-自助借还 系统前需要提前安装好 dp2-RFID 中心，可参照：[RFID中心的安装和配置](https://github.com/DigitalPlatform/dp2/wiki/RFID%E4%B8%AD%E5%BF%83%E7%9A%84%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE) 的第一章节。
+
 ### 一、**dp2SSL的安装**
 
 ### **安装步骤**
