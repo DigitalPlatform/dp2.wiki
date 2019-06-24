@@ -1,0 +1,13 @@
+### 一、**dp2SSL的安装**
+
+### **安装步骤**
+
+1）dp2SSL 在线安装地址：https://dp2003.com/dp2SSL/v1/publish.htm， 用户可点击安装地址进入浏览器 dp2SSL-自助借还 安装页面，页面提示系统必备组件是：Microsoft .NET Framework 4.7.2 (x86 和 x64)，点击 【安装】 按钮，系统会先将setup.exe安装程序下载到本地，用户双击打开该文件，系统弹出 【dp2SSL 安装程序】对话框，里面会有对Microsoft.NET Framework 4.7.2的说明。用户点击【接受】按钮，系统自动安装Microsoft.NET Framework 4.7.2。
+
+  安装完毕后弹出【应用程序安装-安全警告】，用户点击【安装】，系统开始安装 dp2SSL-自助借还，下面绿色的进度条显示了安装进度，安装过程需要几分钟。
+
+  如果在上述过程中系统自动下载Microsoft.NET Framework 4.7.2不成功，RFID 中心将无法正常安装。用户也可以手动下载。下载地址：https://github.com/DigitalPlatform/dp2/issues/121。 下载完后再回到 dp2SSL-自助借还 安装地址继续安装。
+
+2）安装完系统弹出全屏 dp2SSL-自助借还 系统，
+
+3）升级，
