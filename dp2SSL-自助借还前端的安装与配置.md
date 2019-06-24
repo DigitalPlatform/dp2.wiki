@@ -14,7 +14,11 @@
 
   如果在上述过程中系统自动下载Microsoft.NET Framework 4.7.2不成功，RFID 中心将无法正常安装。用户也可以手动下载。下载地址：https://github.com/DigitalPlatform/dp2/issues/121 。 下载完后再回到 dp2SSL-自助借还 安装地址继续安装。
 
-### **dp2SSL 系统配置**
+
+***
+
+
+### **二、dp2SSL 系统配置**
 
   1）安装完系统弹出全屏 dp2SSL-自助借还 系统，界面中间出现几个不同颜色块：借书、还书、续借、设置、版本号和错误信息。
 
