@@ -1,4 +1,4 @@
-安装 dp2SSL-自助借还 系统前需要提前安装好 dp2-RFID 中心，可参照：[RFID中心的安装和配置](https://github.com/DigitalPlatform/dp2/wiki/RFID%E4%B8%AD%E5%BF%83%E7%9A%84%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE) 的第一章节。
+安装 dp2SSL-自助借还 系统前需要提前安装好 dp2-RFID 中心，连接好 RFID 读写器，可参照：[RFID中心的安装和配置](https://github.com/DigitalPlatform/dp2/wiki/RFID%E4%B8%AD%E5%BF%83%E7%9A%84%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE) 的第一章节。
 
 
 ***
@@ -16,6 +16,10 @@
 
 2）安装完系统弹出全屏 dp2SSL-自助借还 系统，界面中间出现几个不同颜色块：借书、还书、续借、设置、版本号和错误信息。
 
-  如果没有安装 RFID 中心或者没有启动 RFID 中心，
+  首次安装 dp2SSL 会有错误信息块，点击 错误信息，界面最上方提示错误信息：RFID 中心 URL 尚未配置（因此无法从 RFID 读写器读取信息）。
+
+  点击主界面按钮，点击 设置，输入锁屏密码（），
+
+  
 
 3）升级，
