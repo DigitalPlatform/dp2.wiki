@@ -250,7 +250,7 @@
   * [RFID使用指南](https://github.com/DigitalPlatform/dp2/issues/283)
   * [RFID相关的硬件设备](https://github.com/DigitalPlatform/dp2/issues/292)
   * [[RFID中心的安装和配置]]
-  * [[dp2SSL自助借还前端的安装与配置]]
+  * [[dp2SSL的安装与配置]]
   * [[如何加工RFID标签]]
   * [[如何给读者绑定RFID卡]]
   * [[RFID借还书流程]]
