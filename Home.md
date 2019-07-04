@@ -153,6 +153,7 @@
   * [[定义读者流通权限]]
   * [关于新建读者的缺省密码-issue88](https://github.com/DigitalPlatform/dp2/issues/88)
   * [为图书增加封面图像功能](https://github.com/DigitalPlatform/dp2/issues/138)
+  * [[如何输出新书通报]]
   * [[如何查看操作日志]]
   * [如何查看服务器模块dp2kernel/dp2library/dp2opac的日志](https://github.com/DigitalPlatform/dp2/issues/364)
   * [如何为书目设置批次号](https://github.com/DigitalPlatform/dp2/issues/238)
