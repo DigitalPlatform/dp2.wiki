@@ -228,6 +228,7 @@
   * [[如何通过dp2编目导入iso书目记录到服务器]]
   * [[如何利用dp2编目批检索]]
   * [在dp2catalog，用从Z39.50服务器下载的书目数据替换dp2系统里的书目数据](https://github.com/DigitalPlatform/dp2/issues/169)
+  * [检索国图联合编目中心数据出错 如何处理](https://github.com/DigitalPlatform/dp2/issues/500)
 
 * “我爱图书馆”公众号
   * [我爱图书馆 功能介绍](https://github.com/DigitalPlatform/chord/wiki/%E6%88%91%E7%88%B1%E5%9B%BE%E4%B9%A6%E9%A6%86-%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
