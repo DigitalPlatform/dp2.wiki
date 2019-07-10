@@ -38,6 +38,7 @@
   * [如何解决服务器升级后报未能找到元数据文件“netstandard.dll” 的问题](https://github.com/DigitalPlatform/dp2/issues/329)
   * [单机版服务器的安装](文档-单机版服务器的安装)
   * [单机版服务器不能访问MongoDB时，报ERR002](https://github.com/DigitalPlatform/dp2/issues/149)
+  * [单机版安装mongodb,借阅日志库](https://github.com/DigitalPlatform/dp2/issues/421)
   * [服务器没有响应的处理办法](https://github.com/DigitalPlatform/dp2/issues/272)
   * [dp2系统升级到V3版本常见问题解答](https://github.com/DigitalPlatform/dp2/issues/117)
   * [如何制作 dp2Installer 离线安装包](如何制作-dp2Installer-离线安装包)
@@ -164,6 +165,7 @@
   * [MARC编辑器左侧的汉字是怎么配置?](https://github.com/DigitalPlatform/dp2/issues/321)
   * [如何在种册窗801b字段增加显示一项缺省值](https://github.com/DigitalPlatform/dp2/issues/366)
   * [[如何盘点]]
+  * [恢复数据异常的书目或读者信息](https://github.com/DigitalPlatform/dp2/issues/454)
  
 * dp2内务--图书订购验收--基础操作（二级）
   * [[如何进行书目查重]]
