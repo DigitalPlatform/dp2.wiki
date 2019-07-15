@@ -37,6 +37,7 @@
   * [dp2installer 升级过程中，长时间卡在等待 kernel service 停止的阶段 的处理办法](https://github.com/DigitalPlatform/dp2/issues/266)
   * [如何解决服务器升级后报未能找到元数据文件“netstandard.dll” 的问题](https://github.com/DigitalPlatform/dp2/issues/329)
   * [单机版服务器的安装](文档-单机版服务器的安装)
+  * [[如何为单机版创建opac]]
   * [单机版服务器不能访问MongoDB时，报ERR002](https://github.com/DigitalPlatform/dp2/issues/149)
   * [单机版安装mongodb,借阅日志库](https://github.com/DigitalPlatform/dp2/issues/421)
   * [服务器没有响应的处理办法](https://github.com/DigitalPlatform/dp2/issues/272)
