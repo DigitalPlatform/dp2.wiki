@@ -263,6 +263,7 @@
   * [dp2-新版指纹中心的安装与使用](https://github.com/DigitalPlatform/dp2/issues/258)
   * [新版指纹模块维护知识](https://github.com/DigitalPlatform/dp2/issues/317)
   * [如何在内务注册人脸](https://github.com/DigitalPlatform/dp2/issues/494)
+  * [飞利浦显示器如何安装作为第二屏](https://github.com/DigitalPlatform/dp2/issues/509)
   * [RFID使用指南](https://github.com/DigitalPlatform/dp2/issues/283)
   * [RFID相关的硬件设备](https://github.com/DigitalPlatform/dp2/issues/292)
   * [[RFID中心的安装和配置]]
