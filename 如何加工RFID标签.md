@@ -4,21 +4,20 @@
 
 加工的RFID标签最好是空白的标签，如果有存在加工过的标签要重复使用，需要提前把标签清空，打开内务菜单：功能/打开功能窗口/RFID 工具窗，把标签放在RFID读写器上，选中标签行，右击选择 清楚标签内容，标签内容就清空，变为空白标签。
 
+dp2系统是从2018年底增加RFID标签相关功能模块的，用户在加工RFID标签之前要确认服务器的版本为v3的最新版本，具备相关模块。
+
 ***
 
 
 ### **一、新书册登记RFID标签加工**
 
-相关视频可参考：[1.12 如何在种册窗进行册登记](http://dp2003.com/video/1.12基础操作-如何在种册窗进行册登记.mp4)
-
-
 ### **准备工作**
 
 1. 安装并打开dp2-RFID中心 模块，可参考：[RFID中心的安装和配置](https://github.com/DigitalPlatform/dp2/wiki/RFID%E4%B8%AD%E5%BF%83%E7%9A%84%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE)中的第一章节。如已安装查看下版本号，升级到最新版本。
 
-2. 将 RFID 读写器插在电脑上，如果读写器是首次使用，需要在dp2-RFID中心 通过菜单 帮助/恢复读写器初始值。可参考：[RFID中心的安装和配置](https://github.com/DigitalPlatform/dp2/wiki/RFID%E4%B8%AD%E5%BF%83%E7%9A%84%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE)中的第二章节。
+2. 将RFID 读写器与电脑连接好。
 
-3. 升级dp2Library服务器，若有的用户单位图书馆需要机构代码，就要配置好图书馆机构代码。可参考：[RFID中心的安装和配置](https://github.com/DigitalPlatform/dp2/wiki/RFID%E4%B8%AD%E5%BF%83%E7%9A%84%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE)中的第三章节。
+3. 若有的用户单位图书馆需要机构代码，就要配置好图书馆机构代码。可参考：[RFID中心的安装和配置](https://github.com/DigitalPlatform/dp2/wiki/RFID%E4%B8%AD%E5%BF%83%E7%9A%84%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE)中的第三章节。
 
 4. 升级dp2内务，如果是首次使用RFID功能，需要在参数配置界面配置 RFID读卡器接口URL。可参考：[RFID中心的安装和配置](https://github.com/DigitalPlatform/dp2/wiki/RFID%E4%B8%AD%E5%BF%83%E7%9A%84%E5%AE%89%E8%A3%85%E5%92%8C%E9%85%8D%E7%BD%AE)中的第三章节。
 
