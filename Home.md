@@ -263,21 +263,26 @@
   * [dp2-新版指纹中心的安装与使用](https://github.com/DigitalPlatform/dp2/issues/258)
   * [新版指纹模块维护知识](https://github.com/DigitalPlatform/dp2/issues/317)
   * [如何在内务注册人脸](https://github.com/DigitalPlatform/dp2/issues/494)
-  * [飞利浦显示器如何安装作为第二屏](https://github.com/DigitalPlatform/dp2/issues/509)
+  * [如何使用dp2SSL 注册人脸](https://github.com/DigitalPlatform/dp2/issues/503)
+  * [使用人脸功能前刷新读者库定义](https://github.com/DigitalPlatform/dp2/issues/522)
+  * [如何在内务使用人脸借书](https://github.com/DigitalPlatform/dp2/issues/510)
+  * [飞利浦显示器如何安装作为人脸登记第二屏](https://github.com/DigitalPlatform/dp2/issues/509)
   * [RFID使用指南](https://github.com/DigitalPlatform/dp2/issues/283)
   * [RFID相关的硬件设备](https://github.com/DigitalPlatform/dp2/issues/292)
   * [[RFID中心的安装和配置]]
-  * [[dp2SSL的安装与配置]]
   * [[如何加工RFID标签]]
   * [[如何给读者绑定RFID卡]]
+  * [[dp2SSL的安装与配置]]
+  * [自助借还-如何使用dp2SSL借还书](https://github.com/DigitalPlatform/dp2/issues/505)
   * [[RFID借还书流程]]
+  * [借还图书后过门禁报警异常的处理](https://github.com/DigitalPlatform/dp2/issues/515)
   * [图书馆射频识别](https://github.com/DigitalPlatform/dp2/issues/257)
   * [各型号 RFID 读卡器的配置参数](https://github.com/DigitalPlatform/dp2/issues/284)
-  * [一体机如何连线开机](https://github.com/DigitalPlatform/dp2/issues/502)
+  * [一体机YTJ-0002如何连线开机](https://github.com/DigitalPlatform/dp2/issues/502)
   * [一体机使用说明](https://github.com/DigitalPlatform/dp2/issues/447)
-  * [立式自助机如何拆机加装内存条](https://github.com/DigitalPlatform/dp2/issues/490)
-  * [立式自助机使用说明](https://github.com/DigitalPlatform/dp2/issues/492)
-  * [ 立式自助机机箱钥匙使用](https://github.com/DigitalPlatform/dp2/issues/507)
+  * [立式自助机ZZJ-0001如何拆机加装内存条](https://github.com/DigitalPlatform/dp2/issues/490)
+  * [立式自助机ZZJ-0001使用说明](https://github.com/DigitalPlatform/dp2/issues/492)
+  * [ 立式自助机ZZJ-0001机箱钥匙使用](https://github.com/DigitalPlatform/dp2/issues/507)
 
 * 相关视频
     * [最简单的RFID借书](https://v.youku.com/v_show/id_XNDA4ODY2MjUxNg==.html?spm=a2h3j.8428770.3416059.1)
