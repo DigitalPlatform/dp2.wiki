@@ -237,6 +237,7 @@
   * [我爱图书馆 功能介绍](https://github.com/DigitalPlatform/chord/wiki/%E6%88%91%E7%88%B1%E5%9B%BE%E4%B9%A6%E9%A6%86-%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
   * [如何查询图书](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E6%9F%A5%E8%AF%A2%E5%9B%BE%E4%B9%A6)
   * [读者如何找回密码](https://github.com/DigitalPlatform/chord/wiki/%E8%AF%BB%E8%80%85%E5%A6%82%E4%BD%95%E6%89%BE%E5%9B%9E%E5%AF%86%E7%A0%81)
+  *[读者如何修改密码](https://github.com/DigitalPlatform/chord/wiki/%E8%AF%BB%E8%80%85%E5%A6%82%E4%BD%95%E4%BF%AE%E6%94%B9%E5%AF%86%E7%A0%81)
   * [如何绑定读者账户](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E7%BB%91%E5%AE%9A%E8%AF%BB%E8%80%85%E8%B4%A6%E6%88%B7)
   * [读者如何查看个人信息](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E6%9F%A5%E7%9C%8B%E8%AF%BB%E8%80%85%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BF%A1%E6%81%AF)
   * [读者如何续借图书](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E7%BB%AD%E5%80%9F%E5%9B%BE%E4%B9%A6)
