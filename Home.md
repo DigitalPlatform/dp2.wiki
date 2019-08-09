@@ -228,7 +228,7 @@
   * [dp2Catalog用外部详细记录替换已有书目记录](https://github.com/DigitalPlatform/dp2/issues/169)
   * [[如何在dp2编目里面设置显示登录界面]]
   * [[如何通过dp2编目导入iso书目记录到服务器]]
-  * [[如何利用dp2编目批检索]]
+  * [[如何批检索dp2服务器中的数据]]
   * [在dp2catalog，用从Z39.50服务器下载的书目数据替换dp2系统里的书目数据](https://github.com/DigitalPlatform/dp2/issues/169)
   * [检索国图联合编目中心数据出错 如何处理](https://github.com/DigitalPlatform/dp2/issues/500)
 
