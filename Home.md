@@ -78,7 +78,6 @@
   * [借还图书后过门禁报警异常的处理](https://github.com/DigitalPlatform/dp2/issues/515)
   * [图书馆射频识别](https://github.com/DigitalPlatform/dp2/issues/257)
   * [各型号 RFID 读卡器的配置参数](https://github.com/DigitalPlatform/dp2/issues/284)
-  * [自助机使用说明](https://github.com/DigitalPlatform/dp2/issues/492)
   * RFID借还视频
     * [最简单的RFID借书](https://v.youku.com/v_show/id_XNDA4ODY2MjUxNg==.html?spm=a2h3j.8428770.3416059.1)
     * [最简单的RFID还书](https://v.youku.com/v_show/id_XNDA4ODY2NDYxMg==.html?spm=a2h3j.8428770.3416059.1)
