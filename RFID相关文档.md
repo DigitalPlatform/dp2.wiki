@@ -8,6 +8,7 @@
   * [使用人脸功能前刷新读者库定义](https://github.com/DigitalPlatform/dp2/issues/522)
   * [如何在内务使用人脸借书](https://github.com/DigitalPlatform/dp2/issues/510)
   * [如何用第二显示屏登记人脸]
+  * [如何解决人脸中心加载SDK不成功](https://github.com/DigitalPlatform/dp2/issues/486)
   * [RFID使用指南](https://github.com/DigitalPlatform/dp2/issues/283)
   * [[RFID中心的安装和配置]]
   * [[如何加工RFID标签]]
