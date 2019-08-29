@@ -148,6 +148,7 @@
   * [[如何批处理册记录]]
   * [如何在系统里批处理修改册条码号](https://github.com/DigitalPlatform/dp2/issues/493)
   * [[种册窗编目的自动填充功能]]
+  * [如何在种册窗801b字段增加显示一项缺省值](https://github.com/DigitalPlatform/dp2/issues/366)
   * [[如何利用书目记录信息检索册信息]]
   * [制作导入文件 并在内务导入以实现批量检索](https://github.com/DigitalPlatform/dp2/issues/429)
   * [如何进行图书借还](如何进行图书借还-基本操作)
