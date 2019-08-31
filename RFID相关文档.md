@@ -13,7 +13,7 @@
   * [[RFID中心的安装和配置]]
   * [[如何加工RFID标签]]
   * [[如何给读者绑定RFID卡]]
-  * [[dp2SSL的安装与配置]]
+  * [[dp2 SSL的安装与配置]]
   * [自助借还-如何使用dp2SSL借还书](https://github.com/DigitalPlatform/dp2/issues/505)
   * [[RFID借还书流程]]
   * [借还图书后过门禁报警异常的处理](https://github.com/DigitalPlatform/dp2/issues/515)
