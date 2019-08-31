@@ -1,6 +1,6 @@
 
 * 与自助借还相关（二级）
-  * [[借还各模块以及相互之间的关系]]
+  * [[借还所用到的各模块以及相互之间的关系]]
   * [旧版指纹模块 维护知识](https://github.com/DigitalPlatform/dp2/issues/236)
   * [dp2-新版指纹中心的安装与使用](https://github.com/DigitalPlatform/dp2/issues/258)
   * [新版指纹模块维护知识](https://github.com/DigitalPlatform/dp2/issues/317)
