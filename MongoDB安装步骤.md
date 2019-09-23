@@ -26,4 +26,5 @@ https://www.mongodb.com/download-center?jmp=nav#community
 ## 2.MongoDB配置
 打开刚刚保存的MongoDB安装路径，打开目录bin文件下的mongod.cfg文件，参数如下：
  
-bindIp默认为127.0.0.1,   port默认为27017。不必修改（如果不是这个默认值，bindlp需要修改为127.0.0.1，port修改为27017）。
+bindIp默认为127.0.0.1,   port默认为27017。
+装mongodb有很大安全风险，需要禁掉相关端口，如果不熟悉建议不要安装，这是第三方软件
