@@ -1,4 +1,4 @@
-
+**装mongodb有很大安全风险，如果不熟悉建议不要安装，这是第三方软件，如果是用户自行安装的mognodb出现安全问题，数字平台不负责。**
 
 ## 1.MongoDB下载和安装
 
@@ -27,4 +27,5 @@ https://www.mongodb.com/download-center?jmp=nav#community
 打开刚刚保存的MongoDB安装路径，打开目录bin文件下的mongod.cfg文件，参数如下：
  
 bindIp默认为127.0.0.1,   port默认为27017。
-装mongodb有很大安全风险，需要禁掉相关端口，如果不熟悉建议不要安装，这是第三方软件
+
+**装mongodb有很大安全风险，需要禁掉相关端口，防止外界访问。如果不熟悉建议不要安装。**
