@@ -109,3 +109,5 @@
 [4.1门禁测试-AFI 07报警.mp4](http://dp2003.com/video/rfid/4.1门禁测试-AFI-07报警.mp4)   
 [4.2门禁测试-AFI-EAS报警.mp4](http://dp2003.com/video/rfid/4.2门禁测试-AFI-EAS报警.mp4)   
 [4.3门禁测试-EAS报警.mp4](http://dp2003.com/video/rfid/4.3门禁测试-EAS报警.mp4)  
+[内务读者识别-指纹](http://www.dp2003.com/share/20190920%E7%99%BB%E8%AE%B0%20%20%E8%AF%86%E5%88%AB%20%E6%8C%87%E7%BA%B9.mp4)
+[内务读者识别-人脸](http://www.dp2003.com/share/20190923%E5%9C%A8%E5%86%85%E5%8A%A1%E7%99%BB%E8%AE%B0%E4%BA%BA%E8%84%B8%E5%92%8C%E4%BA%BA%E8%84%B8%E8%AF%86%E5%88%AB%E5%B0%8F%E8%A7%86%E9%A2%91.mp4)
