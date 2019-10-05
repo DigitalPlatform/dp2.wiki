@@ -90,6 +90,7 @@
   * [[配置条码校验功能]]
   * [新的条码校验功能及配置](https://github.com/DigitalPlatform/dp2/issues/475)
   * [如何使用条码转换功能](https://github.com/DigitalPlatform/dp2/issues/526)
+  * [发现条码校验的问题时的检查顺序](https://github.com/DigitalPlatform/dp2/issues/535)
   * [[如何修改浏览列]]
   * [总分馆配置](创建分馆操作说明)
   * [[下载对象的getRes操作写入到日志记录，必须配置的一些参数和步骤]]
