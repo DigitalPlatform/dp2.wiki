@@ -123,6 +123,7 @@
   * [dp2Circulation 打印验收单窗如何定制统计页](内务-打印验收单-窗口)
   * [dp2Circulation 打印财产帐窗](内务-打印财产帐-窗口)
   * [[如何修改微信公众号超期提醒日期]]
+  * [如何恢复数据异常的书目或读者信息](https://github.com/DigitalPlatform/dp2/issues/454)
   * [微信公众号查询书目出现“加载table格式出错，缺少根元素”处理](https://github.com/DigitalPlatform/dp2/issues/174)
   * [脚本：修改馆藏地脚本](https://github.com/DigitalPlatform/dp2/wiki/Home/_edit)
   * [脚本：在列举值中增加或清除一个值](https://github.com/DigitalPlatform/dp2/issues/229)
