@@ -40,7 +40,7 @@
 
 [中国石油化工股份有限公司北京化工研究院](http://211.159.153.239/bjhgy/)
 
-[中国石化石油工程技术学院](http://58.87.101.80/sripe/report.aspx)
+[中国石化石油工程技术学院](http://58.87.101.80/sripe/login.aspx?loginstyle=librarian&redirect=./report.aspx)
 
 [中国纺织研究院](http://58.87.101.80/cta/)
 
