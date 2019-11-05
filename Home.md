@@ -64,6 +64,7 @@
   * [dp2LibraryXE 从大备份恢复系统-issue217](https://github.com/DigitalPlatform/dp2/issues/217)
   * [dp2Installer 从大备份恢复系统-issue218](https://github.com/DigitalPlatform/dp2/issues/218)
   * [[如何用大备份恢复系统]]
+  * [[如何查看操作日志]]
   * [[如何用操作日志恢复系统]]
   * [[如何修复操作日志]]
   * [如何通过操作日志修复书目记录](https://github.com/DigitalPlatform/dp2/issues/264)
