@@ -63,7 +63,8 @@
   * [[如何进行系统大备份]]
   * [dp2LibraryXE 从大备份恢复系统-issue217](https://github.com/DigitalPlatform/dp2/issues/217)
   * [dp2Installer 从大备份恢复系统-issue218](https://github.com/DigitalPlatform/dp2/issues/218)
-  * [[用操作日志恢复系统过程]]
+  * [[如何用大备份恢复系统]]
+  * [[如何用操作日志恢复系统]]
   * [[如何修复操作日志]]
   * [如何通过操作日志修复书目记录](https://github.com/DigitalPlatform/dp2/issues/264)
   * [如何处理服务器迁移后书目记录不一致的问题](https://github.com/DigitalPlatform/dp2/issues/285)
