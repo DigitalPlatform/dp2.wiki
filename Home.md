@@ -160,6 +160,7 @@
   * [制作导入文件 并在内务导入以实现批量检索](https://github.com/DigitalPlatform/dp2/issues/429)
   * [如何进行图书借还](如何进行图书借还-基本操作)
   * [[如何调拨班级书架]]
+  * [通过制作册条码号导出所需的EXCEL文件](https://github.com/DigitalPlatform/dp2/issues/590#issue-519016440)
   * [[如何设置借还中的朗读和条码识别功能]]
   * [[定义读者流通权限]]
   * [关于新建读者的缺省密码-issue88](https://github.com/DigitalPlatform/dp2/issues/88)
