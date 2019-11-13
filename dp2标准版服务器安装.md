@@ -38,12 +38,13 @@ dp2Installer安装地址：http://dp2003.com/dp2Installer/v3/publish.htm
 这里建议设置为c:\dp2\实例名\kernel_data
 
 4. 设置SQL服务器
-使用SQL SERVER 详情请看 https://github.com/DigitalPlatform/dp2/issues/416   
+ 
 选择MySQL，然后点后面【…】按钮   
 输入SQL服务器名：127.0.0.1;pipe=MYSQL;protocol=NamedPipe   
 SQL服务器名下面的SSL模式：选择 None   
 输入MySQL帐户信息：用户名和密码
 内核实例名：使用系统默认名   
+（注：如果使用SQL SERVER 详情请看 https://github.com/DigitalPlatform/dp2/issues/416  ）
 5. 设置root账户信息   
 点击右边的【…】按钮： 这是数据库内核层面的账户(注意，不再是指SQL Server里面的账户了)，这也是数据库内核的第一个账户创建好它，是为了在数据库内核安装好以后，利用它进行必要的管理操作。 当然这个账户的用户名可以不叫root，而取成其他名字。但是从管理便利性考虑，没有特别的原因，不要修改这个用户名。   
 在这里设定的root帐户密码，一定要记住。如果忘记了密码，今后就没法对数据库内核进行管理了。** 注：强烈建议为这个账户设置密码。如果没有密码，意味着随便谁都可以对数据库内核进行管理操作，这是非常不安全的。 按【确定】按钮。 这就回到了“创建一个新实例”对话框。root账户已经设置好了。   **
