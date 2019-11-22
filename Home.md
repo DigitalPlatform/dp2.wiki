@@ -15,6 +15,7 @@
   * [URL编码工具](http://dp2003.com/dp2bbs/urlencode.aspx)
   * [Win10远程协助](https://jingyan.baidu.com/article/a501d80c40158eec630f5e06.html?qq-pf-to=pcqq.group)
   * [[RFID相关文档]]
+  * [[服务文档]]
   
 
 * 安装部署--管理员（一级）
