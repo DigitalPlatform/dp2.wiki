@@ -92,3 +92,7 @@ v3:[[http://dp2003.com/gcatlite/v3/publish.htm]]
 
 ## ChordInstaller
 http://dp2003.com/chordinstaller/v1/publish.htm
+
+## SendFace 人脸识别模拟键盘发送
+
+http://dp2003.com/sendface/v1/publish.htm
