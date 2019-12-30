@@ -298,7 +298,7 @@
   * [[版本号原则]]
   * [[转义URL中汉字部分]]
 
-*内部资料
+* 内部资料
   * [[测试版本安装地址]]
   * [URL编码工具](http://dp2003.com/dp2bbs/urlencode.aspx)
   * [Win10远程协助](https://jingyan.baidu.com/article/a501d80c40158eec630f5e06.html?qq-pf-to=pcqq.group)
