@@ -1,23 +1,13 @@
 # 目录
 
 * 服务信息
-  * [[内部文档目录]]
-  * [[测试版本安装地址]]
-  * [[何时写Wiki何时写Issue]]
-  * [[Markdown语法参考]]
+  * [dp2 系统应用视频集锦](dp2-系统视频)
+  * [[常见小问题解答]]
   * [[如何反馈问题]]
   * [dp2OPAC 用户单位网址大全](dp2OPAC-用户单位网址大全)
+  * [[为用户远程时的checklist]]
   * [[dp2系统功能改进记录]]
   * [[云服务器维护与升级规范]]
-  * [[为用户远程时的checklist]]
-  * [[常见小问题解答]]
-  * [dp2 系统应用视频集锦](dp2-系统视频)
-  * [URL编码工具](http://dp2003.com/dp2bbs/urlencode.aspx)
-  * [Win10远程协助](https://jingyan.baidu.com/article/a501d80c40158eec630f5e06.html?qq-pf-to=pcqq.group)
-  * [[RFID相关文档]]
-  * [[服务文档]]
-  
-
 * 安装部署--管理员（一级）
   * [dp2 系统各模块安装发行包地址](dp2-系统各模块安装发行包地址)
   * [dp2 V3 整体介绍](dp2-V3-整体介绍)
@@ -306,6 +296,17 @@
   * [.gitignore 文件修改后如何兑现其效果](.gitignore-文件修改后如何兑现其效果)
   * [[版本号原则]]
   * [[转义URL中汉字部分]]
+
+*内部资料
+  * [[测试版本安装地址]]
+  * [URL编码工具](http://dp2003.com/dp2bbs/urlencode.aspx)
+  * [Win10远程协助](https://jingyan.baidu.com/article/a501d80c40158eec630f5e06.html?qq-pf-to=pcqq.group)
+  * [[RFID相关文档]]
+  * [[服务文档]]
+  * [[内部文档目录]]
+  * [[Markdown语法参考]]
+  * [[何时写Wiki何时写Issue]]
+
 
 * 培训班
   * [[培训证书]]
