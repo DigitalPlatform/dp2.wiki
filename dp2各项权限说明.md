@@ -117,6 +117,8 @@ CopyRecord() – 复制或移动数据库记录：需要当前用户对源记录
 * **getbiblioinfo  获得书目信息**
 是前端调用 dp2library API GetBiblioInfos() 时候需要的权限，用于获得一条书目记录的多种格式信息。
 
+searchbiblio_unlimited：不限制检索书目库的最大命中数
+
 * **getbibliosummary  获得书目摘要**
 是前端调用 dp2library API GetBiblioSummary() 时候需要的权限，用于根据册条码号(或者册、订购、期、评注记录路径)获得书目摘要。
 
