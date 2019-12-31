@@ -35,32 +35,32 @@
 是前端调用 dp2library API PassGate() 时候需要的权限，用于入馆登记。   
 每调用一次本API，dp2Library会自动在实时统计文件中的“入馆人次/所有门之总量”事项下为统计值增量1，同时为“入馆人次/门名字”事项下为统计值增量1。   
 如果library.xml中<passgate>元素中定义了属性writeOperLog=”true”，则每调用一次本API，还会自动向操作日志中写入一条(表示入馆登记动作的)日志信息。   
-_*注：入馆登记窗，是用在图书馆大门，或者阅览室之类的地方。要求读者进入的时候，用条码枪扫一下自己的读者证。_   
+*注：入馆登记窗，是用在图书馆大门，或者阅览室之类的地方。要求读者进入的时候，用条码枪扫一下自己的读者证。*   
 
 ### 数据库（db）相关权限
-* **listdbfroms  列出数据库检索途径** **listbibliodbfroms  列出数据库检索途径**
+* **listdbfroms  列出数据库检索途径** **listbibliodbfroms  列出数据库检索途径**   
 是前端调用 dp2library API ListBiblioDbFroms() 时候需要的权限，用于获得书目库、读者库、实体库、订购库、期库、评注库的检索途径信息。
-是进入内务的基础权限之一。当用户配置listbibliodbfroms权限 或 listdbfroms权限，进入内务时，表现一致，都会正常通过列出书目库检索途径 这一环节。由于listbibliodbfroms已经不常用，被 listdbfroms代替，所以进入内务基本权限中使用 listdbfroms。但用户遗留的 listbibliodbfroms 需要得到兼容，那么 listbibliodbfroms 可以用，但权限对话框里面不推荐它。
+是进入内务的基础权限之一。当用户配置listbibliodbfroms权限 或 listdbfroms权限，进入内务时，表现一致，都会正常通过列出书目库检索途径 这一环节。由于listbibliodbfroms已经不常用，被 listdbfroms代替，所以进入内务基本权限中使用 listdbfroms。但用户遗留的 listbibliodbfroms 需要得到兼容，那么 listbibliodbfroms 可以用，但权限对话框里面不推荐它。   
 
-* **clearalldbs  清除所有数据库**
-【系统管理窗】/【数据库】属性页，右下角【初始化所有数据库】需要clearalldbs权限。
+* **clearalldbs  清除所有数据库**   
+【系统管理窗】/【数据库】属性页，右下角【初始化所有数据库】需要clearalldbs权限。   
 
-* **managedatabase  管理数据库**
-是前端调用 dp2library API ManageDatabase() 时候需要的权限，用于数据库管理。
+* **managedatabase  管理数据库**   
+是前端调用 dp2library API ManageDatabase() 时候需要的权限，用于数据库管理。   
 
 ### 借还图书相关权限
-* **borrow  借书**
-**renew  续借**
-这两项权限是前端调用 dp2library API Borrow() 时候需要的权限，用于借书或者续借。
+* **borrow  借书**   
+**renew  续借**   
+这两项权限是前端调用 dp2library API Borrow() 时候需要的权限，用于借书或者续借。   
 
-* **return  还书**
-**lost  丢失**
-这两项权限是前端调用 dp2library API Return() 时候需要的权限，用于还书或声明丢失。
-对于读者身份，不允许进行还书和声明丢失操作。
+* **return  还书**   
+**lost  丢失**   
+这两项权限是前端调用 dp2library API Return() 时候需要的权限，用于还书或声明丢失。   
+对于读者身份，不允许进行还书和声明丢失操作。   
 
-* **read  读过**
-是前端调用某些 dp2library API 时候需要的权限，常用于检索或者获取数据库记录。
-例如：
+* **read  读过**   
+（renyh注：不是这个意思）~是前端调用某些 dp2library API 时候需要的权限，常用于检索或者获取数据库记录。   
+例如：   
 Search() – 检索：需要当前用户对被检索的数据库记录有read权限。
 SearchEx() – 扩展的检索：需要当前用户对被检索的数据库记录有read权限。
 GetRecords() – 获取检索命中结果：需要当前用户对被检索的数据库记录有read权限。
@@ -68,7 +68,7 @@ GetRichRecords() – 获取检索命中记录：需要当前用户对被检索�
 GetBrowse() – 获得浏览列：需要当前用户对被检索的数据库记录有read权限。
 GetRes() – 获得资源：需要当前用户对处理的资源有read权限。
 GetDbInfo() – 获得数据库定义：需要当前用户对被检索的数据库记录有read权限。
-CopyRecord() – 复制或移动数据库记录：需要当前用户对源记录有read权限。
+CopyRecord() – 复制或移动数据库记录：需要当前用户对源记录有read权限。~
 
 * **reservation  预约**
 是前端调用 dp2library API Reservation() 时候需要的权限，用于预约借书。
