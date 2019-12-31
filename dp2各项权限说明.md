@@ -14,28 +14,28 @@
 * **client_simulateborrow  前端允许进行模拟借还操作**
 
 ### 系统（system）相关权限
-* **getsystemparameter  获得系统参数**
-是前端调用 dp2library API GetFile() 时候需要的权限，用于获得系统配置文件。
-也是前端调用 dp2library API GetSystemParameter() 时候需要的权限，用于获得系统参数。
-这是进入内务的一项基本权限，而进入内务的另一项基本权限则是listdbfroms。
+* **getsystemparameter  获得系统参数**    
+是前端调用 dp2library API GetFile() 时候需要的权限，用于获得系统配置文件。   
+也是前端调用 dp2library API GetSystemParameter() 时候需要的权限，用于获得系统参数。   
+这是进入内务的一项基本权限，而进入内务的另一项基本权限则是listdbfroms。   
 
-* **setsystemparameter  设置系统参数**
-是前端调用 dp2library API SetSystemParameter() 时候需要的权限，用于设置系统参数。
-例如：新增/修改/删除 馆藏地，新增/修改/删除 排架体系，修改脚本函数，配置值列表，配置流通权限等。
+* **setsystemparameter  设置系统参数**   
+是前端调用 dp2library API SetSystemParameter() 时候需要的权限，用于设置系统参数。   
+例如：新增/修改/删除 馆藏地，新增/修改/删除 排架体系，修改脚本函数，配置值列表，配置流通权限等。   
 
-* **urgentrecover  应急恢复**
-是前端调用 dp2library API UrgentRecover() 时候需要的权限，用于应急出纳复原。
-应急出纳是在dp2Library服务器瘫痪的情况下，dp2Circulation前端独立创建本地文件记载借还书操作信息的过程。当dp2Library服务器可用后，需要用“复原”功能，把前端记载的借还书操作信息兑现到dp2Library服务器。
-本API每被调用一次，负责复原一个应急出纳记录。
+* **urgentrecover  应急恢复**   
+是前端调用 dp2library API UrgentRecover() 时候需要的权限，用于应急出纳复原。   
+应急出纳是在dp2Library服务器瘫痪的情况下，dp2Circulation前端独立创建本地文件记载借还书操作信息的过程。当dp2Library服务器可用后，需要用“复原”功能，把前端记载的借还书操作信息兑现到dp2Library服务器。   
+本API每被调用一次，负责复原一个应急出纳记录。   
 
-* **setclock  设置系统时钟**
-是前端调用 dp2library API SetClock() 时候需要的权限，用于设置系统当前时间。读者身份不能使用此API。
+* **setclock  设置系统时钟**   
+是前端调用 dp2library API SetClock() 时候需要的权限，用于设置系统当前时间。读者身份不能使用此API。   
 
-* **passgate  入馆登记**
-是前端调用 dp2library API PassGate() 时候需要的权限，用于入馆登记。
-每调用一次本API，dp2Library会自动在实时统计文件中的“入馆人次/所有门之总量”事项下为统计值增量1，同时为“入馆人次/门名字”事项下为统计值增量1。
-如果library.xml中<passgate>元素中定义了属性writeOperLog=”true”，则每调用一次本API，还会自动向操作日志中写入一条(表示入馆登记动作的)日志信息。
-_*注：入馆登记窗，是用在图书馆大门，或者阅览室之类的地方。要求读者进入的时候，用条码枪扫一下自己的读者证。_
+* **passgate  入馆登记**   
+是前端调用 dp2library API PassGate() 时候需要的权限，用于入馆登记。   
+每调用一次本API，dp2Library会自动在实时统计文件中的“入馆人次/所有门之总量”事项下为统计值增量1，同时为“入馆人次/门名字”事项下为统计值增量1。   
+如果library.xml中<passgate>元素中定义了属性writeOperLog=”true”，则每调用一次本API，还会自动向操作日志中写入一条(表示入馆登记动作的)日志信息。   
+_*注：入馆登记窗，是用在图书馆大门，或者阅览室之类的地方。要求读者进入的时候，用条码枪扫一下自己的读者证。_   
 
 ### 数据库（db）相关权限
 * **listdbfroms  列出数据库检索途径** **listbibliodbfroms  列出数据库检索途径**
