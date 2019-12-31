@@ -39,6 +39,7 @@ _*注：入馆登记窗，是用在图书馆大门，或者阅览室之类的地
 
 ### 数据库（db）相关权限
 * **listdbfroms  列出数据库检索途径**
+
 **listbibliodbfroms  列出数据库检索途径**
 是前端调用 dp2library API ListBiblioDbFroms() 时候需要的权限，用于获得书目库、读者库、实体库、订购库、期库、评注库的检索途径信息。
 是进入内务的基础权限之一。当用户配置listbibliodbfroms权限 或 listdbfroms权限，进入内务时，表现一致，都会正常通过列出书目库检索途径 这一环节。由于listbibliodbfroms已经不常用，被 listdbfroms代替，所以进入内务基本权限中使用 listdbfroms。但用户遗留的 listbibliodbfroms 需要得到兼容，那么 listbibliodbfroms 可以用，但权限对话框里面不推荐它。
