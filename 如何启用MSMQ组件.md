@@ -22,3 +22,5 @@ C:\WINDOWS\SysNative\dism.exe /NoRestart /Online /Enable-Feature /FeatureName:MS
 *** 2020/1/10 20:27:28 ***
 
 ```
+
+[MSMQ配置说明](https://github.com/DigitalPlatform/dp2/issues/92)
