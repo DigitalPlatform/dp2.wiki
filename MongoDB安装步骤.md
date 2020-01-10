@@ -3,7 +3,7 @@
 ## 1.MongoDB下载和安装
 
 ### 下载地址：
-在mongodb官网https://www.mongodb.com/download-center/community下载，
+在mongodb官网https://www.mongodb.com/download-center/community 下载，
 在打开的界面下，检查自动区配的操作系统版是否正确，点击DOWNLOAD图标。
 目前公司测试过的4.0.9。
 
