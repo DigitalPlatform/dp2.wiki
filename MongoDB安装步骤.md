@@ -18,15 +18,20 @@
 
 5）**到了Install MongoDB Compass界面，一定要把下面的Install MongoDB Compasss这个勾选项去掉，否则安装将花费大量时间安装，**     
 点击next下一步。
+
 <img src='http://dp2003.com/img/zj/mongodb110.png' width='480px'/>
-
-
 6）在Ready to install MongoDB 4.0.9 2008R2Plus SSL(64 bit)页面，点击Install按钮,按照提示直到MongoDB安装成功结束,点击Finish按钮。   
 
 
 ## 2.MongoDB配置
-打开刚刚保存的MongoDB安装路径，打开目录bin文件下的mongod.cfg文件，参数如下：
- 
-bindIp默认为127.0.0.1,   port默认为27017。
+1）打开刚刚保存的MongoDB安装路径，在目录bin文件下的mongod.cfg文件，检查参数应如下：
+```
+# network interfaces
+net:
+  port: 27017
+  bindIp: 127.0.0.1
+```
+2）在防火墙中禁掉27017端口。
+
 
 **装mongodb有很大安全风险，需要禁掉相关端口，防止外界访问。如果用户不熟悉建议不要自行安装。**
