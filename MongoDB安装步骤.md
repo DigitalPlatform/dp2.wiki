@@ -10,18 +10,18 @@
 ### 安装软件
 
 下载完成后双击运行mongodb安装文件，      
-1）在Welcome to the MongoDB 4.0.9 2008R2Plus SSL(64 bit) Setup Wizard界面点击next按钮,   
-2）在End-User License Agreement页面勾选 I accept the terms in the License  Agreement，点击next按钮，   
-3）到了Choose Setup Type界面，点击custom按钮，在Custom Setup页面点击Browse...按钮可以根据硬盘空间自定义选择安装在C盘或者其他盘，选择完路径之后，点击next按钮，    
-4）在Service Configuration页面下，按照默认参数不做修改，然后点击next下一步   
+1）出现Welcome安装向导界面，例如显示`在Welcome to the MongoDB 4.0.9 2008R2Plus SSL(64 bit) Setup Wizard`，点击next按钮,   
+2）在End-User License Agreement页面勾选，I accept the terms in the License  Agreement，点击next按钮，   
+3）在Choose Setup Type界面，点击custom按钮，在Custom Setup页面的location项点击Browse...按钮，根据硬盘空间选择安装位置，例如`D:\Program Files\MongoDB\Server\4.2\`，选择完路径之后，点击next按钮，    
+4）在Service Configuration页面，按照默认参数不做修改，检查确认勾中“Insatall MongoD as a Service”，然后点击next下一步   
 <img src='http://dp2003.com/img/zj/MongoDB09.png' width='480px'/>
 
-5）**到了Install MongoDB Compass界面，一定要把下图 Install MongoDB Compasss这个勾选项去掉，否则安装将花费大量时间安装，**     
-
+5）**到了Install MongoDB Compass界面，一定要把下面的Install MongoDB Compasss这个勾选项去掉，否则安装将花费大量时间安装，**     
+点击next下一步。
 <img src='http://dp2003.com/img/zj/mongodb110.png' width='480px'/>
 
-点击next下一步后
-6）在Ready to install MongoDB 4.0.9 2008R2Plus SSL(64 bit)页面下点击install,按照提示直到MongoDB安装成功结束,点击finish按钮。   
+
+6）在Ready to install MongoDB 4.0.9 2008R2Plus SSL(64 bit)页面，点击Install按钮,按照提示直到MongoDB安装成功结束,点击Finish按钮。   
 
 
 ## 2.MongoDB配置
