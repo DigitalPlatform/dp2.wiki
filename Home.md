@@ -266,23 +266,20 @@
   * [[SetReaderInfo()接口参数说明]]
   * [[如何修改object目录]]
 
-* API--开发（一级）
+* API--二次开发
   * [dp2library API 调用指南](https://github.com/DigitalPlatform/dp2/issues/537)
   * [dp2Library API 大全](dp2Library-API-大全)
   * [[dp2library通道管理]]
   * [一卡通读者数据同步程序接入dp2正式系统注意事项 ](https://github.com/DigitalPlatform/dp2/issues/358)
+  * [hacking dp2OPAC](hacking-dp2OPAC)
 
-* 编译流程--开发（一级）
+* 编译流程
   * [[源代码指南]]
   * [dp2Installer 编译流程说明](dp2Installer-编译流程说明)
   * [dp2LibraryXE 编译流程说明](dp2LibraryXE-编译流程说明)
   * [dp2Circulation 编译流程说明](dp2Circulation-编译流程说明)
   * [序列号机制说明](序列号机制说明)
   * [Windows Form 程序如何支持高 DPI](https://github.com/DigitalPlatform/dp2/issues/115)
-
-
-* 二次开发
-  * [hacking dp2OPAC](hacking-dp2OPAC)
 
 * 数据格式
   * [[书目转储文件格式]]
