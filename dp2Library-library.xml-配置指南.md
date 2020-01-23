@@ -23,19 +23,32 @@ checkClientVersion 属性定义 dp2library 在 Login() API 阶段是否检查请
     <circulation acceptBlankRoomName="true" patronAdditionalFroms="证号,姓名" verifyBookType="true" verifyReaderType="true" maxItemHistoryItems="10" patronAdditionalFields="add1,add2" patronReplicationFields="add1,add2" verifyBarcode="false" notifyTypes="mq" verifyRegisterNoDup="yes" />
 ```
 
+
 ## verifyRegisterNoDup (circulation/@verifyRegisterNoDup)
 verifyRegisterNoDup 属性定义了在创建和修改册记录的时候，验证册记录的时候，是否要检查登录号的重复情况。默认值为 "yes"，表示要检查登录号的重复情况。图书馆业务规范中，要求一个图书馆内的所有图书和期刊的登录号互相不能发生重复。
 
-## itemAdditionalFroms (circulation/@itemAdditionalFroms)
-itemAdditionalFroms 属性定义了借书和还书时候可以使用的附加册记录检索途径。这是一个逗号分隔的字符串。默认值为空，表示不使用附加的册记录检索途径。
-
+## verifyBookType (circulation/@verifyBookType)
+verifyBookType 属性定义了借书和还书时候可以使用的附加册记录检索途径。这是一个逗号分隔的字符串。默认值为空，表示不使用附加的册记录检索途径。
 例：
 ```
     <circulation itemAdditionalFroms="登录号" />
 ```
 这个例子配置了登录号作为附加的册记录检索途径。也就是说，可以用册条码号(这是原有的基本途径)和登录号来进行借书还书。
 
+## patronAdditionalFroms(circulation/@patronAdditionalFroms)
+patronAdditionalFroms属性定义了借书时，可以使用的附加读者检查途径来识别读者身份这是一个逗号分隔的字符串。默认值为空，表示不使用附加的册记录检索途径。
 
+## verifyBookType(circulation/@verifyBookType)
+verifyBookType属性定义了册登记时是否检查图书类型是否合法。
+
+## verifyReaderType(circulation/@verifyReaderType)
+verifyReaderType属性定义了编辑读者记录时是否检查读者类型是否合法。
+
+## verifyBarcode(circulation/@verifyBarcode)
+verifyBarcode属性定义了服务器端是否校验条码（包括校验册条码与证条码）。
+
+## notifyTypes(circulation/@notifyTypes)
+notifyTypes属性定义了是否发送借书还书通知。
 
 # valueTables 元素 -- 值列表配置
 
