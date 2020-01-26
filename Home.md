@@ -22,6 +22,7 @@
   * [MySQL8.0安装步骤及注意事项](MySQL8.0安装步骤及注意事项)
   * [SQL SERVER 2017 Develop下载与安装 ](https://github.com/DigitalPlatform/dp2/issues/417)
   * [MongoDB安装步骤](MongoDB安装步骤)
+  * [[如何卸载MongoDB]]
   * [[dp2标准版服务器安装]]
   * [dp2标准版服务器安装（使用 SQL SERVER 2017 Develop）](https://github.com/DigitalPlatform/dp2/issues/416?tdsourcetag=s_pcqq_aiomsg)
   * [如何为标准版服务器绑定net.tcp协议](https://github.com/DigitalPlatform/dp2/issues/314)
