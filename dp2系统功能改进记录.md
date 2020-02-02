@@ -1,3 +1,6 @@
+2019/12/14
+dp2circulation 测试版更新了。实用工具窗里面的“文本行”属性页里面增加了 UID 在十进制和十六进制之间互转的功能
+
 
 2019/7/9 测试版内务日志窗的浏览列表的上下文菜单，增加了一个导出“写入 RFID 统计信息”到 Excel 的新功能，对应测试issue请查看：
 https://github.com/DigitalPlatform/dp2/issues/309测试用例8
