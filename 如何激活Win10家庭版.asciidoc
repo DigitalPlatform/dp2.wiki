@@ -1,5 +1,7 @@
 1. 点击开始菜单-设置按钮
+
 ![image](https://user-images.githubusercontent.com/50388563/60247456-4abebd80-98f3-11e9-9e60-4af33c758282.png)
+
 2. 选择‘更新与安全’
 ![image](https://user-images.githubusercontent.com/50388563/60247596-86f21e00-98f3-11e9-812e-2d23081bf284.png)
 3. 点击“激活”一栏
