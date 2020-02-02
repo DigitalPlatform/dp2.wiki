@@ -1,0 +1,16 @@
+1. 点击开始菜单-设置按钮
+![image](https://user-images.githubusercontent.com/50388563/60247456-4abebd80-98f3-11e9-9e60-4af33c758282.png)
+2. 选择‘更新与安全’
+![image](https://user-images.githubusercontent.com/50388563/60247596-86f21e00-98f3-11e9-812e-2d23081bf284.png)
+3. 点击“激活”一栏
+![image](https://user-images.githubusercontent.com/50388563/60265155-997e4e80-9917-11e9-829f-b5dd06b3da6d.png)
+4. 点击更改“产品密钥”
+![image](https://user-images.githubusercontent.com/50388563/60265163-a13df300-9917-11e9-9106-330c427a7376.png)
+5. 页面出现弹框“输入产品密钥”,在输入框内输入购买的产品密钥，点击”下一步“按钮
+![image](https://user-images.githubusercontent.com/50388563/60265179-b1ee6900-9917-11e9-8999-9977693972aa.png)
+6. 页面出现弹框弹框“激活windows”，点击“激活”按钮
+![image](https://user-images.githubusercontent.com/50388563/60265192-ba46a400-9917-11e9-9156-2dfe64d6e9f1.png)
+7. 页面出现弹框弹框“windows已激活”，点击“关闭”按钮
+![image](https://user-images.githubusercontent.com/50388563/60265278-ee21c980-9917-11e9-9343-1e95906d119d.png)
+8. 到这里，windows10家庭版已经激活成功
+![image](https://user-images.githubusercontent.com/50388563/60265227-d2b6be80-9917-11e9-8e40-cea74d9522b7.png)
