@@ -1,0 +1,24 @@
+2018/12/05 21:47:56 最新版 dp2library 和 dp2OPAC 中，可以经过适当配置，让 dp2OPAC 的全体访问者不能检索到书目库中的内部出版物。
+https://github.com/DigitalPlatform/dp2/issues/234
+
+2018/11/16 19:05:27 dp2installer更新了，修改了 dp2kernel 里 CacellationToken 用法的地方，使得dp2kernel内存稳定。
+https://github.com/DigitalPlatform/dp2/issues/215
+
+
+2018/11/13 dp2installer 和 dp2libraryxe 更新了。改进了 dp2 系统中外部电子资源在 856 字段的著录方式，在不设置maps856u序列号的情况下，书目设置一个856字段，通过修改library.xml文件，可以实现一个856字段匹配一个锚点链接；配置maps856u序列号后，书目配置一个856字段，可以通过修改library.xml文件实现一个856字段匹配多个锚点链接。 
+https://github.com/DigitalPlatform/dp2/issues/43
+
+
+2018/11/10 15:25:08 dp2installer 和 dp2libraryxe 更新了，解决了dp2OPAC 新书通报刷新缓存的问题。https://github.com/DigitalPlatform/dp2/issues/207
+
+2018/11/07 dp2library 和 dp2libraryxe 更新，打印验收单从总价，总码洋，更改为总验收价，总码洋，总册价https://github.com/DigitalPlatform/dp2/issues/195
+
+
+2018/10/26 22:06:05 dp2library 和 dp2libraryxe 更新，当查重空间unique 元素检查超过1个时，系统报错和挂起 https://github.com/DigitalPlatform/dp2/issues/179 
+
+
+2018/10/23 21:41:30 dp2library 和 dp2libraryxe更新， GetBiblioSummary() API 可以用登录号获取书目摘要了。https://github.com/DigitalPlatform/dp2/issues/175 
+
+2018/10/23 dp2library 更新，opac统计报表图实现动态显示年份。用户不必再通过手动更改配置文件来显示最新时间的报表。https://github.com/DigitalPlatform/dp2/issues/167
+
+2018/10/23，dp2libraryxe更新，实现从大备份文件恢复到单机版。https://github.com/DigitalPlatform/dp2/issues/166
