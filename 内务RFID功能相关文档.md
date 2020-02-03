@@ -1,15 +1,3 @@
-* 人脸模块
-  * [[如何安装/卸载dp2-人脸中心]]
-  * [如何在内务注册人脸](https://github.com/DigitalPlatform/dp2/issues/494)
-  * [如何使用dp2SSL 注册人脸](https://github.com/DigitalPlatform/dp2/issues/503)
-
-
-  * [使用人脸功能前刷新读者库定义](https://github.com/DigitalPlatform/dp2/issues/522)
-  * [如何在内务使用人脸借书](https://github.com/DigitalPlatform/dp2/issues/510)
-
-  * [[人脸功能常见问题处理]]
-
-  * [如何解决人脸中心加载SDK不成功](https://github.com/DigitalPlatform/dp2/issues/486)
 
 * 指纹模块
   * [旧版指纹模块 维护知识](https://github.com/DigitalPlatform/dp2/issues/236)
