@@ -1,4 +1,5 @@
 * 人脸模块
+  * [[如何安装/卸载dp2-人脸中心]]
   * [如何在内务注册人脸](https://github.com/DigitalPlatform/dp2/issues/494)
   * [如何使用dp2SSL 注册人脸](https://github.com/DigitalPlatform/dp2/issues/503)
 
