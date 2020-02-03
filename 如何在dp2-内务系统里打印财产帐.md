@@ -14,7 +14,7 @@
 ![image](https://user-images.githubusercontent.com/57248222/68647587-3ce39f00-0559-11ea-8daa-ee33cd8c7c0b.png)
 
  
-# 二．装载“条码号文件”
+# 二．装载“条码号文件”，打印财产帐
 
 ### 1.点击顶部菜单栏【批处理】—【打印财产帐】
  
