@@ -1,5 +1,5 @@
 
-* 内务RFID模块
+* 目录
   * [[借还所用到的各模块以及相互之间的关系]]
   * [RFID使用指南](https://github.com/DigitalPlatform/dp2/issues/283)
   * [[RFID中心的安装和配置]]
