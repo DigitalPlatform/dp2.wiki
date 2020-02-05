@@ -61,3 +61,5 @@ MySQL数据目录一般安装到D盘，系统目录酌情考虑c盘或d盘。（
 3）修改my.ini配置完毕后，在windows服务下，需要重新启动一下MySQL服务。
 
 4）在dp2installer，创建dp2kernel实例，SQL服务器名地址应该填：（```127.0.0.1;pipe=MYSQL;protocol=NamedPipe```），正常通过SQL连接验证，配置dp2kernel成功。
+
+**注意：** 修改my.ini配置文件后，点另存为，确认文件编码格式和原文件编码格式相同后保存。
