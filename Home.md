@@ -110,7 +110,7 @@
   * [创建报表停滞如何处理](https://github.com/DigitalPlatform/dp2/issues/270)
   * [导出读者详情时，如何保证输出完整的借阅历史？](https://github.com/DigitalPlatform/dp2/issues/252)
   * [[如何为读者绑定IC卡]]
-  
+  * [[编目批次号创建方式]]
 
 * 配置--管理员（一级）
   * [dp2Library library.xml 配置指南](dp2Library-library.xml-配置指南)
