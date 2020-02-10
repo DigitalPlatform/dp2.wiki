@@ -48,7 +48,7 @@ verifyReaderType属性定义了编辑读者记录时是否检查读者类型是�
 verifyBarcode属性定义了服务器端是否校验条码（包括校验册条码与证条码）。
 
 ## notifyTypes(circulation/@notifyTypes)
-notifyTypes属性定义了是否发送借书还书通知。
+notifyTypes属性定义了是否发送借书还书通知。例如`notifyTypes="mq"`
 
 # valueTables 元素 -- 值列表配置
 
