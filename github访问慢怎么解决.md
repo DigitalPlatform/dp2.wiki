@@ -19,7 +19,8 @@ Mac / Linux	/etc/hosts
 运行命令行工具 Win+R → 输入：ipconfig /flushdns→回车
 
 
-***
+*** 
+查询IP地址工具    
 https://www.ipaddress.com 可以获取域名所对应的 IP 地址，填写域名后，我们分别测得两个域名所对应的 IP 地址  
 ```
 140.82.113.4 github.com
