@@ -20,7 +20,8 @@ Mac / Linux	/etc/hosts
 
 
 ***
-https://www.ipaddress.com可以获取域名所对应的 IP 地址
-填写域名后，我们分别测得两个域名所对应的 IP 地址
+https://www.ipaddress.com可以获取域名所对应的 IP 地址，填写域名后，我们分别测得两个域名所对应的 IP 地址  
+```
 140.82.113.4 github.com
 151.101.185.194 github.global.ssl.fastly.net
+```
