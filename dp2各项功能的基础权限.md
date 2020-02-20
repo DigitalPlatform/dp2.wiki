@@ -119,9 +119,9 @@ getbibliosummary,getbiblioinfo,searchitem,getiteminfo
 修改开馆日历：getcalendar,changecalendar
 删除开馆日历：getcalendar,deletecalendar
 
-* 大备份：batchtask,download
+* 大备份：batchtask,download（最新版本只需要backup权限）
 
-* 日志备份：managedatabase,download
+* 日志备份：managedatabase,download（最新版本只需要backup权限）
 
 * 修改内核配置文件：managedatabase,getres
 
