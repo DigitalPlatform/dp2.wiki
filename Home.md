@@ -11,6 +11,7 @@
   * [[为用户远程时的checklist]]
   * [[创建报表checklist]]
   * [[云服务器维护与升级规范]]
+  * [关于服务器巡检](https://github.com/DigitalPlatform/dp2/issues/630)
   * [dp2OPAC 用户单位网址大全](dp2OPAC-用户单位网址大全)
   * [[帐户权限]]
   * [[校验条码规则]]
