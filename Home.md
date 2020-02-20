@@ -189,6 +189,7 @@
   * [[如何为老数据配置997字段]]
   * [[如何书目查询窗配置“查重键”检索点]]
   * [[如何配置查重空间参数]]
+  * [如何处理系统中的重复记录-issue186](https://github.com/DigitalPlatform/dp2/issues/186)
   * [[dp2系统图书订购验收流程]]
   * [[图书订购-创建订购记录]]
   * [[导出订购到excel档 进行图书订购]]
@@ -205,7 +206,6 @@
   * [批处理修改读者记录，使用连续号码](https://github.com/DigitalPlatform/dp2/issues/385)
   * [[如何从excel档导入书目数据]]
   * [[dp2通道管理]]
-  * [如何处理系统中的重复记录-issue186](https://github.com/DigitalPlatform/dp2/issues/186)
   * [如何用外源库的正式书目覆盖中央库的简编书目-issue185](https://github.com/DigitalPlatform/dp2/issues/185)
   * [如何在dp2内务中使用Z39.50 服务器书目记录替换原有的简编书目](https://github.com/DigitalPlatform/dp2/issues/452)
   * [[如何批删除下属记录为空的书目记录]]
