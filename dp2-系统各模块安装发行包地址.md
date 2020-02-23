@@ -96,3 +96,6 @@ http://dp2003.com/chordinstaller/v1/publish.htm
 ## SendFace 人脸识别模拟键盘发送
 
 http://dp2003.com/sendface/v1/publish.htm
+
+## dp2mini 馆员备书模块
+http://dp2003.com/dp2mini/v1/publish.htm
