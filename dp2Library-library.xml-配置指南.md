@@ -40,9 +40,15 @@ patronAdditionalFroms属性定义了借书时，可以使用的附加读者检�
 
 ## verifyBookType(circulation/@verifyBookType)
 verifyBookType属性定义了册登记时是否检查图书类型是否合法。
+```
+verifyBookType= " true" verifyReaderType= " true'
+``
 
 ## verifyReaderType(circulation/@verifyReaderType)
 verifyReaderType属性定义了编辑读者记录时是否检查读者类型是否合法。
+```
+verifyBookType= " true" verifyReaderType= " true'
+```
 
 ## verifyBarcode(circulation/@verifyBarcode)
 verifyBarcode属性定义了服务器端是否校验条码（包括校验册条码与证条码）。
