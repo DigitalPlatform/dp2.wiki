@@ -10,7 +10,7 @@
 具体操作参考：https://github.com/DigitalPlatform/dp2/issues/390   
 
 ## 2. 启用windows的IIS组件
-IIS组件是一种Web(网页)服务组件。如果要部署OPAC系统，需要提前启用windows的IIS组件。
+IIS全称“Internet Information Services”, IIS组件是一种Web(网页)服务组件。如果要部署OPAC系统，需要提前启用windows的IIS组件。
 参考：[[如何启用IIS]]
 
 ## 3. 启用windows的MSMQ组件
