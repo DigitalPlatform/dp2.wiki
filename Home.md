@@ -79,6 +79,7 @@
   * [[更新云服务器配置文件注意事项]]
   * [[图书馆应用服务器的基础配置]]
   * [[如何为访问同一 dp2library 服务器的所有内务前端都启用自动检查杀毒软件功能]]
+  * [[如何为dp2library服务器配置册 读者类型检查]]
   * [dp2内务各项功能基础权限-issue201](https://github.com/DigitalPlatform/dp2/issues/201)
   * [配置用户对数据库及marc记录的访问权限](https://github.com/DigitalPlatform/dp2/issues/164)
   * [[如何为馆员建立账号]]
