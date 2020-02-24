@@ -6,11 +6,11 @@
 
 检查册类型代码为：
 ```
-verifyBookType= " true" verifyReaderType= " true"
+verifyBookType= "true" verifyReaderType= "true"
 ```
 检查读者类型代码为：
 ```
-verifyBookType= " true" verifyReaderType= " true"
+verifyBookType= "true" verifyReaderType= "true"
 ```
 
 配置完后，要重启内务，再次进入服务器，以检查配置是否有误。如果配置有误，进入时系统会报错。
