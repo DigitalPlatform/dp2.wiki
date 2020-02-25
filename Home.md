@@ -9,6 +9,7 @@
   * [[dp2SSL自助借还相关文档]]
   * [[用户如何反馈问题]]
   * [[为用户远程时的checklist]]
+  * [收不到短信验证码的checklist](https://github.com/DigitalPlatform/dp2/issues/355)
   * [[创建报表checklist]]
   * [[云服务器维护与升级规范]]
   * [关于服务器巡检](https://github.com/DigitalPlatform/dp2/issues/630)
