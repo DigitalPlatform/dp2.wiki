@@ -107,6 +107,14 @@
   * [书目格式报错的处理方法](https://github.com/DigitalPlatform/dp2/issues/118)
   * [配置用户对数据库及marc记录的访问权限-issue164](https://github.com/DigitalPlatform/dp2/issues/164)
   * [班级书架简明应用指南](https://github.com/DigitalPlatform/dp2/issues/95)
+  * [[OPAC检索数据库配置]]
+  * [如何修改opac中用户的名称](https://github.com/DigitalPlatform/dp2/issues/304)
+  * [OPAC中使用统计报表的详细步骤](https://github.com/DigitalPlatform/dp2/issues/188)
+  * [dp2OPAC opac.xml 配置指南](dp2OPAC-opac.xml-配置指南)
+  * [dp2OPAC webui.xml 配置指南](dp2OPAC-webui.xml-配置指南)
+  * [dp2OPAC 中如何定制静态检索页面](dp2OPAC-中如何定制静态检索页面)
+  * [dp2OPAC 统计图配置指南](dp2OPAC-统计图配置指南)
+  * [OPAC 页面计数功能的实现和重置](https://github.com/DigitalPlatform/dp2/issues/285)
   * [如何在OPAC中隐藏部分书目信息，让读者检索不到](https://github.com/DigitalPlatform/dp2/issues/427)
   * [3D导航书架在 dp2opac 中的配置方法](https://github.com/DigitalPlatform/dp2/issues/59)
   * [如何从dp2003服务器安装统计方案？](https://github.com/DigitalPlatform/dp2/issues/193)
@@ -234,14 +242,6 @@
   * [读者如何发表书评](读者如何发表书评)
   * [工作人员如何管理书评](工作人员如何管理书评)
   * [[体验PDF在线预览功能]]
-  * [[OPAC检索数据库配置]]
-  * [如何修改opac中用户的名称](https://github.com/DigitalPlatform/dp2/issues/304)
-  * [OPAC中使用统计报表的详细步骤](https://github.com/DigitalPlatform/dp2/issues/188)
-  * [dp2OPAC opac.xml 配置指南](dp2OPAC-opac.xml-配置指南)
-  * [dp2OPAC webui.xml 配置指南](dp2OPAC-webui.xml-配置指南)
-  * [dp2OPAC 中如何定制静态检索页面](dp2OPAC-中如何定制静态检索页面)
-  * [dp2OPAC 统计图配置指南](dp2OPAC-统计图配置指南)
-  * [OPAC 页面计数功能的实现和重置](https://github.com/DigitalPlatform/dp2/issues/285)
   * [[如何在OPAC里面查看报表]]
   * [dp2系统报表汇总](https://github.com/DigitalPlatform/dp2/issues/375)
 
