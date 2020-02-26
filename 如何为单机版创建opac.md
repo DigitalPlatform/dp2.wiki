@@ -13,7 +13,7 @@
 
 以上安装完毕之后，重启单机版服务器。
 然后在浏览器里输入单机版OPAC的URL后面加上一段“/searchbiblio.aspx”。
-比如，OPAC本身URL为http://localhost:8081/dp2OPAC，输入为:http://localhost:8081/dp2OPAC/searchbiblio.aspx
+比如，OPAC本身URL为:http://localhost:8081/dp2OPAC， 输入为:http://localhost:8081/dp2OPAC/searchbiblio.aspx
 
 ## 单机版服务器模块升级之后
 
