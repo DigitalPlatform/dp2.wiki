@@ -50,4 +50,6 @@ dp2Mini是一款馆员为读者预约的图书进行准备图书的软件，提�
 
 ## 5. 其他相关文档
 
-A. [dp2Mini模块的安装、登录、升级和卸载](https://github.com/DigitalPlatform/dp2/wiki/dp2Mini%E6%A8%A1%E5%9D%97%E7%9A%84%E5%AE%89%E8%A3%85%E3%80%81%E7%99%BB%E5%BD%95%E3%80%81%E5%8D%87%E7%BA%A7%E5%92%8C%E5%8D%B8%E8%BD%BD)
+A.[dp2Mini模块的安装、登录、升级和卸载](https://github.com/DigitalPlatform/dp2/wiki/dp2Mini%E6%A8%A1%E5%9D%97%E7%9A%84%E5%AE%89%E8%A3%85%E3%80%81%E7%99%BB%E5%BD%95%E3%80%81%E5%8D%87%E7%BA%A7%E5%92%8C%E5%8D%B8%E8%BD%BD)
+
+B.[dp2Mini馆员备书模块使用说明 ](https://github.com/DigitalPlatform/dp2/issues/641)
