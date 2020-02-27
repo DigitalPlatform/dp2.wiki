@@ -14,9 +14,9 @@ dp2系统可以实现读者预约图书，馆员有序备书。
 
 相关预约步骤请参考文档：
 
-1. [如何在“我爱图书馆”公众号预约图书](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8%E2%80%9C%E6%88%91%E7%88%B1%E5%9B%BE%E4%B9%A6%E9%A6%86%E2%80%9D%E5%85%AC%E4%BC%97%E5%8F%B7%E4%B8%8A%E9%A2%84%E7%BA%A6%E5%9B%BE%E4%B9%A6)
+1.[如何在“我爱图书馆”公众号预约图书](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8%E2%80%9C%E6%88%91%E7%88%B1%E5%9B%BE%E4%B9%A6%E9%A6%86%E2%80%9D%E5%85%AC%E4%BC%97%E5%8F%B7%E4%B8%8A%E9%A2%84%E7%BA%A6%E5%9B%BE%E4%B9%A6)
 
-2. 如何在dp2 OPAC预约图书请参考[文档](https://github.com/DigitalPlatform/dp2/wiki/%E8%AF%BB%E8%80%85%E5%A6%82%E4%BD%95%E9%80%9A%E8%BF%87OPAC%E6%A3%80%E7%B4%A2%E5%9B%BE%E4%B9%A6)第一节。
+2.如何在dp2 OPAC预约图书请参考[文档](https://github.com/DigitalPlatform/dp2/wiki/%E8%AF%BB%E8%80%85%E5%A6%82%E4%BD%95%E9%80%9A%E8%BF%87OPAC%E6%A3%80%E7%B4%A2%E5%9B%BE%E4%B9%A6)第一节。
 
 读者能够预约的图书册数与读者本人的读者类型和系统【流通权限】所定义的可借册书相关，读者类型如何设置请参看文档相关章节[如何利用读者窗新建，修改读者信息](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E5%88%A9%E7%94%A8%E8%AF%BB%E8%80%85%E7%AA%97%E6%96%B0%E5%BB%BA%EF%BC%8C%E4%BF%AE%E6%94%B9%E8%AF%BB%E8%80%85%E4%BF%A1%E6%81%AF)。流通权限是图书馆工作人员在dp2系统预先设置的。相关文档请参看[如何配置流通权限](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE%E6%B5%81%E9%80%9A%E6%9D%83%E9%99%90)
 
@@ -35,14 +35,14 @@ dp2系统可以实现读者预约图书，馆员有序备书。
 
 读者预约的图书到书之后，馆员可以通过dp2Mini或者dp2内务前端软件来查看并有序备书。
 
-1. 通过 dp2Mini查看并备书。
+1.通过 dp2Mini查看并备书。
 
 dp2Mini是一款馆员为读者预约的图书进行准备图书的软件，提供了预约到书检索、创建备书单，以及对备书单进度管理的功能。
 
 相关操作请参看文档[dp2Mini 使用说明](https://github.com/DigitalPlatform/dp2/issues/641)
 
 
-2. 通过dp2 内务查看：路径【常用窗口】-【预约到书查询窗】
+2.通过dp2 内务查看：路径【常用窗口】-【预约到书查询窗】
 
 ## 4. 读者取书
 
