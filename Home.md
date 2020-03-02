@@ -54,7 +54,7 @@
   * [[如何制作dp2内务安装包]]
   * [dp2Capo安装配置](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
   * [如何处理dp2capo桥接服务器失去联系？](https://github.com/DigitalPlatform/dp2/issues/171)
-  * [如何配置微信公众号](https://github.com/DigitalPlatform/chord/issues/222)
+  * [如何配置微信公众号](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E4%B8%BA%E5%9B%BE%E4%B9%A6%E9%A6%86%E9%85%8D%E7%BD%AE%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7)
   * [如何部署Z39.50服务器](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
   * [如何安装著者号码服务功能](https://github.com/DigitalPlatform/dp2/issues/111)
   * [dp2library 中如何安装拼音服务功能](https://github.com/DigitalPlatform/dp2/issues/98)
