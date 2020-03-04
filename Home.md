@@ -8,7 +8,6 @@
   * [[内务RFID功能相关文档]]
   * [[dp2SSL自助借还相关文档]]
   * [[dp2系统预约备书功能介绍]]
-  * [dp2Mini馆员备书模块](https://github.com/DigitalPlatform/dp2/issues/641)
   * [[用户如何反馈问题]]
   * [[为用户远程时的checklist]]
   * [收不到短信验证码的checklist](https://github.com/DigitalPlatform/dp2/issues/355)
