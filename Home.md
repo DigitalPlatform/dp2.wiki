@@ -125,13 +125,11 @@
   * [如何恢复数据异常的书目或读者信息](https://github.com/DigitalPlatform/dp2/issues/454)
   * [脚本：修改馆藏地脚本](https://github.com/DigitalPlatform/dp2/wiki/Home/_edit)
   * [脚本：在列举值中增加或清除一个值](https://github.com/DigitalPlatform/dp2/issues/229)
-  * [关于出纳操作的存取定义](https://github.com/DigitalPlatform/dp2/issues/178)
   * [批处理脚本](https://github.com/DigitalPlatform/dp2/wiki/%E6%89%B9%E5%A4%84%E7%90%86%E8%84%9A%E6%9C%AC)
 
 * dp2内务--基础操作（一级）
 
   * [读者管理以及相关问题处理](https://github.com/DigitalPlatform/dp2/wiki/%E8%AF%BB%E8%80%85%E7%AE%A1%E7%90%86%E4%BB%A5%E5%8F%8A%E7%9B%B8%E5%85%B3%E9%97%AE%E9%A2%98%E5%A4%84%E7%90%86)
-  * [关于快捷出纳窗扫码的说明](https://github.com/DigitalPlatform/dp2/wiki/%E5%85%B3%E4%BA%8E%E5%BF%AB%E6%8D%B7%E5%87%BA%E7%BA%B3%E7%AA%97%E7%9A%84%E6%89%AB%E7%A0%81)
   * [制作导入文件 并在内务导入以实现批量检索](https://github.com/DigitalPlatform/dp2/issues/429)
   * [为图书增加封面图像功能](https://github.com/DigitalPlatform/dp2/issues/138)
   * [[如何输出新书通报]]
