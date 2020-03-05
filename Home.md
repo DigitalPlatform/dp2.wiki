@@ -17,7 +17,7 @@
   * [dp2OPAC 用户单位网址大全](dp2OPAC-用户单位网址大全)
   * [[帐户权限]]
   * [[校验条码规则]]
-  * [OPAC常见问题](https://github.com/DigitalPlatform/dp2/wiki/OPAC%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+  * [OPAC相关问题处理以及配置](https://github.com/DigitalPlatform/dp2/wiki/OPAC%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
   * [打印标签和读者证](https://github.com/DigitalPlatform/dp2/wiki/%E6%89%93%E5%8D%B0%E6%A0%87%E7%AD%BE%E5%92%8C%E8%AF%BB%E8%80%85%E8%AF%81%E7%9B%B8%E5%85%B3%E6%96%87%E6%A1%A3%E6%B8%85%E5%8D%95)
   * [[关于MSMQ配置与微信通知]]
   * [[培训班]]
