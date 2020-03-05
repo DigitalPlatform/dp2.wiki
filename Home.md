@@ -85,7 +85,6 @@
   * [[如何为馆员建立账号]]
   * [[如何创建SIP2账户]]
   * [[如何创建或删除书目库]]
-  * [[如何创建或删除读者库]]
   * [[如何新增馆藏地并设置是否参与流通]]
   * [馆藏地命名说明](https://github.com/DigitalPlatform/dp2/issues/216)
   * [如何对不同读者设置不同馆藏地的借阅权限](https://github.com/DigitalPlatform/dp2/issues/451)
@@ -108,9 +107,8 @@
   * [如何从dp2003服务器安装统计方案？](https://github.com/DigitalPlatform/dp2/issues/193)
   * [[如何创建和更新报表]]
   * [创建报表停滞如何处理](https://github.com/DigitalPlatform/dp2/issues/270)
-  * [导出读者详情时，如何保证输出完整的借阅历史？](https://github.com/DigitalPlatform/dp2/issues/252)
-  * [[如何为读者绑定IC卡]]
   * [[编目批次号创建方式]]
+
 
 * 配置--管理员（一级）
   * [dp2Library library.xml 配置指南](dp2Library-library.xml-配置指南)
@@ -135,21 +133,8 @@
   * [批处理脚本](https://github.com/DigitalPlatform/dp2/wiki/%E6%89%B9%E5%A4%84%E7%90%86%E8%84%9A%E6%9C%AC)
 
 * dp2内务--基础操作（一级）
-  * [[如何利用读者窗新建，修改读者信息]]
-  * [如何利用读者窗新建读者头像](新建读者头像)
-  * [[如何批量导入读者照片]]
-  * [[如何使用读者查询窗查询读者信息]]
-  * [如何打印预留照片位置的读者证](https://github.com/DigitalPlatform/dp2/issues/369)
-  * [[如何批处理读者信息]]
-  * [[如何处理读者跨分馆移动]]
-  * [[如何批量删除读者记录]]
-  * [[如何利用读者查询窗导出读者记录到excel档]]
-  * [[如何过滤并导出未还读者信息]]
+
   * [关于快捷出纳窗扫码的说明](https://github.com/DigitalPlatform/dp2/wiki/%E5%85%B3%E4%BA%8E%E5%BF%AB%E6%8D%B7%E5%87%BA%E7%BA%B3%E7%AA%97%E7%9A%84%E6%89%AB%E7%A0%81)
-  * [[如何为读者办理超期或丢失的交费]]
-  * [如何查询读者借阅历史信息](https://github.com/DigitalPlatform/dp2/issues/438)
-  * [如何查询读者在借信息](https://github.com/DigitalPlatform/dp2/issues/437)  
-  * [如何查询读者超期信息](https://github.com/DigitalPlatform/dp2/issues/439)
   * [[如何处理图书丢失]]
   * [如何进行图书册登记1-套录书目册登记](册登记窗的使用-书目套录和册登记)
   * [如何进行图书册登记2-新建书目册登记](册登记窗的使用-新建书目和册登记)
@@ -165,8 +150,6 @@
   * [[如何调拨班级书架]]
   * [通过制作册条码号导出所需的EXCEL文件](https://github.com/DigitalPlatform/dp2/issues/590#issue-519016440)
   * [[如何设置借还中的朗读和条码识别功能]]
-  * [[定义读者流通权限]]
-  * [关于新建读者的缺省密码-issue88](https://github.com/DigitalPlatform/dp2/issues/88)
   * [为图书增加封面图像功能](https://github.com/DigitalPlatform/dp2/issues/138)
   * [[如何输出新书通报]]
   * [[如何查看操作日志]]
@@ -200,8 +183,6 @@
   * [[如何修复借阅断链]]
   * [[如何导入ISO2709文件]]
   * [如何导入书目转储bdf文件-issue224](https://github.com/DigitalPlatform/dp2/issues/224)
-  * [[如何从excel档导入读者数据]]
-  * [批处理修改读者记录，使用连续号码](https://github.com/DigitalPlatform/dp2/issues/385)
   * [[如何从excel档导入书目数据]]
   * [[dp2通道管理]]
   * [如何用外源库的正式书目覆盖中央库的简编书目-issue185](https://github.com/DigitalPlatform/dp2/issues/185)
