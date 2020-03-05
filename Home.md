@@ -18,10 +18,12 @@
   * [[帐户权限]]
   * [[校验条码规则]]
   * [OPAC相关问题处理以及配置](https://github.com/DigitalPlatform/dp2/wiki/OPAC%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+  * [公众号的使用和配置](https://github.com/DigitalPlatform/dp2/wiki/%E5%85%AC%E4%BC%97%E5%8F%B7%E7%9A%84%E4%BD%BF%E7%94%A8%E5%92%8C%E9%85%8D%E7%BD%AE)
   * [打印标签和读者证](https://github.com/DigitalPlatform/dp2/wiki/%E6%89%93%E5%8D%B0%E6%A0%87%E7%AD%BE%E5%92%8C%E8%AF%BB%E8%80%85%E8%AF%81%E7%9B%B8%E5%85%B3%E6%96%87%E6%A1%A3%E6%B8%85%E5%8D%95)
   * [[关于MSMQ配置与微信通知]]
   * [[培训班]]
   * [[dp2系统功能更新记录]]
+
 * 安装部署--管理员（一级）
   * [dp2 系统各模块安装发行包地址](dp2-系统各模块安装发行包地址)
   * [dp2 V3 整体介绍](dp2-V3-整体介绍)
@@ -59,6 +61,7 @@
   * [[如何申请序列号]]
   * [如何打包dp2服务器的日志](https://github.com/DigitalPlatform/dp2/issues/268)
   * [[登录时提示“dp2 circulation被木马软件干扰，无法启动”的处理]]
+  * [dp2Capo安装配置](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
   
 * 备份与恢复--管理员（一级）
   * [[如何进行系统大备份]]
