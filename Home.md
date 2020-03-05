@@ -94,6 +94,7 @@
   * [图书馆排架体系相关建议](https://github.com/DigitalPlatform/dp2/wiki/%E5%9B%BE%E4%B9%A6%E9%A6%86%E6%8E%92%E6%9E%B6%E4%BD%93%E7%B3%BB)
   * [[如何设置开馆日历]]
   * [[如何配置流通权限]]
+  * [[定义读者流通权限]]
   * [[配置条码校验功能]]
   * [新的条码校验功能及配置](https://github.com/DigitalPlatform/dp2/issues/475)
   * [如何使用条码转换功能](https://github.com/DigitalPlatform/dp2/issues/526)
@@ -134,6 +135,7 @@
 
 * dp2内务--基础操作（一级）
 
+  * [读者管理以及相关问题处理](https://github.com/DigitalPlatform/dp2/wiki/%E8%AF%BB%E8%80%85%E7%AE%A1%E7%90%86%E4%BB%A5%E5%8F%8A%E7%9B%B8%E5%85%B3%E9%97%AE%E9%A2%98%E5%A4%84%E7%90%86)
   * [关于快捷出纳窗扫码的说明](https://github.com/DigitalPlatform/dp2/wiki/%E5%85%B3%E4%BA%8E%E5%BF%AB%E6%8D%B7%E5%87%BA%E7%BA%B3%E7%AA%97%E7%9A%84%E6%89%AB%E7%A0%81)
   * [[如何处理图书丢失]]
   * [如何进行图书册登记1-套录书目册登记](册登记窗的使用-书目套录和册登记)
