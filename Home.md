@@ -62,6 +62,7 @@
   * [如何打包dp2服务器的日志](https://github.com/DigitalPlatform/dp2/issues/268)
   * [[登录时提示“dp2 circulation被木马软件干扰，无法启动”的处理]]
   * [dp2Capo安装配置](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
+  * [误删了dp2Library服务器上的cfgs子目录如何处理](https://github.com/DigitalPlatform/dp2/wiki/%E8%AF%AF%E5%88%A0%E4%BA%86dp2Library%E6%9C%8D%E5%8A%A1%E5%99%A8%E4%B8%8A%E7%9A%84cfgs%E5%AD%90%E7%9B%AE%E5%BD%95%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86)
   
 * 备份与恢复--管理员（一级）
   * [[如何进行系统大备份]]
