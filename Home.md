@@ -20,6 +20,7 @@
   * [OPAC相关问题处理以及配置](https://github.com/DigitalPlatform/dp2/wiki/OPAC%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
   * [公众号的使用和配置](https://github.com/DigitalPlatform/dp2/wiki/%E5%85%AC%E4%BC%97%E5%8F%B7%E7%9A%84%E4%BD%BF%E7%94%A8%E5%92%8C%E9%85%8D%E7%BD%AE)
   * [图书管理以及相关问题处理 包含书目与册相关文档](https://github.com/DigitalPlatform/dp2/wiki/%E5%9B%BE%E4%B9%A6%E7%AE%A1%E7%90%86%E4%BB%A5%E5%8F%8A%E7%9B%B8%E5%85%B3%E9%97%AE%E9%A2%98%E5%A4%84%E7%90%86-%E5%8C%85%E5%90%AB%E4%B9%A6%E7%9B%AE%E4%B8%8E%E5%86%8C%E7%9B%B8%E5%85%B3%E6%96%87%E6%A1%A3)
+  * [关于图书流通以及流通管理方面的文档](https://github.com/DigitalPlatform/dp2/wiki/%E5%85%B3%E4%BA%8E%E5%9B%BE%E4%B9%A6%E6%B5%81%E9%80%9A%E4%BB%A5%E5%8F%8A%E6%B5%81%E9%80%9A%E7%AE%A1%E7%90%86%E6%96%B9%E9%9D%A2%E7%9A%84%E6%96%87%E6%A1%A3)
   * [打印标签和读者证](https://github.com/DigitalPlatform/dp2/wiki/%E6%89%93%E5%8D%B0%E6%A0%87%E7%AD%BE%E5%92%8C%E8%AF%BB%E8%80%85%E8%AF%81%E7%9B%B8%E5%85%B3%E6%96%87%E6%A1%A3%E6%B8%85%E5%8D%95)
   * [[关于MSMQ配置与微信通知]]
   * [[培训班]]
@@ -76,25 +77,20 @@
 
 * dp2library应用服务器基础配置--管理员（一级）
   * [[更新云服务器配置文件注意事项]]
-
+  * [[如何为dp2library服务器配置册 读者类型检查]]
   * [[图书馆应用服务器的基础配置]]
   * [[如何为访问同一 dp2library 服务器的所有内务前端都启用自动检查杀毒软件功能]]
-  * [[如何为dp2library服务器配置册 读者类型检查]]
   * [dp2内务各项功能基础权限-issue201](https://github.com/DigitalPlatform/dp2/issues/201)
   * [配置用户对数据库及marc记录的访问权限](https://github.com/DigitalPlatform/dp2/issues/164)
   * [[如何为馆员建立账号]]
   * [[如何创建SIP2账户]]
-
   * [[如何新增馆藏地并设置是否参与流通]]
   * [馆藏地命名说明](https://github.com/DigitalPlatform/dp2/issues/216)
-  * [如何对不同读者设置不同馆藏地的借阅权限](https://github.com/DigitalPlatform/dp2/issues/451)
   * [规范记录](https://github.com/DigitalPlatform/dp2/issues/156)
   * [[如何配置排架体系]]
   * [刊现刊的固定架位号怎么设置](https://github.com/DigitalPlatform/dp2/issues/31)
   * [图书馆排架体系相关建议](https://github.com/DigitalPlatform/dp2/wiki/%E5%9B%BE%E4%B9%A6%E9%A6%86%E6%8E%92%E6%9E%B6%E4%BD%93%E7%B3%BB)
   * [[如何设置开馆日历]]
-  * [[如何配置流通权限]]
-  * [[定义读者流通权限]]
   * [[配置条码校验功能]]
   * [新的条码校验功能及配置](https://github.com/DigitalPlatform/dp2/issues/475)
   * [如何使用条码转换功能](https://github.com/DigitalPlatform/dp2/issues/526)
@@ -137,9 +133,6 @@
   * [读者管理以及相关问题处理](https://github.com/DigitalPlatform/dp2/wiki/%E8%AF%BB%E8%80%85%E7%AE%A1%E7%90%86%E4%BB%A5%E5%8F%8A%E7%9B%B8%E5%85%B3%E9%97%AE%E9%A2%98%E5%A4%84%E7%90%86)
   * [关于快捷出纳窗扫码的说明](https://github.com/DigitalPlatform/dp2/wiki/%E5%85%B3%E4%BA%8E%E5%BF%AB%E6%8D%B7%E5%87%BA%E7%BA%B3%E7%AA%97%E7%9A%84%E6%89%AB%E7%A0%81)
   * [制作导入文件 并在内务导入以实现批量检索](https://github.com/DigitalPlatform/dp2/issues/429)
-  * [如何进行图书借还](如何进行图书借还-基本操作)
-  * [[如何调拨班级书架]]
-  * [[如何设置借还中的朗读和条码识别功能]]
   * [为图书增加封面图像功能](https://github.com/DigitalPlatform/dp2/issues/138)
   * [[如何输出新书通报]]
   * [[如何查看操作日志]]
@@ -170,7 +163,6 @@
   * [[如何导入ISO2709文件]]
   * [[dp2通道管理]]
   * [使用分列功能在EXCEL中实现按中图法分类号或者种次号排序](https://github.com/DigitalPlatform/dp2/issues/189)
-  * [如何解决还书时出现：馆藏地错误、此册不允许还回](https://github.com/DigitalPlatform/dp2/issues/410)
 
 * dp2内务--数字资源管理--基础操作（二级）
   * [[如何上传本地数字资源到dp2系统]]
