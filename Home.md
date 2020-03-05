@@ -50,10 +50,7 @@
   * [服务器没有响应的处理办法](https://github.com/DigitalPlatform/dp2/issues/272)
   * [dp2系统升级到V3版本常见问题解答](https://github.com/DigitalPlatform/dp2/issues/117)
   * [如何制作 dp2Installer 离线安装包](如何制作-dp2Installer-离线安装包)
-  * [[如何制作dp2内务安装包]]
-  * [dp2Capo安装配置](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
-  * [如何处理dp2capo桥接服务器失去联系？](https://github.com/DigitalPlatform/dp2/issues/171)
-  * [如何配置微信公众号](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E4%B8%BA%E5%9B%BE%E4%B9%A6%E9%A6%86%E9%85%8D%E7%BD%AE%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7)
+  * [[如何制作dp2内务安装包]] 
   * [如何部署Z39.50服务器](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
   * [如何安装著者号码服务功能](https://github.com/DigitalPlatform/dp2/issues/111)
   * [dp2library 中如何安装拼音服务功能](https://github.com/DigitalPlatform/dp2/issues/98)
@@ -129,9 +126,7 @@
   * [系统配置：定制期刊装订单打印格式](https://github.com/DigitalPlatform/dp2/issues/142)
   * [dp2Circulation 打印验收单窗如何定制统计页](内务-打印验收单-窗口)
   * [dp2Circulation 打印财产帐窗](内务-打印财产帐-窗口)
-  * [[如何修改微信公众号超期提醒日期]]
   * [如何恢复数据异常的书目或读者信息](https://github.com/DigitalPlatform/dp2/issues/454)
-  * [微信公众号查询书目出现“加载table格式出错，缺少根元素”处理](https://github.com/DigitalPlatform/dp2/issues/174)
   * [脚本：修改馆藏地脚本](https://github.com/DigitalPlatform/dp2/wiki/Home/_edit)
   * [脚本：在列举值中增加或清除一个值](https://github.com/DigitalPlatform/dp2/issues/229)
   * [关于出纳操作的存取定义](https://github.com/DigitalPlatform/dp2/issues/178)
@@ -233,21 +228,6 @@
   * [[如何批检索dp2服务器中的数据]]
   * [在dp2catalog，用从Z39.50服务器下载的书目数据替换dp2系统里的书目数据](https://github.com/DigitalPlatform/dp2/issues/169)
   * [检索国图联合编目中心数据出错 如何处理](https://github.com/DigitalPlatform/dp2/issues/500)
-
-* “我爱图书馆”公众号
-  * [我爱图书馆 功能介绍](https://github.com/DigitalPlatform/chord/wiki/%E6%88%91%E7%88%B1%E5%9B%BE%E4%B9%A6%E9%A6%86-%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
-  * [如何查询图书](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E6%9F%A5%E8%AF%A2%E5%9B%BE%E4%B9%A6)
-  * [读者如何找回密码](https://github.com/DigitalPlatform/chord/wiki/%E8%AF%BB%E8%80%85%E5%A6%82%E4%BD%95%E6%89%BE%E5%9B%9E%E5%AF%86%E7%A0%81)
-  * [读者如何修改密码](https://github.com/DigitalPlatform/chord/wiki/%E8%AF%BB%E8%80%85%E5%A6%82%E4%BD%95%E4%BF%AE%E6%94%B9%E5%AF%86%E7%A0%81)
-  * [如何绑定读者账户](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E7%BB%91%E5%AE%9A%E8%AF%BB%E8%80%85%E8%B4%A6%E6%88%B7)
-  * [读者如何查看个人信息](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E6%9F%A5%E7%9C%8B%E8%AF%BB%E8%80%85%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BF%A1%E6%81%AF)
-  * [读者如何续借图书](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E7%BB%AD%E5%80%9F%E5%9B%BE%E4%B9%A6)
-  * [读者如何通过公众号预约图书](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8%E2%80%9C%E6%88%91%E7%88%B1%E5%9B%BE%E4%B9%A6%E9%A6%86%E2%80%9D%E5%85%AC%E4%BC%97%E5%8F%B7%E4%B8%8A%E9%A2%84%E7%BA%A6%E5%9B%BE%E4%B9%A6)
-  * [如何绑定工作人员账户](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E7%BB%91%E5%AE%9A%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E8%B4%A6%E6%88%B7)
-  * [工作人员如何设置图书馆介绍](https://github.com/DigitalPlatform/chord/wiki/%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E5%A6%82%E4%BD%95%E8%AE%BE%E7%BD%AE%E5%9B%BE%E4%B9%A6%E9%A6%86%E4%BB%8B%E7%BB%8D)
-  * [如何发布公告](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E5%8F%91%E5%B8%83%E5%85%AC%E5%91%8A)
-  * [如何设置好书推荐](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E8%AE%BE%E7%BD%AE%E5%A5%BD%E4%B9%A6%E6%8E%A8%E8%8D%90)
-  * [如何运用公众号进行图书借还](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E8%BF%90%E7%94%A8%E5%85%AC%E4%BC%97%E5%8F%B7%E8%BF%9B%E8%A1%8C%E5%9B%BE%E4%B9%A6%E5%80%9F%E8%BF%98)
 
 * 应用--管理员（二级）
   * [如何在dp2内务的读者统计窗下新建一个统计方案](如何在dp2内务的读者统计窗下新建一个统计方案)
