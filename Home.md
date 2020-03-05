@@ -146,6 +146,7 @@
   * [脚本：修改馆藏地脚本](https://github.com/DigitalPlatform/dp2/wiki/Home/_edit)
   * [脚本：在列举值中增加或清除一个值](https://github.com/DigitalPlatform/dp2/issues/229)
   * [关于出纳操作的存取定义](https://github.com/DigitalPlatform/dp2/issues/178)
+  * [批处理脚本](https://github.com/DigitalPlatform/dp2/wiki/%E6%89%B9%E5%A4%84%E7%90%86%E8%84%9A%E6%9C%AC)
 
 * dp2内务--基础操作（一级）
   * [[如何利用读者窗新建，修改读者信息]]
