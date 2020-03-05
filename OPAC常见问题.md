@@ -23,3 +23,4 @@
   * [如何在OPAC中隐藏部分书目信息，让读者检索不到](https://github.com/DigitalPlatform/dp2/issues/427)
   * [3D导航书架在 dp2opac 中的配置方法](https://github.com/DigitalPlatform/dp2/issues/59)
   * [如何查看服务器模块dp2kernel/dp2library/dp2opac的日志](https://github.com/DigitalPlatform/dp2/issues/364)
+  * [[如何为单机版创建opac]]
