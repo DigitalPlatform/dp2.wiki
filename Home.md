@@ -17,6 +17,7 @@
   * [dp2OPAC 用户单位网址大全](dp2OPAC-用户单位网址大全)
   * [[帐户权限]]
   * [[校验条码规则]]
+  * [OPAC常见问题](https://github.com/DigitalPlatform/dp2/wiki/OPAC%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
   * [打印标签和读者证](https://github.com/DigitalPlatform/dp2/wiki/%E6%89%93%E5%8D%B0%E6%A0%87%E7%AD%BE%E5%92%8C%E8%AF%BB%E8%80%85%E8%AF%81%E7%9B%B8%E5%85%B3%E6%96%87%E6%A1%A3%E6%B8%85%E5%8D%95)
   * [[关于MSMQ配置与微信通知]]
   * [[培训班]]
@@ -44,7 +45,6 @@
   * [dp2installer 升级过程中，长时间卡在等待 kernel service 停止的阶段 的处理办法](https://github.com/DigitalPlatform/dp2/issues/266)
   * [如何解决服务器升级后报未能找到元数据文件“netstandard.dll” 的问题](https://github.com/DigitalPlatform/dp2/issues/329)
   * [单机版服务器的安装](文档-单机版服务器的安装)
-  * [[如何为单机版创建opac]]
   * [单机版服务器不能访问MongoDB时，报ERR002](https://github.com/DigitalPlatform/dp2/issues/149)
   * [单机版安装mongodb,借阅日志库](https://github.com/DigitalPlatform/dp2/issues/421)
   * [服务器没有响应的处理办法](https://github.com/DigitalPlatform/dp2/issues/272)
@@ -62,8 +62,7 @@
   * [[如何申请序列号]]
   * [如何打包dp2服务器的日志](https://github.com/DigitalPlatform/dp2/issues/268)
   * [[登录时提示“dp2 circulation被木马软件干扰，无法启动”的处理]]
-  * [如何解决opac.xml访问被拒绝的问题](https://github.com/DigitalPlatform/dp2/issues/276)
-
+  
 * 备份与恢复--管理员（一级）
   * [[如何进行系统大备份]]
   * [大备份过程中遇到的报错提示及解决方法](https://github.com/DigitalPlatform/dp2/issues/592#)
@@ -107,16 +106,6 @@
   * [书目格式报错的处理方法](https://github.com/DigitalPlatform/dp2/issues/118)
   * [配置用户对数据库及marc记录的访问权限-issue164](https://github.com/DigitalPlatform/dp2/issues/164)
   * [班级书架简明应用指南](https://github.com/DigitalPlatform/dp2/issues/95)
-  * [[OPAC检索数据库配置]]
-  * [如何修改opac中用户的名称](https://github.com/DigitalPlatform/dp2/issues/304)
-  * [OPAC中使用统计报表的详细步骤](https://github.com/DigitalPlatform/dp2/issues/188)
-  * [dp2OPAC opac.xml 配置指南](dp2OPAC-opac.xml-配置指南)
-  * [dp2OPAC webui.xml 配置指南](dp2OPAC-webui.xml-配置指南)
-  * [dp2OPAC 中如何定制静态检索页面](dp2OPAC-中如何定制静态检索页面)
-  * [dp2OPAC 统计图配置指南](dp2OPAC-统计图配置指南)
-  * [OPAC 页面计数功能的实现和重置](https://github.com/DigitalPlatform/dp2/issues/285)
-  * [如何在OPAC中隐藏部分书目信息，让读者检索不到](https://github.com/DigitalPlatform/dp2/issues/427)
-  * [3D导航书架在 dp2opac 中的配置方法](https://github.com/DigitalPlatform/dp2/issues/59)
   * [如何从dp2003服务器安装统计方案？](https://github.com/DigitalPlatform/dp2/issues/193)
   * [[如何创建和更新报表]]
   * [创建报表停滞如何处理](https://github.com/DigitalPlatform/dp2/issues/270)
@@ -184,7 +173,6 @@
   * [为图书增加封面图像功能](https://github.com/DigitalPlatform/dp2/issues/138)
   * [[如何输出新书通报]]
   * [[如何查看操作日志]]
-  * [如何查看服务器模块dp2kernel/dp2library/dp2opac的日志](https://github.com/DigitalPlatform/dp2/issues/364)
   * [如何为书目设置批次号](https://github.com/DigitalPlatform/dp2/issues/238)
   * [内务Z39.50检索功能-使用指南](https://github.com/DigitalPlatform/dp2/issues/376)
   * [[如何打印出纳流水]]
@@ -237,15 +225,6 @@
   * [[dp2系统如何链接到外部的电子资源]]
   * [如何通过856字段配置锚点链接](https://github.com/DigitalPlatform/dp2/issues/249)
   * [[数字资源权限管理]]
-
-* dp2OPAC公共查询系统--基础操作（一级）
-  * [读者如何登录dp2 OPAC 以及如何找回 修改密码](https://github.com/DigitalPlatform/dp2/wiki/%E8%AF%BB%E8%80%85%E5%A6%82%E4%BD%95%E7%99%BB%E5%BD%95dp2-OPAC-%E4%BB%A5%E5%8F%8A%E5%A6%82%E4%BD%95%E6%89%BE%E5%9B%9E-%E4%BF%AE%E6%94%B9%E5%AF%86%E7%A0%81)
-  * [[读者如何通过OPAC检索图书]]
-  * [读者如何发表书评](读者如何发表书评)
-  * [工作人员如何管理书评](工作人员如何管理书评)
-  * [[体验PDF在线预览功能]]
-  * [[如何在OPAC里面查看报表]]
-  * [dp2系统报表汇总](https://github.com/DigitalPlatform/dp2/issues/375)
 
 * dp2Catalog使用--基础操作（一级）
   * [dp2Catalog用外部详细记录替换已有书目记录](https://github.com/DigitalPlatform/dp2/issues/169)
