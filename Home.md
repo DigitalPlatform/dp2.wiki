@@ -19,6 +19,7 @@
   * [[校验条码规则]]
   * [OPAC相关问题处理以及配置](https://github.com/DigitalPlatform/dp2/wiki/OPAC%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
   * [公众号的使用和配置](https://github.com/DigitalPlatform/dp2/wiki/%E5%85%AC%E4%BC%97%E5%8F%B7%E7%9A%84%E4%BD%BF%E7%94%A8%E5%92%8C%E9%85%8D%E7%BD%AE)
+  * [图书管理以及相关问题处理 包含书目与册相关文档](https://github.com/DigitalPlatform/dp2/wiki/%E5%9B%BE%E4%B9%A6%E7%AE%A1%E7%90%86%E4%BB%A5%E5%8F%8A%E7%9B%B8%E5%85%B3%E9%97%AE%E9%A2%98%E5%A4%84%E7%90%86-%E5%8C%85%E5%90%AB%E4%B9%A6%E7%9B%AE%E4%B8%8E%E5%86%8C%E7%9B%B8%E5%85%B3%E6%96%87%E6%A1%A3)
   * [打印标签和读者证](https://github.com/DigitalPlatform/dp2/wiki/%E6%89%93%E5%8D%B0%E6%A0%87%E7%AD%BE%E5%92%8C%E8%AF%BB%E8%80%85%E8%AF%81%E7%9B%B8%E5%85%B3%E6%96%87%E6%A1%A3%E6%B8%85%E5%8D%95)
   * [[关于MSMQ配置与微信通知]]
   * [[培训班]]
@@ -72,11 +73,10 @@
   * [[如何查看操作日志]]
   * [[如何用操作日志恢复系统]]
   * [[如何修复操作日志]]
-  * [如何通过操作日志修复书目记录](https://github.com/DigitalPlatform/dp2/issues/264)
-  * [如何处理服务器迁移后书目记录不一致的问题](https://github.com/DigitalPlatform/dp2/issues/285)
 
 * dp2library应用服务器基础配置--管理员（一级）
   * [[更新云服务器配置文件注意事项]]
+
   * [[图书馆应用服务器的基础配置]]
   * [[如何为访问同一 dp2library 服务器的所有内务前端都启用自动检查杀毒软件功能]]
   * [[如何为dp2library服务器配置册 读者类型检查]]
@@ -84,7 +84,7 @@
   * [配置用户对数据库及marc记录的访问权限](https://github.com/DigitalPlatform/dp2/issues/164)
   * [[如何为馆员建立账号]]
   * [[如何创建SIP2账户]]
-  * [[如何创建或删除书目库]]
+
   * [[如何新增馆藏地并设置是否参与流通]]
   * [馆藏地命名说明](https://github.com/DigitalPlatform/dp2/issues/216)
   * [如何对不同读者设置不同馆藏地的借阅权限](https://github.com/DigitalPlatform/dp2/issues/451)
@@ -102,7 +102,6 @@
   * [[如何修改浏览列]]
   * [总分馆配置](创建分馆操作说明)
   * [[下载对象的getRes操作写入到日志记录，必须配置的一些参数和步骤]]
-  * [书目格式报错的处理方法](https://github.com/DigitalPlatform/dp2/issues/118)
   * [配置用户对数据库及marc记录的访问权限-issue164](https://github.com/DigitalPlatform/dp2/issues/164)
   * [班级书架简明应用指南](https://github.com/DigitalPlatform/dp2/issues/95)
   * [如何从dp2003服务器安装统计方案？](https://github.com/DigitalPlatform/dp2/issues/193)
@@ -137,31 +136,16 @@
 
   * [读者管理以及相关问题处理](https://github.com/DigitalPlatform/dp2/wiki/%E8%AF%BB%E8%80%85%E7%AE%A1%E7%90%86%E4%BB%A5%E5%8F%8A%E7%9B%B8%E5%85%B3%E9%97%AE%E9%A2%98%E5%A4%84%E7%90%86)
   * [关于快捷出纳窗扫码的说明](https://github.com/DigitalPlatform/dp2/wiki/%E5%85%B3%E4%BA%8E%E5%BF%AB%E6%8D%B7%E5%87%BA%E7%BA%B3%E7%AA%97%E7%9A%84%E6%89%AB%E7%A0%81)
-  * [[如何处理图书丢失]]
-  * [如何进行图书册登记1-套录书目册登记](册登记窗的使用-书目套录和册登记)
-  * [如何进行图书册登记2-新建书目册登记](册登记窗的使用-新建书目和册登记)
-  * [[如何在种册窗进行册登记]]
-  * [如何查询某段时间内创建的册记录](https://github.com/DigitalPlatform/dp2/issues/575)
-  * [[如何批处理册记录]]
-  * [如何在系统里批处理修改册条码号](https://github.com/DigitalPlatform/dp2/issues/493)
-  * [[种册窗编目的自动填充功能]]
-  * [如何在种册窗801b字段增加显示一项缺省值](https://github.com/DigitalPlatform/dp2/issues/366)
-  * [[如何利用书目记录信息检索册信息]]
   * [制作导入文件 并在内务导入以实现批量检索](https://github.com/DigitalPlatform/dp2/issues/429)
   * [如何进行图书借还](如何进行图书借还-基本操作)
   * [[如何调拨班级书架]]
-  * [通过制作册条码号导出所需的EXCEL文件](https://github.com/DigitalPlatform/dp2/issues/590#issue-519016440)
   * [[如何设置借还中的朗读和条码识别功能]]
   * [为图书增加封面图像功能](https://github.com/DigitalPlatform/dp2/issues/138)
   * [[如何输出新书通报]]
   * [[如何查看操作日志]]
-  * [如何为书目设置批次号](https://github.com/DigitalPlatform/dp2/issues/238)
   * [内务Z39.50检索功能-使用指南](https://github.com/DigitalPlatform/dp2/issues/376)
   * [[如何打印出纳流水]]
   * [dp2系统现有批处理和统计方案](https://github.com/DigitalPlatform/dp2/issues/382)
-  * [[如何在种册窗自定义编目模板]]
-  * [MARC编辑器左侧的汉字是怎么配置?](https://github.com/DigitalPlatform/dp2/issues/321)
-  * [如何在种册窗801b字段增加显示一项缺省值](https://github.com/DigitalPlatform/dp2/issues/366)
   * [[如何盘点]]
   * [恢复数据异常的书目或读者信息](https://github.com/DigitalPlatform/dp2/issues/454)
  
@@ -184,18 +168,7 @@
   * [[如何安装dp2内务启用标签打印模式]]
   * [[如何修复借阅断链]]
   * [[如何导入ISO2709文件]]
-  * [如何导入书目转储bdf文件-issue224](https://github.com/DigitalPlatform/dp2/issues/224)
-  * [[如何从excel档导入书目数据]]
   * [[dp2通道管理]]
-  * [如何用外源库的正式书目覆盖中央库的简编书目-issue185](https://github.com/DigitalPlatform/dp2/issues/185)
-  * [如何在dp2内务中使用Z39.50 服务器书目记录替换原有的简编书目](https://github.com/DigitalPlatform/dp2/issues/452)
-  * [[如何批删除下属记录为空的书目记录]]
-  * [[如何批量导出指定书目记录下的册信息]]
-  * [[如何移动书目以及下属记录]]
-  * [如何恢复误删除的书目记录](https://github.com/DigitalPlatform/dp2/issues/440)
-  * [如何检查和批量修复册记录](https://github.com/DigitalPlatform/dp2/issues/267)
-  * [[如何为书目批量添加封面]]
-  * [[如何按书目库分类统计册数量]]
   * [使用分列功能在EXCEL中实现按中图法分类号或者种次号排序](https://github.com/DigitalPlatform/dp2/issues/189)
   * [如何解决还书时出现：馆藏地错误、此册不允许还回](https://github.com/DigitalPlatform/dp2/issues/410)
 
