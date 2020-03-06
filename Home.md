@@ -176,6 +176,7 @@
   * [[如何批检索dp2服务器中的数据]]
   * [在dp2catalog，用从Z39.50服务器下载的书目数据替换dp2系统里的书目数据](https://github.com/DigitalPlatform/dp2/issues/169)
   * [检索国图联合编目中心数据出错 如何处理](https://github.com/DigitalPlatform/dp2/issues/500)
+  * [如何将dp2Catalog 检索的国图书目记录保存到自己的dp2服务器上 ](https://github.com/DigitalPlatform/dp2/issues/545)
 
 * 应用--管理员（二级）
   * [如何在dp2内务的读者统计窗下新建一个统计方案](如何在dp2内务的读者统计窗下新建一个统计方案)
