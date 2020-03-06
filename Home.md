@@ -23,6 +23,8 @@
   * [关于图书流通以及流通管理方面的文档](https://github.com/DigitalPlatform/dp2/wiki/%E5%85%B3%E4%BA%8E%E5%9B%BE%E4%B9%A6%E6%B5%81%E9%80%9A%E4%BB%A5%E5%8F%8A%E6%B5%81%E9%80%9A%E7%AE%A1%E7%90%86%E6%96%B9%E9%9D%A2%E7%9A%84%E6%96%87%E6%A1%A3)
   * [打印标签和读者证](https://github.com/DigitalPlatform/dp2/wiki/%E6%89%93%E5%8D%B0%E6%A0%87%E7%AD%BE%E5%92%8C%E8%AF%BB%E8%80%85%E8%AF%81%E7%9B%B8%E5%85%B3%E6%96%87%E6%A1%A3%E6%B8%85%E5%8D%95)
   * [[关于MSMQ配置与微信通知]]
+  * [MSMQ配置说明](https://github.com/DigitalPlatform/dp2/issues/92)
+  * [如何清除误加的 MSMQ 配置](https://github.com/DigitalPlatform/dp2/issues/542)
   * [[培训班]]
   * [[dp2系统功能更新记录]]
 
@@ -58,7 +60,6 @@
   * [如何部署Z39.50服务器](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
   * [如何安装著者号码服务功能](https://github.com/DigitalPlatform/dp2/issues/111)
   * [dp2library 中如何安装拼音服务功能](https://github.com/DigitalPlatform/dp2/issues/98)
-  * [MSMQ配置说明](https://github.com/DigitalPlatform/dp2/issues/92)
   * [如何迁移服务器](https://github.com/DigitalPlatform/dp2/issues/230)
   * [[如何申请序列号]]
   * [如何打包dp2服务器的日志](https://github.com/DigitalPlatform/dp2/issues/268)
