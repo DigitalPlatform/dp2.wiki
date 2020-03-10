@@ -172,6 +172,7 @@
   * [[数字资源权限管理]]
 
 * dp2Catalog使用--基础操作（一级）
+  * [如何删除dp2编目系统中的模板](https://github.com/DigitalPlatform/dp2/issues/406)
   * [dp2Catalog用外部详细记录替换已有书目记录](https://github.com/DigitalPlatform/dp2/issues/169)
   * [[如何在dp2编目里面设置显示登录界面]]
   * [[如何通过dp2编目导入iso书目记录到服务器]]
