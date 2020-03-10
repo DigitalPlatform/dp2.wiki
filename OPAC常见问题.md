@@ -24,3 +24,4 @@
   * [3D导航书架在 dp2opac 中的配置方法](https://github.com/DigitalPlatform/dp2/issues/59)
   * [如何查看服务器模块dp2kernel/dp2library/dp2opac的日志](https://github.com/DigitalPlatform/dp2/issues/364)
   * [[如何为单机版创建opac]]
+  * [dp2OPAC的默认文档增加searchbiblio.aspx页面](https://github.com/DigitalPlatform/dp2/issues/334)
