@@ -73,6 +73,7 @@
 * 备份与恢复--管理员（一级）
   * [[如何进行系统大备份]]
   * [大备份过程中遇到的报错提示及解决方法](https://github.com/DigitalPlatform/dp2/issues/592#)
+  * [如何完整恢复dp2系统](https://github.com/DigitalPlatform/dp2/issues/363)
   * [[如何进行日志备份]]
   * [[如何用大备份恢复系统]]
   * [[如何查看操作日志]]
