@@ -25,6 +25,7 @@
   * [[关于MSMQ配置与微信通知]]
   * [MSMQ配置说明](https://github.com/DigitalPlatform/dp2/issues/92)
   * [如何清除误加的 MSMQ 配置](https://github.com/DigitalPlatform/dp2/issues/542)
+  * [新系统部署事项清单](https://github.com/DigitalPlatform/dp2/issues/332)
   * [[培训班]]
   * [[dp2系统功能更新记录]]
 
@@ -123,6 +124,7 @@
   * [dp2Circulation 如何让打印订单显示自定义的栏目](https://github.com/DigitalPlatform/dp2/issues/269)
   * [系统配置：dp2内务打印订单内容中添加题名，作者，出版时间内容](https://github.com/DigitalPlatform/dp2/issues/71)
   * [打印订单环节如何修改打印列表的行高和列距](https://github.com/DigitalPlatform/dp2/issues/170)
+  * [修改书目查询窗中"检索途径"选项的顺序](https://github.com/DigitalPlatform/dp2/issues/320)
   * [dp2Circulation 打印装订单窗](内务-打印装订单-窗口)
   * [系统配置：定制期刊装订单打印格式](https://github.com/DigitalPlatform/dp2/issues/142)
   * [dp2Circulation 打印验收单窗如何定制统计页](内务-打印验收单-窗口)
