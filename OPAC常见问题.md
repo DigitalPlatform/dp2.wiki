@@ -13,6 +13,7 @@
 
 * dp2OPAC公共查询系统--配置
   * [[OPAC检索数据库配置]]
+  * [OPAC检索数据库选择“全部”，检索结果中的书目数据库排序是否可以调整](https://github.com/DigitalPlatform/dp2/issues/274)
   * [OPAC浏览功能](https://github.com/DigitalPlatform/dp2/issues/275)
   * [如何修改opac中用户的名称](https://github.com/DigitalPlatform/dp2/issues/304)
   * [OPAC中使用统计报表的详细步骤](https://github.com/DigitalPlatform/dp2/issues/188)
