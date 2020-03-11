@@ -18,7 +18,6 @@
 
 5）**到了Install MongoDB Compass界面，一定要把下面的Install MongoDB Compasss这个勾选项去掉，否则安装将花费大量时间安装，**     
 点击next下一步。
-
 <img src='http://dp2003.com/img/zj/mongodb110.png' width='480px'/>
 
 6）在Ready to install MongoDB 4.0.9 2008R2Plus SSL(64 bit)页面，点击Install按钮,按照提示直到MongoDB安装成功结束,点击Finish按钮。   
