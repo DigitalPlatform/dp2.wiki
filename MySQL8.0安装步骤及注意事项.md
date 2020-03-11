@@ -16,9 +16,9 @@ MySQL下载地址：https://dev.mysql.com/downloads/mysql/
   2）然后在Choosing a Setup Type 页面，选择Custom，然后点击next.
 
 3）在Select Products and Features页面，选择MySQL Servers 8.0.12 -X64,然后点击next.   
-选中MySQL Servers 8.0.12 -X64，右下方会出现 “Advanced Options”，点击出现对话框“Advanced Options for MySQL Servers 8.0.12”,点右侧“...”，可以根据磁盘容量的情况自行选择安装在c盘或者其他盘。   
-MySQL数据目录一般安装到D盘，系统目录酌情考虑c盘或d盘。（如果系统只有一个盘符，则不用考虑此步骤）
-点击next。
+选中MySQL Servers 8.0.12 -X64，右下方会出现 “Advanced Options”，点击“Advanced Options”出现对话框“Advanced Options for MySQL Servers 8.0.12”,点右侧“...”，可以根据磁盘容量的情况自行选择安装在c盘或者其他盘。   
+MySQL数据目录一般安装到D盘，系统目录酌情考虑c盘或d盘。（如果系统只有一个盘符，则不用考虑此步骤）。设置后点“ok”,关闭对话框，后
+点击“Select Products and Features”页面的“next”。
   
 4）若系统中未安装VC++2015,安装选项中会提示,此时点击Execult执行安装即可
 
