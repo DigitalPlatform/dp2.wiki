@@ -31,7 +31,7 @@ dp2Installer安装地址：http://dp2003.com/dp2Installer/v3/publish.htm
 
 每套服务器至少包含dp2kernel,dp2library,dp2OPAC（如果不需要使用公共查询可以不安装dp2OPAC）。
 
-多实例服务器部署时每增加一个实例都要从dp2kernel开始依次安装dp2kernel,dp2library，dp2OPAC。
+**多实例服务器部署时每增加一个实例都要从dp2kernel开始依次安装dp2kernel,dp2library，dp2OPAC。**
 
 1. 打开dp2Installer，点击菜单 dp2Kernel/安装dp2Kernel，系统开始安装dp2kernel数据内核，dp2instlaler框架窗口中的背景上显示安装的一些文件，然后弹出 实例设置 界面。
 （如果以前已经安装过dp2Kernel，可以直接点击菜单 dp2Kernel/配置实例 进入实例设置界面。）
@@ -47,7 +47,7 @@ dp2Installer安装地址：http://dp2003.com/dp2Installer/v3/publish.htm
 选择MySQL Serval，然后点后面【…】按钮   
 输入SQL服务器名：127.0.0.1;pipe=MYSQL;protocol=NamedPipe   
 SQL服务器名下面的SSL模式：选择 None   
-输入MySQL帐户信息：用户名和密码(使MYSQL的用户名root和安装时设置的密码）
+输入MySQL帐户信息：用户名和密码(使用MYSQL的用户名root和安装时设置的密码）
 内核实例名：使用系统默认名   
 `(注：如果使用SQL SERVER 详情请看 https://github.com/DigitalPlatform/dp2/issues/416)`
 5. 设置root账户信息   
