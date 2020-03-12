@@ -25,15 +25,16 @@
 * 安装部署--管理员（一级）
   * [dp2 系统各模块安装发行包地址](dp2-系统各模块安装发行包地址)
   * [dp2 V3 整体介绍](dp2-V3-整体介绍)
-  * [新系统部署事项清单](https://github.com/DigitalPlatform/dp2/issues/332)
+  * [[dp2系统服务器环境准备]]
   * [[dp2标准版服务器安装]]
+  * [MySQL8.0安装步骤及注意事项](MySQL8.0安装步骤及注意事项)
+  * [MongoDB安装步骤](MongoDB安装步骤)
+  * [新系统部署事项清单](https://github.com/DigitalPlatform/dp2/issues/332)
+***
   * [dp2标准版服务器安装（使用 SQL SERVER 2017 Develop）](https://github.com/DigitalPlatform/dp2/issues/416?tdsourcetag=s_pcqq_aiomsg)
   * [[服务器多实例安装]]
-  * [[dp2系统服务器环境准备]]
   * [Microsoft .NET Framework 下载](https://github.com/DigitalPlatform/dp2/issues/121)
-  * [MySQL8.0安装步骤及注意事项](MySQL8.0安装步骤及注意事项)
   * [SQL SERVER 2017 Develop下载与安装 ](https://github.com/DigitalPlatform/dp2/issues/417)
-  * [MongoDB安装步骤](MongoDB安装步骤)
   * [[如何卸载MongoDB]]
   * [单机版服务器不能访问MongoDB时，报ERR002](https://github.com/DigitalPlatform/dp2/issues/149)
   * [单机版安装mongodb,借阅日志库](https://github.com/DigitalPlatform/dp2/issues/421)
