@@ -55,7 +55,9 @@ MySQL数据目录一般安装到D盘，系统目录酌情考虑c盘或d盘。（
 1）由于在安装的时候选择网络的时候是name pipe通道（优点是安全和访问速度快），所以需要设置一些参数以确保正常运行。
 
 
-2）打开安装目录D:\ProgramData\MySQL\MySQL Server 8.0，windows系统默认将C:\"ProgramData文件夹设置为隐藏,需设置显示隐藏文件才能找到此文件夹.修改文件my.ini如下
+2）打开安装目录D:\ProgramData\MySQL\MySQL Server 8.0，修改其中的my.ini文件。windows系统默认在C:\"ProgramData文件夹中设置了隐藏,看不到my.ini文件，需要设置显示隐藏文件才能找到此文件（访问到【MySQL Server 8.0】目录后，点【查看】-确保“隐藏的项目”**不**勾选）.
+
+修改文件my.ini如下
 ![image](https://user-images.githubusercontent.com/13568719/45911581-cca32700-be47-11e8-8f39-e6d820239445.png)
 
 3）修改my.ini配置完毕后，在windows服务下，需要重新启动一下MySQL服务。
