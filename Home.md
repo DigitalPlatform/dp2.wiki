@@ -3,11 +3,6 @@
 * 服务信息
   * [[服务常见问题解答]]
   * [dp2 系统应用视频集锦](dp2-系统视频)
-  * [[人脸模块相关文档]]
-  * [[指纹模块相关文档]]
-  * [[内务RFID功能相关文档]]
-  * [[dp2SSL自助借还相关文档]]
-  * [[dp2系统预约备书功能介绍]]
   * [[用户如何反馈问题]]
   * [[为用户远程时的checklist]]
   * [收不到短信验证码的checklist](https://github.com/DigitalPlatform/dp2/issues/355)
@@ -18,20 +13,25 @@
   * [[帐户权限]]
   * [[校验条码规则]]
   * [OPAC相关问题处理以及配置](https://github.com/DigitalPlatform/dp2/wiki/OPAC%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
-  * [公众号的使用和配置](https://github.com/DigitalPlatform/dp2/wiki/%E5%85%AC%E4%BC%97%E5%8F%B7%E7%9A%84%E4%BD%BF%E7%94%A8%E5%92%8C%E9%85%8D%E7%BD%AE)
   * [图书管理以及相关问题处理 包含书目与册相关文档](https://github.com/DigitalPlatform/dp2/wiki/%E5%9B%BE%E4%B9%A6%E7%AE%A1%E7%90%86%E4%BB%A5%E5%8F%8A%E7%9B%B8%E5%85%B3%E9%97%AE%E9%A2%98%E5%A4%84%E7%90%86-%E5%8C%85%E5%90%AB%E4%B9%A6%E7%9B%AE%E4%B8%8E%E5%86%8C%E7%9B%B8%E5%85%B3%E6%96%87%E6%A1%A3)
   * [关于图书流通以及流通管理方面的文档](https://github.com/DigitalPlatform/dp2/wiki/%E5%85%B3%E4%BA%8E%E5%9B%BE%E4%B9%A6%E6%B5%81%E9%80%9A%E4%BB%A5%E5%8F%8A%E6%B5%81%E9%80%9A%E7%AE%A1%E7%90%86%E6%96%B9%E9%9D%A2%E7%9A%84%E6%96%87%E6%A1%A3)
   * [打印标签和读者证](https://github.com/DigitalPlatform/dp2/wiki/%E6%89%93%E5%8D%B0%E6%A0%87%E7%AD%BE%E5%92%8C%E8%AF%BB%E8%80%85%E8%AF%81%E7%9B%B8%E5%85%B3%E6%96%87%E6%A1%A3%E6%B8%85%E5%8D%95)
-  * [[关于MSMQ配置与微信通知]]
-  * [MSMQ配置说明](https://github.com/DigitalPlatform/dp2/issues/92)
-  * [如何清除误加的 MSMQ 配置](https://github.com/DigitalPlatform/dp2/issues/542)
-  * [新系统部署事项清单](https://github.com/DigitalPlatform/dp2/issues/332)
   * [[培训班]]
   * [[dp2系统功能更新记录]]
+
+* 智慧图书馆相关功能文档
+  * [[人脸模块相关文档]]
+  * [[指纹模块相关文档]]
+  * [[内务RFID功能相关文档]]
+  * [[dp2SSL自助借还相关文档]]
+  * [[dp2系统预约备书功能介绍]]
 
 * 安装部署--管理员（一级）
   * [dp2 系统各模块安装发行包地址](dp2-系统各模块安装发行包地址)
   * [dp2 V3 整体介绍](dp2-V3-整体介绍)
+  * [新系统部署事项清单](https://github.com/DigitalPlatform/dp2/issues/332)
+  * [[dp2标准版服务器安装]]
+  * [dp2标准版服务器安装（使用 SQL SERVER 2017 Develop）](https://github.com/DigitalPlatform/dp2/issues/416?tdsourcetag=s_pcqq_aiomsg)
   * [[dp2系统服务器环境准备]]
   * [Microsoft .NET Framework 下载](https://github.com/DigitalPlatform/dp2/issues/121)
   * [MySQL8.0安装步骤及注意事项](MySQL8.0安装步骤及注意事项)
@@ -41,26 +41,29 @@
   * [单机版服务器不能访问MongoDB时，报ERR002](https://github.com/DigitalPlatform/dp2/issues/149)
   * [单机版安装mongodb,借阅日志库](https://github.com/DigitalPlatform/dp2/issues/421)
   * [如何重新创建MongoDB存储的借阅历史](https://github.com/DigitalPlatform/dp2/issues/401)
-  * [[dp2标准版服务器安装]]
-  * [dp2标准版服务器安装（使用 SQL SERVER 2017 Develop）](https://github.com/DigitalPlatform/dp2/issues/416?tdsourcetag=s_pcqq_aiomsg)
   * [如何更换dp2library/dp2kernel数据目录位置](https://github.com/DigitalPlatform/dp2/issues/370)
   * [如何为标准版服务器绑定net.tcp协议](https://github.com/DigitalPlatform/dp2/issues/314)
   * [如何为服务器启用加密 http 以外的其他协议](https://github.com/DigitalPlatform/dp2/issues/381)
-  * [dp2内务安装](dp2图书馆集成系统-V3—dp2内务安装)
-  * [通过dp2Installer升级dp2服务器模块](https://github.com/DigitalPlatform/dp2/issues/194)
-  * [[dp2内务如何升级]]
+  * [公众号的使用和配置](https://github.com/DigitalPlatform/dp2/wiki/%E5%85%AC%E4%BC%97%E5%8F%B7%E7%9A%84%E4%BD%BF%E7%94%A8%E5%92%8C%E9%85%8D%E7%BD%AE)
+  * [如何部署Z39.50服务器](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
   * [[服务器多实例安装]]
-  * [[dp2系统采用.netframework 4.7.2模块后的升级注意事项]]
-  * [如何通过更改dp2libraryXE的目录，实现服务器实例的切换？](https://github.com/DigitalPlatform/dp2/issues/199)
-  * [如何卸载dp2服务器模块](https://github.com/DigitalPlatform/dp2/issues/227)
+  * [通过dp2Installer升级dp2服务器模块](https://github.com/DigitalPlatform/dp2/issues/194)
   * [dp2installer 升级过程中，长时间卡在等待 kernel service 停止的阶段 的处理办法](https://github.com/DigitalPlatform/dp2/issues/266)
   * [如何解决服务器升级后报未能找到元数据文件“netstandard.dll” 的问题](https://github.com/DigitalPlatform/dp2/issues/329)
+  * [[dp2系统采用.netframework 4.7.2模块后的升级注意事项]]
+  * [如何卸载dp2服务器模块](https://github.com/DigitalPlatform/dp2/issues/227)
+
+  * [dp2内务安装](dp2图书馆集成系统-V3—dp2内务安装)
+  * [[dp2内务如何升级]]
+
+
+  * [如何通过更改dp2libraryXE的目录，实现服务器实例的切换？](https://github.com/DigitalPlatform/dp2/issues/199)
   * [单机版服务器的安装](文档-单机版服务器的安装)
   * [服务器没有响应的处理办法](https://github.com/DigitalPlatform/dp2/issues/272)
   * [dp2系统升级到V3版本常见问题解答](https://github.com/DigitalPlatform/dp2/issues/117)
   * [如何制作 dp2Installer 离线安装包](如何制作-dp2Installer-离线安装包)
   * [[如何制作dp2内务安装包]] 
-  * [如何部署Z39.50服务器](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
+
   * [如何安装著者号码服务功能](https://github.com/DigitalPlatform/dp2/issues/111)
   * [dp2library 中如何安装拼音服务功能](https://github.com/DigitalPlatform/dp2/issues/98)
   * [如何迁移服务器](https://github.com/DigitalPlatform/dp2/issues/230)
@@ -69,6 +72,9 @@
   * [[登录时提示“dp2 circulation被木马软件干扰，无法启动”的处理]]
   * [[如何找回supervisor密码]]
   * [dp2Capo安装配置](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
+  * [[关于MSMQ配置与微信通知]]
+  * [MSMQ配置说明](https://github.com/DigitalPlatform/dp2/issues/92)
+  * [如何清除误加的 MSMQ 配置](https://github.com/DigitalPlatform/dp2/issues/542)
   * [误删了dp2Library服务器上的cfgs子目录如何处理](https://github.com/DigitalPlatform/dp2/wiki/%E8%AF%AF%E5%88%A0%E4%BA%86dp2Library%E6%9C%8D%E5%8A%A1%E5%99%A8%E4%B8%8A%E7%9A%84cfgs%E5%AD%90%E7%9B%AE%E5%BD%95%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86)
   
 * 备份与恢复--管理员（一级）
