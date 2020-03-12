@@ -30,7 +30,6 @@
   * [MySQL8.0安装步骤及注意事项](MySQL8.0安装步骤及注意事项)
   * [MongoDB安装步骤](MongoDB安装步骤)
   * [新系统部署事项清单](https://github.com/DigitalPlatform/dp2/issues/332)
-***
   * [dp2标准版服务器安装（使用 SQL SERVER 2017 Develop）](https://github.com/DigitalPlatform/dp2/issues/416?tdsourcetag=s_pcqq_aiomsg)
   * [[服务器多实例安装]]
   * [Microsoft .NET Framework 下载](https://github.com/DigitalPlatform/dp2/issues/121)
