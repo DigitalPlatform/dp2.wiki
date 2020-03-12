@@ -72,7 +72,7 @@ SQL服务器名下面的SSL模式：选择 None
 
 最后，按“实例设置”对话框的【关闭】按钮，退出 按“实例设置”对话框。
 
-安装完成后，数据库内核的Windows Service模块已经自动启动起来。用Windows操作系统的“管理工具/服务”可以看到它：dp2 kernel Service和dp2 Router Service。
+安装完成后，数据库内核的Windows Service模块已经自动启动起来。用Windows操作系统的“管理工具/服务”可以看到它：dp2 kernel Service。
  
 
 # 四、安装 图书馆应用服务器（dp2library）   
