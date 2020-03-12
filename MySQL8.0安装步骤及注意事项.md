@@ -57,11 +57,11 @@ MySQL数据目录一般安装到D盘，系统目录酌情考虑c盘或d盘。（
 
 2）打开安装目录D:\ProgramData\MySQL\MySQL Server 8.0，修改其中的my.ini文件。windows系统默认在C:\"ProgramData文件夹中设置了隐藏,看不到my.ini文件，需要设置显示隐藏文件才能找到此文件（访问到【MySQL Server 8.0】目录后，点【查看】-确保“隐藏的项目”**不**勾选）.
 
-修改文件my.ini如下
+用记事本或写字板程序打开【my.ini】文件，修改如下。 **修改后，点另存为，以确认改后的文件编码格式和原文件编码格式相同，再保存**
+
 ![image](https://user-images.githubusercontent.com/13568719/45911581-cca32700-be47-11e8-8f39-e6d820239445.png)
 
 3）修改my.ini配置完毕后，在windows服务下，需要重新启动一下MySQL服务。
 
 4）在dp2installer，创建dp2kernel实例，SQL服务器名地址应该填：（```127.0.0.1;pipe=MYSQL;protocol=NamedPipe```），正常通过SQL连接验证，配置dp2kernel成功。
 
-**注意：** 修改my.ini配置文件后，点另存为，确认文件编码格式和原文件编码格式相同后保存。
