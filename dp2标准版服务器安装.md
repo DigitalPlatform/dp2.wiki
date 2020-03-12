@@ -26,7 +26,13 @@ dp2Installer安装地址：http://dp2003.com/dp2Installer/v3/publish.htm
 2. 在浏览器中输入上述安装地址，然后出现下图安装界面，点“安装”按钮      
 在页面下方弹出“你想怎么处理setup.exe”的提示，点击“运行”。也可以点“保存”，先将setup.exe保存到在本地目录，再运行setup.exe。   
 
+
 # 三、安装 数据库内核（dp2kernel）
+
+每套服务器至少包含dp2kernel,dp2library,dp2OPAC（如果不需要使用公共查询可以不安装dp2OPAC）。
+
+多实例服务器部署时每增加一个实例都要从dp2kernel开始依次安装dp2kernel,dp2library，dp2OPAC。
+
 1. 打开dp2Installer，点击菜单 dp2Kernel/安装dp2Kernel，系统开始安装dp2kernel数据内核，dp2instlaler框架窗口中的背景上显示安装的一些文件，然后弹出 实例设置 界面。
 （如果以前已经安装过dp2Kernel，可以直接点击菜单 dp2Kernel/配置实例 进入实例设置界面。）
 
