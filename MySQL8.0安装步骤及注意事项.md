@@ -41,9 +41,9 @@ MySQL数据目录一般安装到D盘，系统目录酌情考虑c盘或d盘。（
 
  <img src='http://dp2003.com/img/zj/my-18-1.png' width='480px'/>
 
-在Accounts and Roles 页面下，设置密码，点击Next。
+在Accounts and Roles 页面下，设置密码（密码要设置稍微复杂点，太简单可能无法通过此步），点击Next。
 
-
+**注：此时设定的账号和密码一定要记下来，因为后续安装dp2kernel时需要用到账号密码。否则无法安装dp2kernel**
 
 在Windows Service页面下，默认缺省不做修改。一路点击Next，直到安装结束。
 
