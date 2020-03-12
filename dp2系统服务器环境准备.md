@@ -25,13 +25,12 @@ dp2 installer安装时会自动检查并安装.NET framework 4.7.2。如果自�
 dp2系统支持MS SQL Server、Oracle、MySQL、SQLite等数据库底层。   
 如果用户单位有正版授权许可的MS SQL Server或Oracle，可以优先作为底层数据库。SQLite一般用于单机版服务器。    
    
-数字平台缺省安装MySQL社区版。MySQL安装步骤请参考 https://github.com/DigitalPlatform/dp2/wiki/MySQL8.0安装步骤及注意事项   
-   
+数字平台缺省安装MySQL社区版。MySQL安装步骤请参考 https://github.com/DigitalPlatform/dp2/wiki/MySQL8.0安装步骤及注意事项。
 
-
+底层数据库软件必须提前安装，后面部署系统安装dp2kernel是在数据库具备的前提下安装的。
 
 ## 6 安装MongoDB数据库
 
-MongoDB数据库主要用于存储访问日志，访问计数，出纳历史，书目摘要等。
+MongoDB数据库主要用于存储访问日志，访问计数，出纳历史，书目摘要等。MongoDB数据库也要提前安装，后面部署系统安装dp2Library时需要用到。
 
 详细安装步骤请参考 [MongoDB安装步骤](https://github.com/DigitalPlatform/dp2/wiki/MongoDB安装步骤)
