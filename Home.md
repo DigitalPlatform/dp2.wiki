@@ -11,11 +11,7 @@
   * [关于服务器巡检](https://github.com/DigitalPlatform/dp2/issues/630)
   * [dp2OPAC 用户单位网址大全](dp2OPAC-用户单位网址大全)
   * [[帐户权限]]
-  * [[校验条码规则]]
   * [OPAC相关问题处理以及配置](https://github.com/DigitalPlatform/dp2/wiki/OPAC%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
-  * [图书管理以及相关问题处理 包含书目与册相关文档](https://github.com/DigitalPlatform/dp2/wiki/%E5%9B%BE%E4%B9%A6%E7%AE%A1%E7%90%86%E4%BB%A5%E5%8F%8A%E7%9B%B8%E5%85%B3%E9%97%AE%E9%A2%98%E5%A4%84%E7%90%86-%E5%8C%85%E5%90%AB%E4%B9%A6%E7%9B%AE%E4%B8%8E%E5%86%8C%E7%9B%B8%E5%85%B3%E6%96%87%E6%A1%A3)
-  * [关于图书流通以及流通管理方面的文档](https://github.com/DigitalPlatform/dp2/wiki/%E5%85%B3%E4%BA%8E%E5%9B%BE%E4%B9%A6%E6%B5%81%E9%80%9A%E4%BB%A5%E5%8F%8A%E6%B5%81%E9%80%9A%E7%AE%A1%E7%90%86%E6%96%B9%E9%9D%A2%E7%9A%84%E6%96%87%E6%A1%A3)
-  * [打印标签和读者证](https://github.com/DigitalPlatform/dp2/wiki/%E6%89%93%E5%8D%B0%E6%A0%87%E7%AD%BE%E5%92%8C%E8%AF%BB%E8%80%85%E8%AF%81%E7%9B%B8%E5%85%B3%E6%96%87%E6%A1%A3%E6%B8%85%E5%8D%95)
   * [[培训班]]
   * [[dp2系统功能更新记录]]
 
@@ -32,6 +28,7 @@
   * [新系统部署事项清单](https://github.com/DigitalPlatform/dp2/issues/332)
   * [[dp2标准版服务器安装]]
   * [dp2标准版服务器安装（使用 SQL SERVER 2017 Develop）](https://github.com/DigitalPlatform/dp2/issues/416?tdsourcetag=s_pcqq_aiomsg)
+  * [[服务器多实例安装]]
   * [[dp2系统服务器环境准备]]
   * [Microsoft .NET Framework 下载](https://github.com/DigitalPlatform/dp2/issues/121)
   * [MySQL8.0安装步骤及注意事项](MySQL8.0安装步骤及注意事项)
@@ -45,37 +42,33 @@
   * [如何为标准版服务器绑定net.tcp协议](https://github.com/DigitalPlatform/dp2/issues/314)
   * [如何为服务器启用加密 http 以外的其他协议](https://github.com/DigitalPlatform/dp2/issues/381)
   * [公众号的使用和配置](https://github.com/DigitalPlatform/dp2/wiki/%E5%85%AC%E4%BC%97%E5%8F%B7%E7%9A%84%E4%BD%BF%E7%94%A8%E5%92%8C%E9%85%8D%E7%BD%AE)
-  * [如何部署Z39.50服务器](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
-  * [[服务器多实例安装]]
-  * [通过dp2Installer升级dp2服务器模块](https://github.com/DigitalPlatform/dp2/issues/194)
-  * [dp2installer 升级过程中，长时间卡在等待 kernel service 停止的阶段 的处理办法](https://github.com/DigitalPlatform/dp2/issues/266)
-  * [如何解决服务器升级后报未能找到元数据文件“netstandard.dll” 的问题](https://github.com/DigitalPlatform/dp2/issues/329)
-  * [[dp2系统采用.netframework 4.7.2模块后的升级注意事项]]
-  * [如何卸载dp2服务器模块](https://github.com/DigitalPlatform/dp2/issues/227)
-
-  * [dp2内务安装](dp2图书馆集成系统-V3—dp2内务安装)
-  * [[dp2内务如何升级]]
-
-
-  * [如何通过更改dp2libraryXE的目录，实现服务器实例的切换？](https://github.com/DigitalPlatform/dp2/issues/199)
-  * [单机版服务器的安装](文档-单机版服务器的安装)
-  * [服务器没有响应的处理办法](https://github.com/DigitalPlatform/dp2/issues/272)
-  * [dp2系统升级到V3版本常见问题解答](https://github.com/DigitalPlatform/dp2/issues/117)
-  * [如何制作 dp2Installer 离线安装包](如何制作-dp2Installer-离线安装包)
-  * [[如何制作dp2内务安装包]] 
-
-  * [如何安装著者号码服务功能](https://github.com/DigitalPlatform/dp2/issues/111)
-  * [dp2library 中如何安装拼音服务功能](https://github.com/DigitalPlatform/dp2/issues/98)
-  * [如何迁移服务器](https://github.com/DigitalPlatform/dp2/issues/230)
-  * [[如何申请序列号]]
-  * [如何打包dp2服务器的日志](https://github.com/DigitalPlatform/dp2/issues/268)
-  * [[登录时提示“dp2 circulation被木马软件干扰，无法启动”的处理]]
-  * [[如何找回supervisor密码]]
   * [dp2Capo安装配置](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
   * [[关于MSMQ配置与微信通知]]
   * [MSMQ配置说明](https://github.com/DigitalPlatform/dp2/issues/92)
   * [如何清除误加的 MSMQ 配置](https://github.com/DigitalPlatform/dp2/issues/542)
+  * [如何部署Z39.50服务器](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
+  * [通过dp2Installer升级dp2服务器模块](https://github.com/DigitalPlatform/dp2/issues/194)
+  * [如何卸载dp2服务器模块](https://github.com/DigitalPlatform/dp2/issues/227)
+  * [如何迁移服务器](https://github.com/DigitalPlatform/dp2/issues/230)
+  * [dp2installer 升级过程中，长时间卡在等待 kernel service 停止的阶段 的处理办法](https://github.com/DigitalPlatform/dp2/issues/266)
+  * [如何解决服务器升级后报未能找到元数据文件“netstandard.dll” 的问题](https://github.com/DigitalPlatform/dp2/issues/329)
+  * [[dp2系统采用.netframework 4.7.2模块后的升级注意事项]]
+  * [dp2系统升级到V3版本常见问题解答](https://github.com/DigitalPlatform/dp2/issues/117)
+  * [如何制作 dp2Installer 离线安装包](如何制作-dp2Installer-离线安装包)
+  * [单机版服务器的安装](文档-单机版服务器的安装)
+  * [如何通过更改dp2libraryXE的目录，实现服务器实例的切换？](https://github.com/DigitalPlatform/dp2/issues/199)
+  * [服务器没有响应的处理办法](https://github.com/DigitalPlatform/dp2/issues/272)
+  * [如何打包dp2服务器的日志](https://github.com/DigitalPlatform/dp2/issues/268)
+  * [[如何找回supervisor密码]]
   * [误删了dp2Library服务器上的cfgs子目录如何处理](https://github.com/DigitalPlatform/dp2/wiki/%E8%AF%AF%E5%88%A0%E4%BA%86dp2Library%E6%9C%8D%E5%8A%A1%E5%99%A8%E4%B8%8A%E7%9A%84cfgs%E5%AD%90%E7%9B%AE%E5%BD%95%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86)
+  * [dp2内务安装](dp2图书馆集成系统-V3—dp2内务安装)
+  * [[dp2内务如何升级]]
+  * [[如何制作dp2内务安装包]] 
+  * [如何安装著者号码服务功能](https://github.com/DigitalPlatform/dp2/issues/111)
+  * [dp2library 中如何安装拼音服务功能](https://github.com/DigitalPlatform/dp2/issues/98)
+  * [[如何申请序列号]]
+  * [[登录时提示“dp2 circulation被木马软件干扰，无法启动”的处理]]
+
   
 * 备份与恢复--管理员（一级）
   * [[如何进行系统大备份]]
@@ -104,6 +97,7 @@
   * [图书馆排架体系相关建议](https://github.com/DigitalPlatform/dp2/wiki/%E5%9B%BE%E4%B9%A6%E9%A6%86%E6%8E%92%E6%9E%B6%E4%BD%93%E7%B3%BB)
   * [[如何设置开馆日历]]
   * [[配置条码校验功能]]
+  * [[校验条码规则]]
   * [新的条码校验功能及配置](https://github.com/DigitalPlatform/dp2/issues/475)
   * [如何使用条码转换功能](https://github.com/DigitalPlatform/dp2/issues/526)
   * [发现条码校验的问题时的检查顺序](https://github.com/DigitalPlatform/dp2/issues/535)
@@ -116,7 +110,6 @@
   * [[如何创建和更新报表]]
   * [创建报表停滞如何处理](https://github.com/DigitalPlatform/dp2/issues/270)
   * [[编目批次号创建方式]]
-
 
 * 配置--管理员（一级）
   * [dp2Library library.xml 配置指南](dp2Library-library.xml-配置指南)
@@ -143,6 +136,9 @@
 * dp2内务--基础操作（一级）
 
   * [读者管理以及相关问题处理](https://github.com/DigitalPlatform/dp2/wiki/%E8%AF%BB%E8%80%85%E7%AE%A1%E7%90%86%E4%BB%A5%E5%8F%8A%E7%9B%B8%E5%85%B3%E9%97%AE%E9%A2%98%E5%A4%84%E7%90%86)
+  * [图书管理以及相关问题处理 包含书目与册相关文档](https://github.com/DigitalPlatform/dp2/wiki/%E5%9B%BE%E4%B9%A6%E7%AE%A1%E7%90%86%E4%BB%A5%E5%8F%8A%E7%9B%B8%E5%85%B3%E9%97%AE%E9%A2%98%E5%A4%84%E7%90%86-%E5%8C%85%E5%90%AB%E4%B9%A6%E7%9B%AE%E4%B8%8E%E5%86%8C%E7%9B%B8%E5%85%B3%E6%96%87%E6%A1%A3)
+  * [关于图书流通以及流通管理方面的文档](https://github.com/DigitalPlatform/dp2/wiki/%E5%85%B3%E4%BA%8E%E5%9B%BE%E4%B9%A6%E6%B5%81%E9%80%9A%E4%BB%A5%E5%8F%8A%E6%B5%81%E9%80%9A%E7%AE%A1%E7%90%86%E6%96%B9%E9%9D%A2%E7%9A%84%E6%96%87%E6%A1%A3)
+  * [打印标签和读者证](https://github.com/DigitalPlatform/dp2/wiki/%E6%89%93%E5%8D%B0%E6%A0%87%E7%AD%BE%E5%92%8C%E8%AF%BB%E8%80%85%E8%AF%81%E7%9B%B8%E5%85%B3%E6%96%87%E6%A1%A3%E6%B8%85%E5%8D%95)
   * [制作导入文件 并在内务导入以实现批量检索](https://github.com/DigitalPlatform/dp2/issues/429)
   * [为图书增加封面图像功能](https://github.com/DigitalPlatform/dp2/issues/138)
   * [[如何输出新书通报]]
