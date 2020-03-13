@@ -84,7 +84,9 @@ SQL服务器名下面的SSL模式：选择 None
 
 3. 设置数据目录   
 根据经验一般为一套图书馆系统先建一个总的目录，然后下级是各实例的数据目录。   
-这里建议设置为c:\dp2\实例名\library_data （这里一定要注意，library_data子目录一定要和前面创建的kernel_data放在同一个目录下）
+这里建议设置为c:\dp2\实例名\library_data 
+
+**注意，library_data子目录一定要和前面创建的kernel_data放在同一个目录下**。
 
 4. 设置dp2Kernel服务器   
 dp2Kernel服务器信息需要点击右边的【…】按钮来进行设置：   
