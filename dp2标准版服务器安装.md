@@ -41,7 +41,9 @@ dp2Installer安装地址：http://dp2003.com/dp2Installer/v3/publish.htm
 
 3. 设置数据目录     
 根据经验一般为一套图书馆系统先建一个总的目录，然后下级是各实例的数据目录。   
-**这里建议设置为c:\dp2\实例名\kernel_data** （用户需要根据实际情况来设置，原则是一个实例要有一个总目录，下面用于存放dp2kernel,dp2library,dp2opac的相关子目录）
+**这里建议设置为c:\dp2\实例名\kernel_data** 
+
+用户需要根据实际情况来设置，原则是一个实例要有一个总目录，下面用于存放dp2kernel,dp2library,dp2opac的相关子目录
 
 4. 设置SQL服务器
 选择MySQL Serval，然后点后面【…】按钮   
