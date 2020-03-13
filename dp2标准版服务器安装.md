@@ -126,7 +126,10 @@ HTTP方式注意要点:在图书馆业务应用中，一般情况下只是本馆
 这个名称将用到一些打印输出的场合。，可以设置为中文或英文。设置后按【确定】按钮，回到了“实例设置”对话框。此时dp2instlaler框架窗口中的背景上显示安装一些文件。   
 
 8. 自动配置MSMQ、MongoDB参数
-点击【修改】按钮，配置刚才的实例。选择点击左下角按钮【配置library.xml】，选择【自动配置MSMQ参数】 和 【自动配置MongoDB参数】。  这样就给dp2library自动配置好MSMQ、   MongoDB参数了    
+点击【修改】按钮，配置刚才的实例。选择点击左下角按钮【配置library.xml】，选择【自动配置MSMQ参数】 和 【自动配置MongoDB参数】。  这样就给dp2library自动配置好MSMQ、   MongoDB参数了。
+
+配置MongoDB之前一定要确保服务器上已经安装了MongoDB。这里的配置只是在library.xml里面配置访问Mongodb数据库的参数。如果没有安装mongodb数据，但这里配置了参数，那么dp2library服务器启动时会报错的。相关文档请参考[不能访问MongoDB时，报ERR002](https://github.com/DigitalPlatform/dp2/issues/149)
+    
 按【确定】按钮，回到“实例设置”对话框。此时dp2instlaler框架窗口中的背景上显示安装一些文件。   
 
 9. 创建书目录，      
