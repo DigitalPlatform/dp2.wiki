@@ -79,7 +79,7 @@ SQL服务器名下面的**SSL模式**：选择 None
 
 **HTTP方式**：http族包含三种方式，以“http”开头、以“rest.http”开头、以“basic.http”开头。供外部访问。
 
-由于dp2kernel是dp2系统最底层的数据库，具有很高的保密性，所以**我们一般只勾选默认的“NET.PIPE方式”**。只让本即访问dp2kernel。
+由于dp2kernel是dp2系统最底层的数据库，具有很高的保密性，所以**我们一般只勾选默认的“NET.PIPE方式”**。只让本机访问dp2kernel。
 
 绑定好协议后，直接将已绑定的协议复制出来存放在一个记事本里面，以便部署dp2library的时候直接粘贴使用。
 
