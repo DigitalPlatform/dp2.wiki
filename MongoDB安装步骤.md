@@ -41,3 +41,5 @@ net:
 相关防火墙设置文档：[如何防火墙中增加或禁止 TCP 端口的入站规则](https://github.com/DigitalPlatform/dp2/issues/397)
 
 **装mongodb有很大安全风险，需要禁掉相关端口，防止外界访问。如果用户不熟悉建议不要自行安装。**
+
+MongoDB安装成功后，可以通过【windows管理工具】-【服务】中看到启动了MongoDB Server。
