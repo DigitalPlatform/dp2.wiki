@@ -208,8 +208,15 @@ rest.http 和 basic.http 差不多。主要是通讯包格式有些风格上的�
 
 在浏览器中输入对应地址“http://localhost/dp2OPAC/searchbiblio.aspx”
 
-注意在IIS里，为dp2OPAC的默认文档增加searchbiblio.aspx页面。    
-[文档地址]：https://github.com/DigitalPlatform/dp2/issues/334    
+“localhost”表示服务器在当前电脑，如果使用与当前部署opac的服务器不同的电脑上访问OPAC,localhost需要更改为具体的IP地址。
+“dp2OPAC”是当前opac实例的虚拟目录名称。
+“searchbiblio.aspx”是给定了一个默认访问页面。
+
+如果不设定为访问searchbiblio.aspx，服务器会不知道前端到底要访问哪个页面。
+
+另外，为了便于用户使用OPAC，需要缩短OPAC地址，可以在IIS里面预先设定一个默认页面，这样就可以不用输入后面的“searchbiblio.aspx”一段。
+
+如何在IIS里设定默认页面可以参考[文档]：https://github.com/DigitalPlatform/dp2/issues/334    
 
  
 
