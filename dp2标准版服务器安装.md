@@ -204,19 +204,38 @@ rest.http 和 basic.http 差不多。主要是通讯包格式有些风格上的�
 
 在dp2Installer点击菜单 dp2OPAC/工具/启用IIS，整个过程耗费的时间可能较长，请耐心等待，框架信息里显示 结束启用 IIS，表示IIS启用成功 
 
-### 5.5 测试opac地址，看看是不是正常访问
+### 5.5 配置计数器
+详细配置参见文档[OPAC 页面计数功能的实现和重置](https://github.com/DigitalPlatform/dp2/issues/285)
 
-在浏览器中输入对应地址“http://localhost/dp2OPAC/searchbiblio.aspx”
+### 5.6 配置OPAC显示名称
+打开dp2installer-dp2OPAC-打开数据文件夹
+在opac_data目录中找到 webui.xml文件，修改libraries节点如下：
+```
+<libraries>
+		<library code="" logoText="***图书馆">
+			<cssMacroTable>
+				<item name="%backgroundColor%">#8599a9</item>
+			</cssMacroTable>
+		</library>
+</libraries>
+```
+如果是配分馆名称，code属性值是分馆代码。
+
+### 5.7 在IIS里设定默认页面
+
+详细配置可以参考[文档]：https://github.com/DigitalPlatform/dp2/issues/334    
+
+
+### 5.8 测试访问opac，看看是不是正常访问
+
+配置了默认网页后，用服务器本机访问opac时，在浏览器中输入的opac地址类似于“http://localhost/dp2OPAC/”
 
 “localhost”表示服务器在当前电脑，如果使用与当前部署opac的服务器不同的电脑上访问OPAC,localhost需要更改为具体的IP地址。
 “dp2OPAC”是当前opac实例的虚拟目录名称。
 “searchbiblio.aspx”是给定了一个默认访问页面。
 
-如果不设定为访问searchbiblio.aspx，服务器会不知道前端到底要访问哪个页面。
+如果没有为为opac设定默认网页，需要在地址后面加上“/searchbiblio.aspx”，否则服务器会不知道前端到底要访问哪个页面。
 
-另外，为了便于用户使用OPAC，需要缩短OPAC地址，可以在IIS里面预先设定一个默认页面，这样就可以不用输入后面的“searchbiblio.aspx”一段。
-
-如何在IIS里设定默认页面可以参考[文档]：https://github.com/DigitalPlatform/dp2/issues/334    
 
  
 
