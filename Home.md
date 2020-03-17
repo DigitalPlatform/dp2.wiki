@@ -11,7 +11,6 @@
   * [关于服务器巡检](https://github.com/DigitalPlatform/dp2/issues/630)
   * [dp2OPAC 用户单位网址大全](dp2OPAC-用户单位网址大全)
   * [[帐户权限]]
-  * [OPAC相关问题处理以及配置](https://github.com/DigitalPlatform/dp2/wiki/OPAC%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
   * [[培训班]]
   * [[dp2系统功能更新记录]]
 
@@ -27,9 +26,9 @@
   * [dp2 V3 整体介绍](dp2-V3-整体介绍)
   * [[dp2系统服务器环境准备]]
   * [[dp2标准版服务器安装]]
+  * [新系统部署事项清单](https://github.com/DigitalPlatform/dp2/issues/332)
   * [MySQL8.0安装步骤及注意事项](MySQL8.0安装步骤及注意事项)
   * [MongoDB安装步骤](MongoDB安装步骤)
-  * [新系统部署事项清单](https://github.com/DigitalPlatform/dp2/issues/332)
   * [dp2标准版服务器安装（使用 SQL SERVER 2017 Develop）](https://github.com/DigitalPlatform/dp2/issues/416?tdsourcetag=s_pcqq_aiomsg)
   * [[服务器多实例安装]]
   * [Microsoft .NET Framework 下载](https://github.com/DigitalPlatform/dp2/issues/121)
@@ -41,6 +40,7 @@
   * [如何更换dp2library/dp2kernel数据目录位置](https://github.com/DigitalPlatform/dp2/issues/370)
   * [如何为标准版服务器绑定net.tcp协议](https://github.com/DigitalPlatform/dp2/issues/314)
   * [如何为服务器启用加密 http 以外的其他协议](https://github.com/DigitalPlatform/dp2/issues/381)
+  * [OPAC配置以及常见问题处理](https://github.com/DigitalPlatform/dp2/wiki/OPAC%E9%85%8D%E7%BD%AE%E4%BB%A5%E5%8F%8A%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E5%A4%84%E7%90%86)
   * [公众号的使用和配置](https://github.com/DigitalPlatform/dp2/wiki/%E5%85%AC%E4%BC%97%E5%8F%B7%E7%9A%84%E4%BD%BF%E7%94%A8%E5%92%8C%E9%85%8D%E7%BD%AE)
   * [dp2Capo安装配置](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
   * [[关于MSMQ配置与微信通知]]
@@ -146,6 +146,7 @@
   * [内务Z39.50检索功能-使用指南](https://github.com/DigitalPlatform/dp2/issues/376)
   * [[如何打印出纳流水]]
   * [dp2系统现有批处理和统计方案](https://github.com/DigitalPlatform/dp2/issues/382)
+  * [OPAC基础操作](https://github.com/DigitalPlatform/dp2/wiki/OPAC%E5%9F%BA%E7%A1%80%E6%93%8D%E4%BD%9C)
   * [[如何盘点]]
   * [恢复数据异常的书目或读者信息](https://github.com/DigitalPlatform/dp2/issues/454)
  
