@@ -163,7 +163,7 @@ rest.http 和 basic.http 差不多。主要是通讯包格式有些风格上的�
 
 配置MSMQ是为了方便在数字平台微信公众号大家庭中部署公众号后，dp2capo能从所连接的dp2library服务器获得推送的消息（比如，读者收到预约到书和超期提醒相关信息）。如果认证用户单位需要启用MSMQ，由数字平台服务人员启用MSMQ并做好配置。如果是非认证用户，并没有MSMQ需求，此步骤要忽略不做。否则会造成服务器运行错误。
 
-配置MSMQ之前一定要确保已经安装好了微软的MSMQ服务器，如果没有安装MSMQ服务器而这里配置了MSMQ,服务器会无法正常运行。
+**配置MSMQ之前一定要确保已经安装好了微软的MSMQ服务器**，如果没有安装MSMQ服务器而这里配置了MSMQ,服务器会无法正常运行。
 
 **安装MSMQ服务器步骤**：
 
@@ -175,23 +175,26 @@ rest.http 和 basic.http 差不多。主要是通讯包格式有些风格上的�
 
 **如何在dp2library配置MSMQ参数**
 
-在【创建一个实例】左下角，点击按钮【配置library.xml】，选择【自动配置MSMQ参数】，系统自动在library.xml配置文件里配置MSMQ。
+在dp2Installer的dp2Library【创建一个实例】左下角，点击按钮【配置library.xml】，选择【自动配置MSMQ参数】，系统自动在library.xml配置文件里配置MSMQ。
 
-有关[MSMQ配置说明](https://github.com/DigitalPlatform/dp2/issues/92)
+有关配置详情请参考文档[MSMQ配置具体说明](https://github.com/DigitalPlatform/dp2/issues/92)
 
 ### 4.8.2 配置MongoDB参数
 
-dp2系统中读者的借阅历史是存储在MongoDB库中的，
+dp2系统有四个库都是mongodb数据库：【数据库】属性页的“预约到书”、“违约金”、“出版者”、“消息”四个库。安装mongodb完成后，才能看到这四个库。另外，读者的借阅历史是存储在MongoDB库中的，没有安装MongoDB将无法看到读者借阅历史。
 
-点击 【自动配置MongoDB参数】， 系统配置MongoDB参数。配置MongoDB的动作实际是library.xml配置文件里面配置访问Mongodb数据库的参数。在之前一定要确保服务器上已经安装了MongoDB。如果没有安装mongodb数据，但这里配置了参数，那么dp2library服务器启动时会报错的。相关文档请参考[不能访问MongoDB时，报ERR002](https://github.com/DigitalPlatform/dp2/issues/149)
+**配置MongoDB参数之前要先确保服务器上已经安装了MongoDB**。MongoDB安装成功后，可以通过【windows管理工具】-【服务】中看到系统启动了MongoDB Server。具体安装步骤可以参考文档[MongoDB的安装](https://github.com/DigitalPlatform/dp2/wiki/MongoDB%E5%AE%89%E8%A3%85%E6%AD%A5%E9%AA%A4)。
+
+确定MongoDB服务启动后，在dp2Installer的dp2Library【创建一个实例】左下角，点击按钮【配置library.xml】-【自动配置MongoDB参数】， 系统配置MongoDB参数。配置MongoDB的动作实际是library.xml配置文件里面配置访问Mongodb数据库的参数。
+
+如果没有安装mongodb数据，但这里配置了参数，那么dp2library服务器启动时会报错。相关文档请参考[不能访问MongoDB时，报ERR002](https://github.com/DigitalPlatform/dp2/issues/149)
     
 按【确定】按钮，回到“实例设置”对话框。此时dp2instlaler框架窗口中的背景上显示安装一些文件。   
 
-### 4.9 创建书目录，      
-在实例设置界面，配置完实例后，点击【关闭】按钮，弹出询问对放框，询问是否自动创建4个书目库，
+## 4.9 创建书目录，      
+在实例设置界面配置完实例后，点击【关闭】按钮，系统弹出对话框询问是否自动创建4个书目库，
 * 选择【否】，对话框关闭，dp2instlaler安装完成，系统不会自动创建基础库，此时登录内务查看数据库是空的，没有数据库。
-* 选择【是】，系统自动创建基础数据库，在创建数据库中，会弹出登录对话框，输入dp2library的supervisor帐号密码  点【确定】，此时dp2instlaler框架窗口会显示
-正在配置dp2library实例，需要等待一段时间，如果出现【未响应】请耐心等待，一段时间后目录就创建好了，框架窗口会显示“创建初始书目库结 束”。         
+* 选择【是】，系统自动创建基础数据库，在创建数据库中，会弹出登录对话框，输入dp2library的supervisor帐号密码  点【确定】，此时dp2instlaler框架窗口会显示正在配置dp2library实例，需要等待一段时间，如果出现【未响应】请耐心等待，一段时间后目录就创建好了，框架窗口会显示“创建初始书目库结 束”。         
 安装完成后，图书馆应用服务器的Windows Service模块已经自动启动起来。用Windows操作系统的“管理工具/服务”可以看到它    
 
 # 五、安装 公共查询（dp2OPAC） 
