@@ -242,7 +242,7 @@ dp2系统有四个库都是mongodb数据库：【数据库】属性页的“预�
 
 如果没有为opac设定默认网页，需要在地址后面加上“/searchbiblio.aspx”，否则服务器会不知道前端到底要访问哪个页面。
 
-通过以上配置后，就可以通过浏览器访问到opac了。在浏览器地址栏输入类似地址：“http://localhost/dp2OPAC/”，“localhost”表示服务器在当前电脑，如果使用与当前部署opac的服务器不同的电脑上访问OPAC,localhost需要更改为具体的IP地址；“dp2OPAC”是当前opac实例的虚拟目录名称。
+通过以上配置后，就可以通过浏览器访问到opac了。在浏览器地址栏输入类似地址：“http://localhost/dp2OPAC/”， “localhost”表示服务器在当前电脑，如果使用与当前部署opac的服务器不同的电脑上访问OPAC,localhost需要更改为具体的IP地址；“dp2OPAC”是当前opac实例的虚拟目录名称。
 
 这个地址也可以直接在IIS管理器里面获得（找到【LAPTOP-DOO691N5】-【网站】-【default web site】-右击当前opac名称-【管理应用程序】-【浏览】，默认的浏览器中会自动打开opac地址。记下这个地址）
 
