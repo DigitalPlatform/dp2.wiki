@@ -236,20 +236,20 @@ dp2系统有四个库都是mongodb数据库：【数据库】属性页的“预�
 ### 5.3 创建dp2OPAC实例完成，回到“实例设置”界面。    
  按“关闭”按钮，回到dp2Installer安装实用工具界面，框架信息里显示 安装dp2OPAC结束。
 
-### 5.4 启用IIS
-
-在dp2Installer点击菜单 dp2OPAC/工具/启用IIS，整个过程耗费的时间可能较长，请耐心等待，框架信息里显示 结束启用 IIS，表示IIS启用成功 
-
-### 5.5 在IIS里设定默认页面
+### 5.4 在IIS里设定默认页面
 
 详细配置可以参考[文档]：https://github.com/DigitalPlatform/dp2/issues/334    
 
 如果没有为opac设定默认网页，需要在地址后面加上“/searchbiblio.aspx”，否则服务器会不知道前端到底要访问哪个页面。
 
-### 5.6 配置计数器
+通过以上配置后，就可以通过浏览器访问到opac了。在浏览器地址栏输入类似地址：“http://localhost/dp2OPAC/”，“localhost”表示服务器在当前电脑，如果使用与当前部署opac的服务器不同的电脑上访问OPAC,localhost需要更改为具体的IP地址；“dp2OPAC”是当前opac实例的虚拟目录名称。
+
+这个地址也可以直接在IIS管理器里面获得（找到【LAPTOP-DOO691N5】-【网站】-【default web site】-右击当前opac名称-【管理应用程序】-【浏览】，默认的浏览器中会自动打开opac地址。记下这个地址）
+
+### 5.5 配置计数器
 详细配置参见文档[OPAC 页面计数功能的实现和重置](https://github.com/DigitalPlatform/dp2/issues/285)
 
-### 5.7 配置OPAC显示名称
+### 5.6 配置OPAC显示名称
 打开dp2installer-dp2OPAC-打开数据文件夹
 在opac_data目录中找到 webui.xml文件，修改libraries节点如下：
 ```
@@ -263,7 +263,7 @@ dp2系统有四个库都是mongodb数据库：【数据库】属性页的“预�
 ```
 如果是配分馆名称，code属性值是分馆代码。
 
-### 5.8 创建书评栏目缓存文件
+### 5.7 创建书评栏目缓存文件
 用supervisor帐号登录OPAC，在【书评】界面下方有一个【创建栏目存储】按钮，点此按钮创建栏目缓存。[如何创建书评缓存](https://github.com/DigitalPlatform/dp2/issues/362)
 
 ```
@@ -277,7 +277,7 @@ sort end. time=00:00:00
 
 `装载栏目存储时出错: Attach 文件 C:\标准版服务器\instance3\opac_data\column\comment 和索引失败 :未能找到文件“C:\标准版服务器\instance3\opac_data\column\comment”`
 
-### 5.9 测试访问opac，看看是不是正常访问
+### 5.9 再测试访问opac，看看是不是正常访问
 
 配置了默认网页后，用服务器本机访问opac时，在浏览器中输入的opac地址类似于“http://localhost/dp2OPAC/”
 
