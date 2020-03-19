@@ -240,10 +240,16 @@ dp2系统有四个库都是mongodb数据库：【数据库】属性页的“预�
 
 在dp2Installer点击菜单 dp2OPAC/工具/启用IIS，整个过程耗费的时间可能较长，请耐心等待，框架信息里显示 结束启用 IIS，表示IIS启用成功 
 
-### 5.5 配置计数器
+### 5.5 在IIS里设定默认页面
+
+详细配置可以参考[文档]：https://github.com/DigitalPlatform/dp2/issues/334    
+
+如果没有为opac设定默认网页，需要在地址后面加上“/searchbiblio.aspx”，否则服务器会不知道前端到底要访问哪个页面。
+
+### 5.6 配置计数器
 详细配置参见文档[OPAC 页面计数功能的实现和重置](https://github.com/DigitalPlatform/dp2/issues/285)
 
-### 5.6 配置OPAC显示名称
+### 5.7 配置OPAC显示名称
 打开dp2installer-dp2OPAC-打开数据文件夹
 在opac_data目录中找到 webui.xml文件，修改libraries节点如下：
 ```
@@ -256,12 +262,6 @@ dp2系统有四个库都是mongodb数据库：【数据库】属性页的“预�
 </libraries>
 ```
 如果是配分馆名称，code属性值是分馆代码。
-
-### 5.7 在IIS里设定默认页面
-
-详细配置可以参考[文档]：https://github.com/DigitalPlatform/dp2/issues/334    
-
-如果没有为opac设定默认网页，需要在地址后面加上“/searchbiblio.aspx”，否则服务器会不知道前端到底要访问哪个页面。
 
 ### 5.8 创建书评栏目缓存文件
 用supervisor帐号登录OPAC，在【书评】界面下方有一个【创建栏目存储】按钮，点此按钮创建栏目缓存。[如何创建书评缓存](https://github.com/DigitalPlatform/dp2/issues/362)
