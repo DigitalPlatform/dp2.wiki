@@ -246,6 +246,8 @@ dp2系统有四个库都是mongodb数据库：【数据库】属性页的“预�
 
 这个地址也可以直接在IIS管理器里面获得（找到【LAPTOP-DOO691N5】-【网站】-【default web site】-右击当前opac名称-【管理应用程序】-【浏览】，默认的浏览器中会自动打开opac地址。记下这个地址）
 
+_注：如果访问opac报错码为404，要注意检查opac实例是否正常启动，同时检查IIS管理器里面【default web site】是否正常启动。_
+
 ### 5.5 配置计数器
 详细配置参见文档[OPAC 页面计数功能的实现和重置](https://github.com/DigitalPlatform/dp2/issues/285)
 
