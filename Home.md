@@ -31,6 +31,7 @@
   * [MongoDB安装步骤](MongoDB安装步骤)
   * [dp2标准版服务器安装（使用 SQL SERVER 2017 Develop）](https://github.com/DigitalPlatform/dp2/issues/416?tdsourcetag=s_pcqq_aiomsg)
   * [[服务器多实例安装]]
+  * [如何安装穿透服务模块dp2router](https://github.com/DigitalPlatform/chord/wiki/%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85%E7%A9%BF%E9%80%8F%E6%9C%8D%E5%8A%A1%E6%A8%A1%E5%9D%97dp2router)
   * [Microsoft .NET Framework 下载](https://github.com/DigitalPlatform/dp2/issues/121)
   * [SQL SERVER 2017 Develop下载与安装 ](https://github.com/DigitalPlatform/dp2/issues/417)
   * [[如何卸载MongoDB]]
