@@ -217,12 +217,12 @@ dp2系统有四个库都是mongodb数据库：【数据库】属性页的“预�
 ## 安装步骤：   
 
 ### 5.1 在dp2Installer点击菜单 dp2OPAC/安装dp2OPAC，弹出“实例设置”对话框，按“新增”按钮。   
-如果服务器上只有一个实例，虚拟目录名可以保持不变，直接设置数据目录；如果服务器上配置了多个实例，虚拟目录名要注意设置为易于辨识的名字，并且最好和对应的dp2kernel和dp2library虚拟目录名保持一致(虚拟目录一定要设置为英文名称)，以便后续维护。
+虚拟目录名一般直接设置为**可以辨识的英文形式的图书馆名称**；如果服务器上配置了多个实例，虚拟目录名要注意区分，并且最好和对应的dp2kernel和dp2library的实例名相对应，以便后续维护。
    
 ### 5.2 设置数据目录。
 如果只有一个实例，建议设置为类似“c:\dp2\实例名\opac_data”的形式。
 
-如果服务器上配置了多个实例，要注意讲当前实例的opac_data子目录要与对应的kernel_data和library_data放在同一子目录下。配置的时候建议从实际目录位置拷贝路径来设置。
+如果服务器上配置了多个实例，要注意将当前实例的opac_data子目录要与对应的kernel_data和library_data放在同一子目录下。配置的时候建议从实际目录位置拷贝路径来设置。
  
 ### 5.3 设置dp2Library服务器信息
 需要按【dp2Library服务器】右边的【...】按钮，在弹出的【请指定安装参数】对话框：   
@@ -242,16 +242,32 @@ dp2系统有四个库都是mongodb数据库：【数据库】属性页的“预�
 
 如果没有为opac设定默认网页，需要在地址后面加上“/searchbiblio.aspx”，否则服务器会不知道前端到底要访问哪个页面。
 
-通过以上配置后，就可以通过浏览器访问到opac了。在浏览器地址栏输入类似地址：“http://localhost/dp2OPAC/”， “localhost”表示服务器在当前电脑，如果使用与当前部署opac的服务器不同的电脑上访问OPAC,localhost需要更改为具体的IP地址；“dp2OPAC”是当前opac实例的虚拟目录名称。
+通过以上配置后，就可以通过浏览器访问到opac了。
 
-这个地址也可以直接在IIS管理器里面获得（找到【LAPTOP-DOO691N5】-【网站】-【default web site】-右击当前opac名称-【管理应用程序】-【浏览】，默认的浏览器中会自动打开opac地址。记下这个地址）
+在IIS管理器里面找到【LAPTOP-DOO691N5】-【网站】-【default web site】-右击当前opac名称-【管理应用程序】-【浏览】，默认的浏览器中会自动打开opac地址。记下这个地址。
+
+OPAC地址类形式为`http://localhost/dp2OPAC/`， “localhost”表示服务器在当前电脑(如果使用与当前部署opac的服务器不同的电脑上访问OPAC,localhost需要更改为部署OPAC机器的IP地址)；“dp2OPAC”是当前opac实例的虚拟目录名称。
 
 _注：如果访问opac报错码为404，要注意检查opac实例是否正常启动，同时检查IIS管理器里面【default web site】是否正常启动。_
 
-### 5.5 配置计数器
+### 5.5 创建书评栏目缓存文件
+用**supervisor**帐号登录OPAC，在【书评】界面有文字提示“尚未创建栏目缓存”，点击【创建栏目存储】按钮，并在【是否确定创建栏目缓存】的提示框上点击【确定】，系统跳转显示创建栏目缓存的处理步骤的信息，如下,表示创建完成。
+```
+--- begin search ...
+search end. hitcount=0, time=00:00:00.1836669
+--- begin sort ...
+sort end. time=00:00:00.0019316
+完成
+```
+
+此步如果跳过，OPAC日志会有装载栏目存储时出错的提示。
+
+`装载栏目存储时出错: Attach 文件 C:\标准版服务器\instance3\opac_data\column\comment 和索引失败 :未能找到文件“C:\标准版服务器\instance3\opac_data\column\comment”`
+
+### 5.6 配置计数器
 详细配置参见文档[OPAC 页面计数功能的实现和重置](https://github.com/DigitalPlatform/dp2/issues/285)
 
-### 5.6 配置OPAC显示名称
+### 5.7 配置OPAC显示名称
 打开dp2installer-dp2OPAC-打开数据文件夹
 在opac_data目录中找到 webui.xml文件，修改libraries节点如下：
 ```
@@ -265,35 +281,15 @@ _注：如果访问opac报错码为404，要注意检查opac实例是否正常�
 ```
 如果是配分馆名称，code属性值是分馆代码。
 
-### 5.7 创建书评栏目缓存文件
-用supervisor帐号登录OPAC，在【书评】界面下方有一个【创建栏目存储】按钮，点此按钮创建栏目缓存。[如何创建书评缓存](https://github.com/DigitalPlatform/dp2/issues/362)
+### 5.8 再测试访问opac，看看是不是正常访问
 
-```
---- begin search ...
-search end. hitcount=0, time=00:00:00.0156643
---- begin sort ...
-sort end. time=00:00:00
-完成
-```
-此步如果跳过，OPAC日志会有装载栏目存储时出错的提示。
+再次在浏览器里访问opac地址，确认所配置的计数器，图书馆名称是否显示正常，并点击【书评】标签，看看这个页面是否也正常显示。
 
-`装载栏目存储时出错: Attach 文件 C:\标准版服务器\instance3\opac_data\column\comment 和索引失败 :未能找到文件“C:\标准版服务器\instance3\opac_data\column\comment”`
-
-### 5.9 再测试访问opac，看看是不是正常访问
-
-配置了默认网页后，用服务器本机访问opac时，在浏览器中输入的opac地址类似于“http://localhost/dp2OPAC/”
-
-“localhost”表示服务器在当前电脑，如果使用与当前部署opac的服务器不同的电脑上访问OPAC,localhost需要更改为具体的IP地址。
-“dp2OPAC”是当前opac实例的虚拟目录名称。
-“searchbiblio.aspx”是给定了一个默认访问页面。
-
-点击【书评】标签，看看这个页面是否也正常显示。
-
-### 5.10 在服务器上检查OPAC日志是否存在异常信息
+### 5.9 在服务器上检查OPAC日志是否存在异常信息
 
 在dp2Installer工具里，点击菜单【dp2OPAC】-【打开数据文件夹】-选择需要的实例，即可进入对应实例的数据文件夹-【log】-查看最新日期的日志文件就行。如果里面有error信息，则表示系统有异常。
 
-### 5.11 如果OPAC日志显示opac.xml访问被拒绝，需要给OPAC数据目录添加IIS应用池权限
+### 5.10 如果OPAC日志显示opac.xml访问被拒绝，需要给OPAC数据目录添加IIS应用池权限
 
 详情参考文档[如何给OPAC数据目录添加IIS应用池权限](https://github.com/DigitalPlatform/dp2/issues/276)
 
