@@ -1,5 +1,5 @@
 * [[dp2Circulation更新记录]]
-* [[dp2Library/dp2Libraryxe更新记录]]
+* [[dp2Library与dp2Libraryxe功能更新记录]]
 * [[dp2SSL更新记录]]
 * [[dp2-RFID中心更新记录]]
 * [[dp2-人脸中心更新记录]]
