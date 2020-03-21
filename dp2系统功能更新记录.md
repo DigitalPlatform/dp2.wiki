@@ -2,3 +2,4 @@
 * [[dp2Library/dp2Libraryxe功能更新记录]]
 * [[dp2SSL功能更新记录]]
 * [[dp2-RFID功能更新记录]]
+* [[公众号功能更新记录]]
