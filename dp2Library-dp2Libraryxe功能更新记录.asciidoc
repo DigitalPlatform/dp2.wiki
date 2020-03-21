@@ -1,10 +1,12 @@
 2020/3/20-23:07 dp2libraryxe 和 dp2installer 更新了。最新版本 dp2library 模块使用了 mongodb 新版的 driver，可以支持最新版的 mongodb。
-这个最新版本还给 dp2opac 安装部分的 opac_app.zip 添加了前一段版本中丢失的子目录和文件。
-> 注意检查 column.aspx 页面，看看前几天发现的报错是否已经解决了。
+
+这个最新版本还给 dp2opac 安装部分的 opac_app.zip 添加了前一段版本中丢失的子目录和文件。注意检查 column.aspx 页面，看看前几天发现的报错是否已经解决了。   
 验证结果：新版本dp2installer安装的opac，点 书评 菜单到column.aspx页面正常。
 
-dp2installer 安装 dp2OPAC 的时候，会自动为虚拟目录添加默认页面参数(不再需要手动添加)，和 dp2libraryxe 一样了。
+dp2installer 安装 dp2OPAC 的时候，会自动为虚拟目录添加默认页面参数(不再需要手动添加)，和 dp2libraryxe 一样了。   
 验证结果：新版本dp2installer安装的opac已自动添加默认页面searchbiblio.aspx。
+
+***
 
 2018/12/05 21:47:56 最新版 dp2library 和 dp2OPAC 中，可以经过适当配置，让 dp2OPAC 的全体访问者不能检索到书目库中的内部出版物。
 https://github.com/DigitalPlatform/dp2/issues/234
