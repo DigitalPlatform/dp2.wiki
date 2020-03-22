@@ -11,7 +11,7 @@
 然后点击【维护】-【打开浏览器访问 dp2OPAC】，看看可否正常访问。
 如果不行，点击【维护】-【重新安装 dp2OPAC数据目录和应用程序目录】命令。
 
-以上安装完毕之后，重启单机版服务器。
+**以上安装完毕之后，重启单机版服务器。**
 然后在浏览器里输入单机版OPAC的URL后面加上一段“/searchbiblio.aspx”。
 比如，OPAC本身URL为:http://localhost:8081/dp2OPAC， 输入为:http://localhost:8081/dp2OPAC/searchbiblio.aspx
 
