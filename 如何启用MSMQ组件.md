@@ -11,7 +11,7 @@
 
 推荐采用第一种办法手动启动，自动启动存在启动不成功的现象。
 
-是在dp2installer程序中，点击菜单dp2library/工具/启动MSMQ。
+在dp2installer程序中，点击菜单【dp2library】/【工具】/【启动MSMQ】。
 在dp2install里启动MSMQ成功会显示如下信息
 ```
 *** 开始启用 MSMQ ***
