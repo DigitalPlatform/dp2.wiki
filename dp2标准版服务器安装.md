@@ -184,6 +184,8 @@ rest.http 和 basic.http 差不多。主要是通讯包格式有些风格上的�
 
 在dp2Installer的dp2Library【创建一个实例】左下角，点击按钮【配置library.xml】，选择【自动配置MSMQ参数】，系统自动在library.xml配置文件里配置MSMQ。
 
+注：如果需要删除library.xml中有关MSMQ的配置，可以在这里点击【自动配置MSMQ参数】的同时，按住ctrl。
+
 有关配置详情请参考文档[MSMQ配置具体说明](https://github.com/DigitalPlatform/dp2/issues/92)
 
 ### 4.8.2 配置MongoDB参数
