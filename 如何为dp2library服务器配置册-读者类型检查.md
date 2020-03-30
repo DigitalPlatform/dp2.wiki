@@ -4,14 +4,11 @@
 
 用户通过dp2 内务访问服务器后，点击【功能】-【系统维护】-【系统管理窗】-【内核】-【！】-【library.xml】，在library.xml配置文件的root根元素下配置以下代码：
 
-检查册类型代码为：
+配置代码为：
 ```
 verifyBookType= "true" verifyReaderType= "true"
 ```
-检查读者类型代码为：
-```
-verifyBookType= "true" verifyReaderType= "true"
-```
+第一个配置表示图书类型检查，第二个配置表示读者类型检查。
 
 配置完后，要重启内务，再次进入服务器，以检查配置是否有误。如果配置有误，进入时系统会报错。
 
