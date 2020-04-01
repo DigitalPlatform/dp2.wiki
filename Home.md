@@ -92,6 +92,7 @@
   * [[如何创建SIP2账户]]
   * [[如何新增馆藏地并设置是否参与流通]]
   * [馆藏地命名说明](https://github.com/DigitalPlatform/dp2/issues/216)
+  * [[已配置的馆藏地无法在排架体系中显示该怎么办]]
   * [规范记录](https://github.com/DigitalPlatform/dp2/issues/156)
   * [[如何配置排架体系]]
   * [刊现刊的固定架位号怎么设置](https://github.com/DigitalPlatform/dp2/issues/31)
