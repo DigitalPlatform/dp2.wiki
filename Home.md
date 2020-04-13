@@ -136,6 +136,7 @@
 
   * [读者管理以及相关问题处理](https://github.com/DigitalPlatform/dp2/wiki/%E8%AF%BB%E8%80%85%E7%AE%A1%E7%90%86%E4%BB%A5%E5%8F%8A%E7%9B%B8%E5%85%B3%E9%97%AE%E9%A2%98%E5%A4%84%E7%90%86)
   * [图书管理以及相关问题处理 包含书目与册相关文档](https://github.com/DigitalPlatform/dp2/wiki/%E5%9B%BE%E4%B9%A6%E7%AE%A1%E7%90%86%E4%BB%A5%E5%8F%8A%E7%9B%B8%E5%85%B3%E9%97%AE%E9%A2%98%E5%A4%84%E7%90%86-%E5%8C%85%E5%90%AB%E4%B9%A6%E7%9B%AE%E4%B8%8E%E5%86%8C%E7%9B%B8%E5%85%B3%E6%96%87%E6%A1%A3)
+  * [[书目查重相关文档]]
   * [关于图书流通以及流通管理方面的文档](https://github.com/DigitalPlatform/dp2/wiki/%E5%85%B3%E4%BA%8E%E5%9B%BE%E4%B9%A6%E6%B5%81%E9%80%9A%E4%BB%A5%E5%8F%8A%E6%B5%81%E9%80%9A%E7%AE%A1%E7%90%86%E6%96%B9%E9%9D%A2%E7%9A%84%E6%96%87%E6%A1%A3)
   * [打印标签和读者证](https://github.com/DigitalPlatform/dp2/wiki/%E6%89%93%E5%8D%B0%E6%A0%87%E7%AD%BE%E5%92%8C%E8%AF%BB%E8%80%85%E8%AF%81%E7%9B%B8%E5%85%B3%E6%96%87%E6%A1%A3%E6%B8%85%E5%8D%95)
   * [制作导入文件 并在内务导入以实现批量检索](https://github.com/DigitalPlatform/dp2/issues/429)
@@ -150,12 +151,6 @@
   * [恢复数据异常的书目或读者信息](https://github.com/DigitalPlatform/dp2/issues/454)
  
 * dp2内务--图书订购验收--基础操作（二级）
-  * [如何处理系统中的重复记录-issue186](https://github.com/DigitalPlatform/dp2/issues/186)
-  * [[如何配置查重方案]]
-  * [[关于修改或删除书目库后查重方案设置中相关缺省关系的说明]]
-  * [[如何为老数据配置997字段]]
-  * [[如何书目查询窗配置“查重键”检索点]]
-  * [[如何配置查重空间参数]]
   * [[dp2系统图书订购验收流程]]
   * [[如何进行书目查重]]
   * [[图书订购-创建订购记录]]
