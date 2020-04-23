@@ -128,7 +128,7 @@
   * [dp2Circulation 打印验收单窗如何定制统计页](内务-打印验收单-窗口)
   * [dp2Circulation 打印财产帐窗](内务-打印财产帐-窗口)
   * [如何恢复数据异常的书目或读者信息](https://github.com/DigitalPlatform/dp2/issues/454)
-  * [[脚本集锦]]
+
 
 * dp2内务--基础操作（一级）
 
@@ -196,6 +196,7 @@
 * API--二次开发
   * [dp2library API 调用指南](https://github.com/DigitalPlatform/dp2/issues/537)
   * [dp2Library API 大全](dp2Library-API-大全)
+  * [[脚本集锦]]
   * [[dp2library通道管理]]
   * [一卡通读者数据同步程序接入dp2正式系统注意事项 ](https://github.com/DigitalPlatform/dp2/issues/358)
   * [hacking dp2OPAC](hacking-dp2OPAC)
