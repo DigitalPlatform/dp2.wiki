@@ -128,9 +128,7 @@
   * [dp2Circulation 打印验收单窗如何定制统计页](内务-打印验收单-窗口)
   * [dp2Circulation 打印财产帐窗](内务-打印财产帐-窗口)
   * [如何恢复数据异常的书目或读者信息](https://github.com/DigitalPlatform/dp2/issues/454)
-  * [脚本：修改馆藏地脚本](https://github.com/DigitalPlatform/dp2/wiki/Home/_edit)
-  * [脚本：在列举值中增加或清除一个值](https://github.com/DigitalPlatform/dp2/issues/229)
-  * [批处理脚本](https://github.com/DigitalPlatform/dp2/wiki/%E6%89%B9%E5%A4%84%E7%90%86%E8%84%9A%E6%9C%AC)
+  * [[脚本集锦]]
 
 * dp2内务--基础操作（一级）
 
