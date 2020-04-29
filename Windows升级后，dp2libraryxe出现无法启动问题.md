@@ -11,6 +11,6 @@
 1. 在电脑开始菜单打开【运行】，输入“regedit”，点【确定】。打开【注册表编辑器】，找到下面路径
 `HKEY_CURRENT_USER\Software\Classes\Software\Microsoft\Windows\CurrentVersion\Deployment\SideBySide`
 
-2. 将SideBySide文件删除。注意，删除后这个文件夹下面的文件都需要重新安装，所有删除前先确认所有文件是否可以直接删除。
+2. 将SideBySide整个节点删除。删除先备份相关dp2实例的数据目录。
 
-3. 删除SideBySide文件后，重新下载安装dp2libraryxe，安装成功，可以正常使用。
+3. 删除SideBySide节点后，重新下载安装dp2libraryxe，安装成功，可以正常使用。如需安装其它dp2软件，也需要先卸载再重装。
