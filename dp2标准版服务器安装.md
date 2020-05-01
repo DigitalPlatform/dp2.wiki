@@ -238,6 +238,10 @@ dp2系统有四个库都是mongodb数据库：【数据库】属性页的“预�
  按“确定”按钮，系统创建dp2OPAC实例。      
  按“关闭”按钮，回到dp2Installer安装实用工具界面，框架信息里显示 安装dp2OPAC结束。
 
+在IIS管理器里面找到【LAPTOP-DOO691N5】-【网站】-【default web site】-右击当前opac名称-【管理应用程序】-【浏览】，默认的浏览器中会自动打开opac地址。记下这个地址。
+
+OPAC地址类形式为`http://localhost/dp2OPAC/`， “localhost”表示服务器在当前电脑(如果使用与当前部署opac的服务器不同的电脑上访问OPAC,localhost需要更改为部署OPAC机器的IP地址)；“dp2OPAC”是当前opac实例的虚拟目录名称。
+
 ### 5.4 在IIS里设定默认页面（2020年4月dp2系统升级后，此步不需手动配置）
 
 详细配置可以参考[文档]：https://github.com/DigitalPlatform/dp2/issues/334    
@@ -245,10 +249,6 @@ dp2系统有四个库都是mongodb数据库：【数据库】属性页的“预�
 如果没有为opac设定默认网页，需要在地址后面加上“/searchbiblio.aspx”，否则服务器会不知道前端到底要访问哪个页面。
 
 通过以上配置后，就可以通过浏览器访问到opac了。
-
-在IIS管理器里面找到【LAPTOP-DOO691N5】-【网站】-【default web site】-右击当前opac名称-【管理应用程序】-【浏览】，默认的浏览器中会自动打开opac地址。记下这个地址。
-
-OPAC地址类形式为`http://localhost/dp2OPAC/`， “localhost”表示服务器在当前电脑(如果使用与当前部署opac的服务器不同的电脑上访问OPAC,localhost需要更改为部署OPAC机器的IP地址)；“dp2OPAC”是当前opac实例的虚拟目录名称。
 
 _注：如果访问opac报错码为404，要注意检查opac实例是否正常启动，同时检查IIS管理器里面【default web site】是否正常启动。_
 
