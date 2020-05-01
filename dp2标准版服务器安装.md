@@ -238,7 +238,7 @@ dp2系统有四个库都是mongodb数据库：【数据库】属性页的“预�
  按“确定”按钮，系统创建dp2OPAC实例。      
  按“关闭”按钮，回到dp2Installer安装实用工具界面，框架信息里显示 安装dp2OPAC结束。
 
-### 5.4 在IIS里设定默认页面
+### 5.4 在IIS里设定默认页面（2020年4月dp2系统升级后，此步不需手动配置）
 
 详细配置可以参考[文档]：https://github.com/DigitalPlatform/dp2/issues/334    
 
