@@ -1,4 +1,5 @@
 * dp2OPAC公共查询系统--配置
+  * [如何修改OPAC的登录方式](https://github.com/DigitalPlatform/dp2/issues/684)
   * [[OPAC检索数据库配置]]
   * [OPAC检索数据库选择“全部”，检索结果中的书目数据库排序是否可以调整](https://github.com/DigitalPlatform/dp2/issues/274)
   * [OPAC浏览功能](https://github.com/DigitalPlatform/dp2/issues/275)
