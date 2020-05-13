@@ -3,6 +3,7 @@
   * [[OPAC检索数据库配置]]
   * [OPAC检索数据库选择“全部”，检索结果中的书目数据库排序是否可以调整](https://github.com/DigitalPlatform/dp2/issues/274)
   * [OPAC浏览功能](https://github.com/DigitalPlatform/dp2/issues/275)
+  * [如何在 dp2OPAC 中启用读者荐购书目库](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8-dp2OPAC-%E4%B8%AD%E5%90%AF%E7%94%A8%E8%AF%BB%E8%80%85%E8%8D%90%E8%B4%AD%E4%B9%A6%E7%9B%AE%E5%BA%93)
   * [如何修改opac中用户的名称](https://github.com/DigitalPlatform/dp2/issues/304)
   * [OPAC中使用统计报表的详细步骤](https://github.com/DigitalPlatform/dp2/issues/188)
   * [dp2OPAC opac.xml 配置指南](dp2OPAC-opac.xml-配置指南)
