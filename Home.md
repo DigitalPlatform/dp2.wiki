@@ -81,6 +81,8 @@
   * [[如何查看操作日志]]
   * [[如何用操作日志恢复系统]]
   * [[如何修复操作日志]]
+  * [如何导出读者xml数据](https://github.com/DigitalPlatform/dp2/issues/691)
+  * [https://github.com/DigitalPlatform/dp2/issues/691](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E5%AF%BC%E5%87%BA%E5%8C%85%E5%90%AB%E4%B9%A6%E7%9B%AE%E8%AE%B0%E5%BD%95%E5%92%8C%E5%86%8C%E8%AE%B0%E5%BD%95%E7%9A%84bdf%E6%A1%A3)
 
 * dp2library应用服务器基础配置--管理员（一级）
   * [[更新云服务器配置文件注意事项]]
