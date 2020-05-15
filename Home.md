@@ -142,6 +142,7 @@
   * [[如何输出新书通报]]
   * [[如何查看操作日志]]
   * [内务Z39.50检索功能-使用指南](https://github.com/DigitalPlatform/dp2/issues/376)
+  * [Z39.50检索 报未找到文件zerver.xml如何处理](https://github.com/DigitalPlatform/dp2/wiki/Z39.50%E6%A3%80%E7%B4%A2-%E6%8A%A5%E6%9C%AA%E6%89%BE%E5%88%B0%E6%96%87%E4%BB%B6zerver.xml)
   * [[如何打印出纳流水]]
   * [dp2系统现有批处理和统计方案](https://github.com/DigitalPlatform/dp2/issues/382)
   * [OPAC基础操作](https://github.com/DigitalPlatform/dp2/wiki/OPAC%E5%9F%BA%E7%A1%80%E6%93%8D%E4%BD%9C)
