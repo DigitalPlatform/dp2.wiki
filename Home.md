@@ -119,7 +119,7 @@
   * [dp2Library 如何进行押金管理](https://github.com/DigitalPlatform/dp2/issues/243)
   * [dp2Library 如何设置图书预约](https://github.com/DigitalPlatform/dp2/issues/277)
   * [dp2Circulation 书目查询窗](内务-书目查询-窗口)
-  * [dp2Circulation 如何在实体查询窗新增检索点](https://github.com/DigitalPlatform/dp2/issues/198)
+  * [dp2Circulation 如何新增检索点](https://github.com/DigitalPlatform/dp2/issues/198)
   * [dp2Circulation 打印订单窗](内务-打印订单-窗口)
   * [dp2Circulation 如何让打印订单显示自定义的栏目](https://github.com/DigitalPlatform/dp2/issues/269)
   * [系统配置：dp2内务打印订单内容中添加题名，作者，出版时间内容](https://github.com/DigitalPlatform/dp2/issues/71)
