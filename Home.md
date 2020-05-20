@@ -50,7 +50,6 @@
   * [如何部署Z39.50服务器](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
   * [通过dp2Installer升级dp2服务器模块](https://github.com/DigitalPlatform/dp2/issues/194)
   * [如何卸载dp2服务器模块](https://github.com/DigitalPlatform/dp2/issues/227)
-  * [如何迁移服务器](https://github.com/DigitalPlatform/dp2/issues/230)
   * [dp2installer 升级过程中，长时间卡在等待 kernel service 停止的阶段 的处理办法](https://github.com/DigitalPlatform/dp2/issues/266)
   * [如何解决服务器升级后报未能找到元数据文件“netstandard.dll” 的问题](https://github.com/DigitalPlatform/dp2/issues/329)
   * [[dp2系统采用.netframework 4.7.2模块后的升级注意事项]]
@@ -216,7 +215,8 @@
   * [[书目转储文件格式]]
   * [将其他系统的数据转入dp2系统的操作步骤](https://github.com/DigitalPlatform/dp2/issues/306)
   * [如何导入读者借阅历史](https://github.com/DigitalPlatform/dp2/issues/663)
-  * [数据转移导入到其他服务器中的操作步骤](https://github.com/DigitalPlatform/dp2/wiki/%E4%BB%8Edp2%E5%86%85%E5%8A%A1%E4%B8%AD%E5%AF%BC%E5%87%BA%E7%9A%84%E6%95%B0%E6%8D%AE%E8%BD%AC%E7%A7%BB%E5%AF%BC%E5%85%A5%E5%88%B0%E5%85%B6%E4%BB%96%E6%9C%8D%E5%8A%A1%E5%99%A8%E4%B8%AD%E7%9A%84%E6%93%8D%E4%BD%9C%E6%AD%A5%E9%AA%A4)
+  * [从dp2服务器上转移数据到其他dp2服务器中的操作步骤](https://github.com/DigitalPlatform/dp2/wiki/%E4%BB%8Edp2%E5%86%85%E5%8A%A1%E4%B8%AD%E5%AF%BC%E5%87%BA%E7%9A%84%E6%95%B0%E6%8D%AE%E8%BD%AC%E7%A7%BB%E5%AF%BC%E5%85%A5%E5%88%B0%E5%85%B6%E4%BB%96%E6%9C%8D%E5%8A%A1%E5%99%A8%E4%B8%AD%E7%9A%84%E6%93%8D%E4%BD%9C%E6%AD%A5%E9%AA%A4)
+  * [如何迁移dp2服务器](https://github.com/DigitalPlatform/dp2/issues/230)
 
 * 安全策略
   * [[读者记录密码安全策略]]
