@@ -162,6 +162,8 @@
 
 * dp2内务--期刊管理
   * [期刊订购](https://github.com/DigitalPlatform/dp2/wiki/%E6%9C%9F%E5%88%8A%E8%AE%A2%E8%B4%AD)
+  * [创建期格](https://github.com/DigitalPlatform/chord/wiki/%E6%9C%9F%E5%88%8A%E6%93%8D%E4%BD%9C-%E5%88%9B%E5%BB%BA%E6%9C%9F%E6%A0%BC)
+
 
 * dp2内务--基础操作（二级）
   * [[打印标签的一些知识点]]
