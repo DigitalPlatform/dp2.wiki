@@ -99,3 +99,6 @@ http://dp2003.com/sendface/v1/publish.htm
 
 ## dp2mini 馆员备书模块
 http://dp2003.com/dp2mini/v1/publish.htm
+
+## dp2managecenter
+https://dp2003.com/dp2managecenter/v1/publish.htm
