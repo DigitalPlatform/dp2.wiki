@@ -47,6 +47,8 @@ v3:[http://dp2003.com/dp2Catalog/V3/publish.htm](http://dp2003.com/dp2Catalog/V3
 
 ## dp2batch 批处理
 
+v1:[http://dp2003.com/dp2batch/publish.htm](http://dp2003.com/dp2batch/publish.htm)
+
 v2:[http://dp2003.com/dp2Batch/v2/publish.htm](http://dp2003.com/dp2Batch/v2/publish.htm)
 
 v3:[http://dp2003.com/dp2Batch/v3/publish.htm](http://dp2003.com/dp2Batch/v3/publish.htm)
