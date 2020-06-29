@@ -1,4 +1,4 @@
-在dp2内务前端使用导出bdf档功能来导出书目和下属的册记录时，所导出的bdf档中会丢掉图书的在借信息。
+在dp2内务前端可以使用导出 .bdf 文件功能来导出书目和下属的册记录时，所导出的 .bdf 文件中会丢掉图书的在借信息。
 
 如果用户想导出书目和下属册记录的完整信息（包含借阅信息），可以使用dp2batch工具来导出。读者信息的XML文件也可以通过dp2batch来导出，但由于内务【读者查询】窗已有了导出读者信息到XML文件功能，不推荐使用dp2batch来导出。
 
@@ -10,14 +10,14 @@
 
 dp2batch安装地址：http://dp2003.com/dp2Batch/v3/publish.htm
 
-### 2.打开dp2batch，设置导出服务器的dp2kernel地址和账号。
+### 2.打开dp2batch，设置 dp2kernel 服务器的 URL 地址和账号。
 
 点击【文件】-【缺省账户管理...】,进入【服务器地址和缺省账户管理】对话框，点击【新增服务器】，在弹出的【新增服务器地址和缺省账户】对话框里面设置需要导出的dp2kernel服务器地址和账户密码。
 
-标准版服务器的dp2kernel服务器地址可以利用dp2installer安装实用工具来看（在【dp2kernel】-【配置实例】双击目标实例后，在【修改一个实例】对话框的【协议绑定】栏位可以看到，一般以net.pipe开头），单击版服务器地址为“net.pipe://localhost/dp2kernel/xe”。
+标准版的dp2kernel服务器地址可以利用dp2installer(注：在服务器机器上)安装实用工具来看（在【dp2kernel】-【配置实例】双击目标实例后，在【修改一个实例】对话框的【协议绑定】栏位可以看到，一般以net.pipe开头）。(单机版) dp2kernel 服务器地址为“net.pipe://localhost/dp2kernel/xe”。
 
-标准版服务器dp2kernel的账户密码是在安装服务器的时候就设定好的，一般是账户名是root。
-单机版服务器dp2kernel的账户固定为root,密码为空。
+标准版 dp2kernel 的账户密码是在安装服务器的时候就设定好的，一般是账户名是root。
+单机版 dp2kernel 的账户固定为root,密码为空。
 
 <img src='https://user-images.githubusercontent.com/33890036/82036364-6a113580-96d3-11ea-84bb-b3772ebe5e09.png' width='500px'/>
 
