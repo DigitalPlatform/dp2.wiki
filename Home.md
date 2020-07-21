@@ -73,6 +73,7 @@
 
   
 * 备份与恢复--管理员（一级）
+  * [dp2系统备份步骤以及注意事项](https://github.com/DigitalPlatform/dp2/wiki/dp2%E7%B3%BB%E7%BB%9F%E5%A4%87%E4%BB%BD%E6%AD%A5%E9%AA%A4%E4%BB%A5%E5%8F%8A%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
   * [[如何进行系统大备份]]
   * [大备份过程中遇到的报错提示及解决方法](https://github.com/DigitalPlatform/dp2/issues/592#)
   * [如何完整恢复dp2系统](https://github.com/DigitalPlatform/dp2/issues/363)
