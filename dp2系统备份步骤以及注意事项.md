@@ -8,7 +8,7 @@
 ## 2.系统大备份
 大备份是通过dp2内务的【功能】-【系统维护】-【批处理任务窗】启动大备份，然后将系统产生的两个大备份文件拷贝到可靠介质上。用大备份所产生的文件恢复系统，可以让系统的数据恢复到备份时一样的状态。
 
-大备份的具体操作可以查看文档：https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E8%BF%9B%E8%A1%8C%E7%B3%BB%E7%BB%9F%E5%A4%A7%E5%A4%87%E4%BB%BD
+大备份的具体操作可以查看[文档](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E8%BF%9B%E8%A1%8C%E7%B3%BB%E7%BB%9F%E5%A4%A7%E5%A4%87%E4%BB%BD)
 
 大备份过程需要注意的事项有：
 
