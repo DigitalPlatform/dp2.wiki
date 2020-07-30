@@ -163,6 +163,7 @@
   * [[导出订购到excel档 进行图书订购]]
   * [[图书订购-打印订单]]
   * [[图书验收]]
+  * [分库模式下的订购验收](https://github.com/DigitalPlatform/dp2/issues/718)
 
 * dp2内务--期刊管理
   * [期刊订购](https://github.com/DigitalPlatform/dp2/wiki/%E6%9C%9F%E5%88%8A%E8%AE%A2%E8%B4%AD)
