@@ -1,4 +1,4 @@
-数字平台的服务工程师在为用户服务过程中，可以利用dp2Commander 远程重启用户的书柜系统，从而提供必要的技术支持。
+数字平台的服务工程师在为用户服务过程中，可以利用dp2Commander 远程重启用户的书柜系统（只有绿色版dp2 SSL才能启动，clickonce方式安装的dp2SSL无法用dp2Commander 远程重启），从而提供必要的技术支持。
 
 ## dp2Commander的安装
 
@@ -11,28 +11,33 @@ http://dp2003.com/dp2commander/dp2commander.zip
 
 1) 将 .zip 文件展开到一个目录，例如 c:\dp2Commander 下。这个路径后面在windows命令提示符窗口会用到，并**确保路径全部为英文字符。**
 
-2) 用“以管理员身份运行”方式打开一个 Windows 命令提示符窗口。
-
-点windows图标右侧的放大镜按钮，输入cmd，搜索到 Windows 命令提示符窗口，右击-选择“以管理员身份运行”
+2) 用“以管理员身份运行”方式打开一个 Windows 命令提示符窗口:点windows图标右侧的放大镜按钮，输入cmd，搜索到 Windows 命令提示符窗口，右击-选择“以管理员身份运行”
 
 <img src='https://user-images.githubusercontent.com/33890036/89246607-182adc80-d63e-11ea-9b8b-eecd253cadc5.png' width='300px'/>
 
 3) 在windows命令提示符窗口输入`cd c:\dp2Commander`,这里的“c:\dp2Commander”表示dp2Commander目录的当前路径，进入 c:\dp2Commander 目录；
 
-3) 对 dp2Commander 进行参数配置。
+3) 对 dp2Commander 进行参数配置:在windows命令提示符窗口输入`dp2Commander setting`,执行dp2Commander setting命令。
 
-在windows命令提示符窗口输入`dp2Commander setting`,执行dp2Commander setting命令。
+接下来按照提示一步一步输入信息。顺次需要输入：dp2mserver 服务器 URL(应为 `http://dp2003.com:8083/dp2mserver` )；消息用户名；消息用户密码。
 
-按照提示一步一步输入信息。顺次需要输入：dp2mserver 服务器 URL(应为 `http://dp2003.com:8083/dp2mserver` )；消息用户名；消息用户密码。
 4) 执行 `dp2Commander install` 命令，注意观察所显示的执行结果信息。这一步是把 dp2Commander 安装为 Windows Service 模块；
+
 5) 执行 'dp2Commander start' 命令，注意观察所显示的执行结果信息。这一步是将 Windows Service 启动起来。
 
 至此 dp2Commander 模块安装完成。
 
-常见问题：
-执行 `dp2Commander install` 时报错：
+### 安装过程的常见问题
+
+A.执行 `dp2Commander install` 时报错：
 `The dp2CommanderService service can only be installed as an administrator`
 这是因为没有用管理员身份启动 Windows 命令提示符的缘故。请关闭这个窗口，重新用管理员身份启动。
+
+B.在命令行中执行dp2Commander setting命令，系统提示“A fatal error occurred. The required library hostfxr.dll could not be found”
+![image](https://user-images.githubusercontent.com/33890036/89259473-f68d1d80-d65c-11ea-8746-85433474f2a7.png)
+
+原因：电脑上没有安装 .NET Core 3.1 Runtime。将提示最后一行的以http开头的网址复制到浏览器地址栏，下载安装。要安装Desktop版本。如下图：
+![image](https://user-images.githubusercontent.com/33890036/89259700-71eecf00-d65d-11ea-9501-f06446c24a40.png)
 
 ## 配置优化
 
@@ -72,3 +77,4 @@ http://dp2003.com/dp2commander/dp2commander.zip
 首先需要核实一下消息用户名和密码是否正确。利用 Windows 命令提示符运行 `dp2Commander setting` 命令，可以观察和重新输入 dp2mserver 服务器 URL，消息用户名和消息密码。重新输入以后，注意要重启一下 Windows Service 模块，让新输入的参数生效。
 
 然后，在 dp2Commander 安装目录内的 log 子目录中，检查当天的日志文件，看看里面是否有关于连接消息服务器出错的报错信息。
+
