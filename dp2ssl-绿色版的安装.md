@@ -1,20 +1,25 @@
 
-绿色版具有如下特点：
+### 绿色版dp2SSL具有如下特点：
 
-可以由普通 Windows 用户和 Administrator 用户(Windows Service 的 LocalSystem 身份)来启动。而 ClickOnce 难以被后者启动；
-可以由 dp2ssl 具有的远程管理界面进行重启。包括自动升级后重启新版本。为了便于远程维护用户书柜系统，目前确定用户书柜上使用的的dp2SSL都要用绿色版。
+1.可以由普通 Windows 用户和 Administrator 用户(Windows Service 的 LocalSystem 身份)来启动。而 ClickOnce 难以被后者启动；
 
-日常自动升级；
-安装时加入当前 Windows 用户的 startup 组，当 Windows 操作系统重启后进入桌面时 dp2ssl 可以自动启动；
-适应某些不适合 ClickOnce 安装的场合。
+2.可以由 dp2ssl 具有的远程管理界面进行重启。包括自动升级后重启新版本。
 
-绿色版安装步骤
-dp2ssl 绿色版的安装操作步骤：
+3.安装时加入当前 Windows 用户的 startup 组，当 Windows 操作系统重启后进入桌面时 dp2ssl 可以自动启动；
 
-用浏览器下载 http://dp2003.com/dp2ssl/v1/greensetup.exe 文件到本地。(注：dev 版地址为 http://dp2003.com/dp2ssl/v1_dev/greensetup.exe)
-启动 greensetup.exe，程序会自动安装好绿色版。安装过程将把可执行程序复制到 c:\dp2ssl 子目录。(注：这一步不确定是否要先在电脑上安装 .NET Core 3.1 的 Runtime 模块。greensetup 是用 .NET Core 3.1 开发的)
+4.适应某些不适合 ClickOnce 安装的场合。
+
+为了便于远程维护用户书柜系统，目前确定**用户书柜上使用的的dp2SSL都要用绿色版**。
+
+## 绿色版dp2SSL的安装步骤
+
+dev版地址：http://dp2003.com/dp2ssl/v1_dev/greensetup.exe，先用浏览器下载文件到本地。启动 greensetup.exe，程序会自动安装好绿色版。
+
+安装过程将把可执行程序复制到 c:\dp2ssl 子目录。(注：这一步不确定是否要先在电脑上安装 .NET Core 3.1 的 Runtime 模块。greensetup 是用 .NET Core 3.1 开发的)
+
 .NET Core 3.1 的 Runtime 在这里下载：
 https://dotnet.microsoft.com/download/dotnet-core/3.1
+
 选择页面右侧的“Desktop Runtime 3.1.5”下载。(它包含了 .NET Core Runtime，不需再下载后者)
 
 如果当前电脑以前曾经安装过 dp2ssl 的 ClickOnce 版本，则安装绿色 dp2ssl 过程中，会自动把原先版本在 Windows 当前用户目录下的 dp2ssl 子目录(称为用户文件夹)复制到 c:\programdata\dp2\dp2ssl 下，并且会在原先用户文件夹中创建一个 userDirectoryMask.txt 的文件，这个文件的作用是当 dp2ssl ClickOnce 版本启动的时候探测到它的存在，会警告并退出。
@@ -23,7 +28,7 @@ https://dotnet.microsoft.com/download/dotnet-core/3.1
 
 注意后面为 dp2ssl 进行数据备份的时候，数据已经存储在 c:\programdata\dp2\dp2ssl 这个新位置了。
 
-绿色版自动升级原理
+## 绿色版自动升级原理
 绿色版的 c:\dp2ssl 目录中有两个可执行文件，greensetup.exe 和 dp2ssl.exe。安装为桌面创建的“dp2SSL 自助借还(绿色)”快捷方式，和当前 Windows 用户 startup 命令组里面的快捷方式，都是指向 greensetup.exe 的。
 
 greensetup.exe 每次启动的时候，会进行如下检查：
