@@ -1,4 +1,4 @@
-数字平台的服务工程师在为用户服务过程中，可以利用dp2Commander 远程重启用户的书柜系统（只有绿色版dp2 SSL才能启动，clickonce方式安装的dp2SSL无法用dp2Commander 远程重启），从而提供必要的技术支持。
+数字平台维护人员在为用户服务过程中，可以利用安装在书柜电脑上的dp2Commander 来远程重启用户的书柜系统（只有绿色版dp2 SSL才能启动，clickonce方式安装的dp2SSL无法用dp2Commander 远程重启。所以用户的书柜系统要安装绿色版本的dp2ssl），从而提供必要的技术支持。
 
 ## dp2Commander的安装
 
@@ -7,7 +7,9 @@ http://dp2003.com/dp2commander/dp2commander.zip
 
 安装步骤如下：
 
-确保电脑上安装了 .NET Core 3.1 Runtime；如果没有安装，后面执行程序的时候系统会报错。创建一个 dp2mserver 消息用户(账户)，供 dp2Commander 使用，操作步骤后面另行介绍。
+确保电脑上安装了 .NET Core 3.1 Runtime；如果没有安装，后面执行程序的时候系统会报错（也可以执行过程中安装）。
+
+另外要提前在dp2mserver中创建一个消息用户供 dp2Commander 使用（相当于在dp2commander上部署一个远程会话的账户，维护人员通过与该账户对话来获得书柜的运行情况），操作步骤后面另行介绍。
 
 1) 将 .zip 文件展开到一个目录，例如 c:\dp2Commander 下。这个路径后面在windows命令提示符窗口会用到，并**确保路径全部为英文字符。**
 
@@ -15,7 +17,7 @@ http://dp2003.com/dp2commander/dp2commander.zip
 
 <img src='https://user-images.githubusercontent.com/33890036/89246607-182adc80-d63e-11ea-9b8b-eecd253cadc5.png' width='300px'/>
 
-3) 在windows命令提示符窗口输入`cd c:\dp2Commander`,这里的“c:\dp2Commander”表示dp2Commander目录的当前路径，进入 c:\dp2Commander 目录；
+3) 在windows命令提示符窗口输入`cd c:\dp2Commander`,这里的“c:\dp2Commander”表示dp2Commander目录的当前路径，输入后回车，进入dp2Commander 目录；
 
 3) 对 dp2Commander 进行参数配置:在windows命令提示符窗口输入`dp2Commander setting`,执行dp2Commander setting命令。
 
@@ -26,6 +28,9 @@ http://dp2003.com/dp2commander/dp2commander.zip
 5) 执行 'dp2Commander start' 命令，注意观察所显示的执行结果信息。这一步是将 Windows Service 启动起来。
 
 至此 dp2Commander 模块安装完成。
+
+以上正常执行截图如下：
+
 
 ### 安装过程的常见问题
 
