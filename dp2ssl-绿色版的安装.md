@@ -13,7 +13,7 @@
 
 ## 绿色版dp2SSL的安装步骤
 
-dev版地址：http://dp2003.com/dp2ssl/v1_dev/greensetup.exe，先用浏览器下载文件到本地。启动 greensetup.exe，程序会自动安装好绿色版。
+dev版地址：http://dp2003.com/dp2ssl/v1_dev/greensetup.exe 。先用浏览器下载文件到本地。启动 greensetup.exe，程序会自动安装好绿色版。
 
 安装过程将把可执行程序复制到 c:\dp2ssl 子目录。(注：这一步不确定是否要先在电脑上安装 .NET Core 3.1 的 Runtime 模块。greensetup 是用 .NET Core 3.1 开发的)
 
