@@ -48,6 +48,7 @@ B.在命令行中执行dp2Commander setting命令，系统提示“A fatal error
 
 **原因**：电脑上没有安装 .NET Core 3.1 Runtime。
 **处理方法**：将提示最后一行的以http开头的网址复制到浏览器地址栏，下载安装。要安装Desktop版本。如下图：
+
 ![image](https://user-images.githubusercontent.com/33890036/89259700-71eecf00-d65d-11ea-9501-f06446c24a40.png)
 
 ## 配置优化
@@ -87,7 +88,7 @@ B.在命令行中执行dp2Commander setting命令，系统提示“A fatal error
 
 如果通过聊天窗口和 dp2Commander 模块打招呼得不到回应，则可能是因为 dp2Commander 没有正确连接到 dp2mserver 服务器。
 
-首先需要核实一下消息用户名和密码是否正确。利用 Windows 命令提示符运行 `dp2Commander setting` 命令，可以观察和重新输入 dp2mserver 服务器 URL，消息用户名和消息密码。重新输入以后，注意要重启一下 Windows Service 模块，让新输入的参数生效。
+**首先需要核实一下消息用户名和密码是否正确**。利用 Windows 命令提示符运行 `dp2Commander setting` 命令，可以观察和重新输入 dp2mserver 服务器 URL，消息用户名和消息密码。重新输入以后，注意要重启一下 Windows Service 模块，让新输入的参数生效。
 
-然后，在 dp2Commander 安装目录内的 log 子目录中，检查当天的日志文件，看看里面是否有关于连接消息服务器出错的报错信息。
+**然后，在 dp2Commander 安装目录内的 log 子目录中，检查当天的日志文件，看看里面是否有关于连接消息服务器出错的报错信息**。
 
