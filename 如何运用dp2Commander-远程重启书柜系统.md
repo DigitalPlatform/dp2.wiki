@@ -54,6 +54,8 @@ B.在命令行中执行dp2Commander setting命令，系统提示“A fatal error
 
 可以将 dp2Commander 的 Windows Service 模块的崩溃后自动重启功能启用。
 
+在windows服务中，将dp2commander服务的【属性】-【恢复】属性页的【第一次失败】，【第二次失败】、【后续失败】设置为“重新启动服务。”
+
 ## 升级
 
 升级操作步骤如下：
