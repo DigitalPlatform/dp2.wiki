@@ -36,12 +36,16 @@ http://dp2003.com/dp2commander/dp2commander.zip
 
 A.执行 `dp2Commander install` 时报错：
 `The dp2CommanderService service can only be installed as an administrator`
-这是因为没有用管理员身份启动 Windows 命令提示符的缘故。请关闭这个窗口，重新用管理员身份启动。
+
+**原因**：这是因为没有用管理员身份启动 Windows 命令提示符的缘故。
+
+**处理方法**：关闭Windows 命令提示符窗口，重新以管理员身份启动。
 
 B.在命令行中执行dp2Commander setting命令，系统提示“A fatal error occurred. The required library hostfxr.dll could not be found”
 ![image](https://user-images.githubusercontent.com/33890036/89259473-f68d1d80-d65c-11ea-8746-85433474f2a7.png)
 
-原因：电脑上没有安装 .NET Core 3.1 Runtime。将提示最后一行的以http开头的网址复制到浏览器地址栏，下载安装。要安装Desktop版本。如下图：
+**原因**：电脑上没有安装 .NET Core 3.1 Runtime。
+**处理方法**：将提示最后一行的以http开头的网址复制到浏览器地址栏，下载安装。要安装Desktop版本。如下图：
 ![image](https://user-images.githubusercontent.com/33890036/89259700-71eecf00-d65d-11ea-9501-f06446c24a40.png)
 
 ## 配置优化
