@@ -29,7 +29,8 @@ http://dp2003.com/dp2commander/dp2commander.zip
 
 至此 dp2Commander 模块安装完成。
 
-以上正常执行截图如下：
+以上正常执行过程截图如下：
+<img src='https://user-images.githubusercontent.com/33890036/89627273-30645b00-d8cd-11ea-906f-35e15ee6d73a.png' width='400px'/>
 
 
 ### 安装过程的常见问题
