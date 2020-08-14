@@ -43,7 +43,7 @@
   * [如何为标准版服务器绑定net.tcp协议](https://github.com/DigitalPlatform/dp2/issues/314)
   * [如何为服务器启用加密 http 以外的其他协议](https://github.com/DigitalPlatform/dp2/issues/381)
   * [OPAC配置以及常见问题处理](https://github.com/DigitalPlatform/dp2/wiki/OPAC%E9%85%8D%E7%BD%AE%E4%BB%A5%E5%8F%8A%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E5%A4%84%E7%90%86)
-  * [公众号的使用和配置](https://github.com/DigitalPlatform/dp2/wiki/%E5%85%AC%E4%BC%97%E5%8F%B7%E7%9A%84%E4%BD%BF%E7%94%A8%E5%92%8C%E9%85%8D%E7%BD%AE)
+  * [公众号的使用和配置](https://github.com/DigitalPlatform/chord/wiki)
   * [dp2Capo安装配置](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
   * [[关于MSMQ配置与微信通知]]
   * [MSMQ配置说明](https://github.com/DigitalPlatform/dp2/issues/92)
