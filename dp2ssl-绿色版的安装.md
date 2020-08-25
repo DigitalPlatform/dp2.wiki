@@ -13,11 +13,15 @@
 
 ## 绿色版dp2SSL的安装步骤
 
-绿色版dp2SSL的安装条件：电脑上预先装好 .NET Core 3.1 的 Runtime 模块。
+绿色版dp2SSL的安装条件：电脑上预先装好 .NET Core 3.1 的 Runtime 模块和Microsoft.NET Framework 4.7.2。
 
 .NET Core 3.1 的 Runtime 下载地址：https://dotnet.microsoft.com/download/dotnet-core/3.1 。选择页面右侧的“Desktop Runtime 3.1.5”下载。它包含了 .NET Core Runtime，不需再下载后者)
 
-dev版地址：http://dp2003.com/dp2ssl/v1_dev/greensetup.exe 。先用浏览器下载文件到本地。启动 greensetup.exe，程序会自动安装好绿色版。安装过程将把可执行程序复制到 c:\dp2ssl 子目录。
+Microsoft.NET Framework 4.7.2下载地址：https://github.com/DigitalPlatform/dp2/issues/121
+
+安装时先装对应的英文版，再装中文版。
+
+绿色版dp2SSLdev版地址：http://dp2003.com/dp2ssl/v1_dev/greensetup.exe 。先用浏览器下载文件到本地。启动 greensetup.exe，程序会自动安装好绿色版。安装过程将把可执行程序复制到 c:\dp2ssl 子目录。
 
 如果当前电脑以前曾经安装过 dp2ssl 的 ClickOnce 版本，则安装绿色 dp2ssl 过程中，会自动把原先版本在 Windows 当前用户目录下的 dp2ssl 子目录(称为用户文件夹)复制到 c:\programdata\dp2\dp2ssl 下，并且会在原先用户文件夹中创建一个 userDirectoryMask.txt 的文件，这个文件的作用是当 dp2ssl ClickOnce 版本启动的时候探测到它的存在，会警告并退出。
 
@@ -38,12 +42,16 @@ dev版地址：http://dp2003.com/dp2ssl/v1_dev/greensetup.exe 。先用浏览器
 
 如果 greensetup.exe 本身更新了，dp2ssl.exe 也能探测到并自动下载到 c:\dp2ssl 目录。
 
-greensetup.exe 每次启动的时候，会进行如下检查：
+greensetup.exe 每次启动后，会进行如下检查：
 
 1. 如果 install_state.txt 文件中的状态信息表明此前成功下载了 app.zip 和 data.zip 但尚未来得及展开，则展开它们（升级，覆盖原来的相关文件），然后启动 dp2ssl.exe。
-
 
 (注：dp2ssl.exe 本身在启动状态时无法展开两个 .zip 文件到 c:\dp2ssl 目录，所以当 dp2ssl 自身进行了 .zip 文件的下载以后，只能借助别的程序来展开 .zip 文件)
 
 2. 如果 install_state.txt 文件中的状态信息未表明需要升级，会直接启动 dp2ssl.exe
 
+**升级原理和处理方式待更新**
+
+一般来说，启动绿色版dp2SSL后如果有新版本，会在主菜单的版本号位置显示为橙色，用户重启就可以使用新版本。
+
+如果绿色版dp2SSL升级出现问题，可以关闭软件后，手动将c\dp2ssl删除，再重新下载绿色安装包。
