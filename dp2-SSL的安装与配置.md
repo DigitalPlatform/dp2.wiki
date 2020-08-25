@@ -8,6 +8,8 @@ dp2 SSL是一个界面非常简洁明快的自助借还系统，非常适用于�
 
 ### 一、**dp2SSL的安装**
 
+以下安装是指clickonce版本的安装，目前已经不推荐安装clickonce的dp2SSL。
+
 ### **安装步骤**
 
 1）dp2SSL 在线安装地址：https://dp2003.com/dp2SSL/v1/publish.htm ， 用户在浏览器中输入该地址，即可进入 dp2SSL-自助借还 安装页面。
