@@ -11,7 +11,7 @@
 
 【URL地址】一栏配置所访问的服务器地址，单机版服务器地址一般以“net.pipe”开头，标准版服务器地址一般以“rest.http”开头。
 
-【用户名】一栏为当前设备访问服务器的专用用户名，这个用户名是图书馆系统管理员预先通过内务前端的【用户窗】配置好的，包含“borrow,getbiblioinfo,getiteminfo,getres,listdbfroms,reservation,return,searchbiblio,searchitem,getbibliosummary,getsystemparameter”权限就好了。
+【用户名】一栏为当前设备访问服务器的专用用户名，这个用户名是图书馆系统管理员预先通过内务前端的【用户窗】配置好的，包含“borrow,getbiblioinfo,getiteminfo,getres,listdbfroms,reservation,return,searchbiblio,searchitem,getbibliosummary,getsystemparameter,getreaderinfo”权限就好了。
 
 【密码】一栏为当前用户名的密码，如果当前用户名的密码发生了变动，需要在这里相应修改。
 
