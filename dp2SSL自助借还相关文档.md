@@ -14,4 +14,4 @@
 * 安装部署
   * [如何测试自助机的读写器型号以及标签读取是否正常](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E6%B5%8B%E8%AF%95%E8%87%AA%E5%8A%A9%E6%9C%BA%E7%9A%84%E8%AF%BB%E5%86%99%E5%99%A8%E5%9E%8B%E5%8F%B7%E4%BB%A5%E5%8F%8A%E6%A0%87%E7%AD%BE%E8%AF%BB%E5%8F%96%E6%98%AF%E5%90%A6%E6%AD%A3%E5%B8%B8)
 
- * [[自助机黑屏自动关机异常]]
+  * [[自助机黑屏自动关机异常]]
