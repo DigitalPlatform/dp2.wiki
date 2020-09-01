@@ -53,11 +53,19 @@
 
 [内务配置Z39.50 视频二](http://dp2003.com/share/Z39.50%E8%A7%86%E9%A2%912.mp4)
 
-**内务RFID功能相关操作视频**
+## 二、内务RFID功能相关操作视频
 
 [1. 如何贴RFID标签](http://dp2003.com/video/rfid/如何贴RFID标签.mp4)
 
-## 二、微信公众号系列
+[2. 图书RFID加工之前的准备1](http://dp2003.com/video/rfid/加工准备阶段.mp4)
+
+[3. 图书RFID加工之前的准备2-如何设置一般册登记缺省值](http://dp2003.com/video/rfid/如何设定一般册登记缺省值.mp4)
+
+[4. RFID加工过程中的数据的映射关系](http://dp2003.com/video/rfid/RFID加工过程中的数据映射关系.mp4)
+
+[5. 系统内册登记同时RFID加工的具体操作](http://dp2003.com/video/rfid/系统内加工步骤.mp4)
+
+## 三、微信公众号系列
 
 ["我爱图书馆"公众号简介](http://dp2003.com/video/20200417公众号功能简介.mp4)
 
@@ -96,7 +104,7 @@
 [如何配置访问服务器的其他协议形式-0517](http://www.dp2003.com/share/%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE%E8%AE%BF%E9%97%AE%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%9A%84%E5%85%B6%E4%BB%96%E5%8D%8F%E8%AE%AE%E5%BD%A2%E5%BC%8F-0517.mp4)
 
 
-## 二、系统管理员系列
+## 系统管理员系列
 
 [2.1 如何用内务前端进行大备份](http://dp2003.com/video/2.1系统管理员-如何在dp2内务进行大备份.mp4)
 
