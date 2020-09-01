@@ -2,7 +2,7 @@
 
 * 服务信息
   * [[服务常见问题解答]]
-  * [dp2 系统应用视频集锦](dp2-系统视频)
+  * [dp2 系统应用视频集锦](https://github.com/DigitalPlatform/dp2/wiki/dp2%E7%B3%BB%E7%BB%9F%E7%9B%B8%E5%85%B3%E8%A7%86%E9%A2%91)
   * [[用户如何反馈问题]]
   * [[为用户远程时的checklist]]
   * [收不到短信验证码的checklist](https://github.com/DigitalPlatform/dp2/issues/355)
