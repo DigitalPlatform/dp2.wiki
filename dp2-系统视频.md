@@ -53,7 +53,7 @@
 
 [内务配置Z39.50 视频二](http://dp2003.com/share/Z39.50%E8%A7%86%E9%A2%912.mp4)
 
-## 二、内务RFID功能相关操作视频
+## 二、内务RFID加工相关操作视频
 
 [1. 如何贴RFID标签](http://dp2003.com/video/rfid/如何贴RFID标签.mp4)
 
