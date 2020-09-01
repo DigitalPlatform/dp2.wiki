@@ -10,3 +10,5 @@
   * [各型号 RFID 读卡器的配置参数](https://github.com/DigitalPlatform/dp2/issues/284)
   * [RFID中心连接读写器异常的处理](https://github.com/DigitalPlatform/dp2/issues/551)
   * [如何排查借过的图书过门禁报警](https://github.com/DigitalPlatform/dp2/issues/515)
+  * [[图书馆升级过程中借还可能出现的问题以及解决方法]]
+
