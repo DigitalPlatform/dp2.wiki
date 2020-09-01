@@ -38,7 +38,7 @@ Microsoft.NET Framework 4.7.2下载地址：https://github.com/DigitalPlatform/d
 
 当 dp2ssl 第一次进行绿色安装的时候，greensetup.exe 是会自动下载  app.zip 和 data.zip 文件并进行安装，这和安装后的日常启动过程有所不同。
 
-后续运行过程中 greensetup.exe 并不负责直接下载 .zip 文件，而是由dp2ssl.exe来探测并下载新版本。新版本下载后书架界面上会出现黄色底色的文字，提醒重启以后可以使用新版本。
+后续运行过程中 greensetup.exe 并不负责直接下载 .zip 文件，而是由dp2ssl.exe每隔两小时探测并下载新版本。新版本下载后书架界面上会出现黄色底色的文字，提醒重启以后可以使用新版本。
 
 如果 greensetup.exe 本身更新了，dp2ssl.exe 也能探测到并自动下载到 c:\dp2ssl 目录。
 
