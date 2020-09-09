@@ -57,7 +57,7 @@
 
 ## 二、内务RFID加工相关操作视频
 
-[1. 如何贴RFID标签](http://dp2003.com/video/rfid/如何贴RFID标签.mp4)
+[1. 如何贴RFID标签](http://dp2003.com/video/rfid/5.1如何贴RFID标签.mp4)
 
 [2. 图书RFID加工之前的准备1](http://dp2003.com/video/rfid/加工准备阶段.mp4)
 
