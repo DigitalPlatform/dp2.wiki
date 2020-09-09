@@ -65,7 +65,7 @@
 
 [4. RFID加工过程中的数据的映射关系](http://dp2003.com/video/rfid/RFID加工过程中的数据映射关系.mp4)
 
-[5. 系统内册登记同时RFID加工的具体操作](http://dp2003.com/video/rfid/系统内加工步骤.mp4)
+[5. 系统内册登记同时RFID加工的具体操作](http://dp2003.com/video/rfid/系统内册登记同时RFID加工的具体操作.mp4)
 
 [6. 如何查看并导出RFID标签加工统计信息](http://dp2003.com/video/rfid/如何查看并导出标签加工信息.mp4)
 
