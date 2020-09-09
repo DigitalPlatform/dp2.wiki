@@ -59,15 +59,15 @@
 
 [1. 如何贴RFID标签](http://dp2003.com/video/rfid/5.1如何贴RFID标签.mp4)
 
-[2. 图书RFID加工之前的准备1](http://dp2003.com/video/rfid/加工准备阶段.mp4)
+[2. 图书RFID加工之前的准备1](http://dp2003.com/video/rfid/5.2加工准备阶段.mp4)
 
-[3. 图书RFID加工之前的准备2-如何设置一般册登记缺省值](http://dp2003.com/video/rfid/如何设定一般册登记缺省值.mp4)
+[3. 图书RFID加工之前的准备2-如何设置一般册登记缺省值](http://dp2003.com/video/rfid/5.4如何设定一般册登记缺省值.mp4)
 
-[4. RFID加工过程中的数据的映射关系](http://dp2003.com/video/rfid/RFID加工过程中的数据映射关系.mp4)
+[4. RFID加工过程中的数据的映射关系](http://dp2003.com/video/rfid/5.3RFID加工过程中的数据映射关系.mp4)
 
-[5. 系统内册登记同时RFID加工的具体操作](http://dp2003.com/video/rfid/系统内册登记同时RFID加工的具体操作.mp4)
+[5. 系统内册登记同时RFID加工的具体操作](http://dp2003.com/video/rfid/5.5系统内加工步骤.mp4)
 
-[6. 如何查看并导出RFID标签加工统计信息](http://dp2003.com/video/rfid/如何查看并导出标签加工信息.mp4)
+[6. 如何查看并导出RFID标签加工统计信息](http://dp2003.com/video/rfid/5.6如何查看并导出标签加工信息.mp4)
 
 ## 三、微信公众号系列
 
