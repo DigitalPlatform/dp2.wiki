@@ -38,6 +38,8 @@ V1:[[https://dp2003.com/facecenter/v1/publish.htm]]
 V1:[[https://dp2003.com/dp2SSL/v1/publish.htm]]
 读者自助借还模块
 
+## dp2SSL 绿色版
+http://dp2003.com/dp2ssl/v1/greensetup.exe
 
 ## dp2catalog 编目
 
