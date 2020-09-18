@@ -19,13 +19,13 @@ http://dp2003.com/dp2commander/dp2commander.zip
 
 3) 在windows命令提示符窗口输入`cd c:\dp2Commander`,这里的“c:\dp2Commander”表示dp2Commander目录的当前路径，输入后回车，进入dp2Commander 目录；
 
-3) 对 dp2Commander 进行参数配置:在windows命令提示符窗口输入`dp2Commander setting`,执行dp2Commander setting命令。
+4) 对 dp2Commander 进行参数配置:在windows命令提示符窗口输入`dp2Commander setting`,执行dp2Commander setting命令。
 
 接下来按照提示一步一步输入信息。顺次需要输入：dp2mserver 服务器 URL(应为 `http://dp2003.com:8083/dp2mserver` )；消息用户名；消息用户密码。
 
-4) 执行 `dp2Commander install` 命令，注意观察所显示的执行结果信息。这一步是把 dp2Commander 安装为 Windows Service 模块；
+5) 执行 `dp2Commander install` 命令，注意观察所显示的执行结果信息。这一步是把 dp2Commander 安装为 Windows Service 模块；
 
-5) 执行 'dp2Commander start' 命令，注意观察所显示的执行结果信息。这一步是将 Windows Service 启动起来。
+6) 执行 'dp2Commander start' 命令，注意观察所显示的执行结果信息。这一步是将 Windows Service 启动起来。
 
 至此 dp2Commander 模块安装完成。
 
