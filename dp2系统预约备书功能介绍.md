@@ -55,3 +55,5 @@ A.[dp2Mini模块的安装、登录、升级和卸载](https://github.com/Digital
 B.[dp2Mini馆员备书模块使用说明 ](https://github.com/DigitalPlatform/dp2/issues/641)
 
 C.[dp2Mini中如何查询预约到书](https://github.com/DigitalPlatform/dp2/wiki/dp2Mini%E4%B8%AD%E5%A6%82%E4%BD%95%E6%9F%A5%E8%AF%A2%E9%A2%84%E7%BA%A6%E5%88%B0%E4%B9%A6)
+
+D.[如何设置读者预约相关配置](https://github.com/DigitalPlatform/dp2/issues/277)
