@@ -10,6 +10,8 @@
 ```
 led -text:文字内容 -x:0 -y:0 -ledName:* -fontSize:24 -effect:moveLeft -moveSpeed:fast -duration:1 -horzAlign:left -vertAlign:top
 ```
+调整的时候一般只换:文字内容；fontsize(文字尺寸)；
+***
 
 下面逐一介绍命令参数：
 
