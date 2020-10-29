@@ -85,6 +85,7 @@
   * [dp2系统服务器正常运行时需要保护的文件](https://github.com/DigitalPlatform/dp2/issues/716)
   * [如何导出读者xml数据](https://github.com/DigitalPlatform/dp2/issues/691)
   * [[如何使用dp2batch导出 导入XML文件]]
+  * [如何使用dp2 batch导出 导入大备份](https://github.com/DigitalPlatform/dp2/issues/743)
   * [如何导出图书数据bdf档-含书目记录和册记录](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E5%AF%BC%E5%87%BA%E5%8C%85%E5%90%AB%E4%B9%A6%E7%9B%AE%E8%AE%B0%E5%BD%95%E5%92%8C%E5%86%8C%E8%AE%B0%E5%BD%95%E7%9A%84bdf%E6%A1%A3)
 
 * dp2library应用服务器基础配置--管理员（一级）
