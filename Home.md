@@ -53,6 +53,7 @@
   * [如何卸载dp2服务器模块](https://github.com/DigitalPlatform/dp2/issues/227)
   * [dp2installer 升级过程中，长时间卡在等待 kernel service 停止的阶段 的处理办法](https://github.com/DigitalPlatform/dp2/issues/266)
   * [如何解决服务器升级后报未能找到元数据文件“netstandard.dll” 的问题](https://github.com/DigitalPlatform/dp2/issues/329)
+  * [windows server 2008上dp2installer报错如何处理]（https://github.com/DigitalPlatform/dp2/issues/749）
   * [[dp2系统采用.netframework 4.7.2模块后的升级注意事项]]
   * [dp2系统升级到V3版本常见问题解答](https://github.com/DigitalPlatform/dp2/issues/117)
   * [如何制作 dp2Installer 离线安装包](如何制作-dp2Installer-离线安装包)
