@@ -6,7 +6,7 @@
 在mongodb官网https://www.mongodb.com/download-center/community 下载。   
 进入界面后，【OS】一栏为界面自动检查与当前电脑区配的操作系统版信息，需要检查匹配是否正确，如不对，要手动修改为对应类型。
 
-【version】一栏要设置为想要下载的mongodb版本号，目前公司测试过的4.0.9。（mongodb 4.4.1只能安装在win10或者windows server 2016以上的操作系统上）   
+【version】一栏要设置为想要下载的mongodb版本号，目前公司测试过的4.2.10。（mongodb 4.4.1只能安装在win10或者windows server 2016以上的操作系统上）   
 曾经发现有的版本安装后无法正常使用，下载时需要避开这些版本。[关于安装MongoDB的问题](https://github.com/DigitalPlatform/dp2/issues/629)
 
 【package】一栏选择“MSI”,这种格式的安装包是有安装向导的，下载后自动安装（如果选择了“zip”格式，下载时间非常长，而且没有安装向导，下文的安装过程描述不适用）。
@@ -30,13 +30,15 @@
 
 
 ## 2.MongoDB配置
-1）打开刚刚保存的MongoDB安装路径，在目录bin文件下的mongod.cfg文件，检查参数应如下：
+1）打开刚刚保存的MongoDB安装路径，在目录bin文件下的mongod.cfg文件（用记事本打开），检查参数应如下：
 ```
 # network interfaces
 net:
   port: 27017
   bindIp: 127.0.0.1
 ```
+注意关闭文件时不要保存，维持原来的样子。
+
 2）在防火墙中禁掉27017端口。
 相关防火墙设置文档：[如何防火墙中增加或禁止 TCP 端口的入站规则](https://github.com/DigitalPlatform/dp2/issues/397)
 
