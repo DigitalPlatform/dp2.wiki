@@ -111,7 +111,7 @@
   * [总分馆配置](创建分馆操作说明)
   * [[下载对象的getRes操作写入到日志记录，必须配置的一些参数和步骤]]
   * [配置用户对数据库及marc记录的访问权限-issue164](https://github.com/DigitalPlatform/dp2/issues/164)
-  * [班级书架简明应用指南](https://github.com/DigitalPlatform/dp2/issues/95)
+  * [班级书架简明应用指南](https://github.com/DigitalPlatform/dp2/issues/206)
   * [如何从dp2003服务器安装统计方案？](https://github.com/DigitalPlatform/dp2/issues/193)
   * [[如何创建和更新报表]]
   * [创建报表停滞如何处理](https://github.com/DigitalPlatform/dp2/issues/270)
