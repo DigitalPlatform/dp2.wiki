@@ -21,7 +21,7 @@ Microsoft.NET Framework 4.7.2下载地址：https://github.com/DigitalPlatform/d
 
 安装时先装对应的英文版，再装中文版。
 
-绿色版dp2SSLdev版地址：http://dp2003.com/dp2ssl/v1_dev/greensetup.exe 。先用浏览器下载文件到本地。启动 greensetup.exe，程序会自动安装好绿色版。安装过程将把可执行程序复制到 c:\dp2ssl 子目录。
+绿色版dp2SSL地址：http://dp2003.com/dp2ssl/v1/greensetup.exe。先用浏览器下载文件到本地。启动 greensetup.exe，程序会自动安装好绿色版。安装过程将把可执行程序复制到 c:\dp2ssl 子目录。
 
 如果当前电脑以前曾经安装过 dp2ssl 的 ClickOnce 版本，则安装绿色 dp2ssl 过程中，会自动把原先版本在 Windows 当前用户目录下的 dp2ssl 子目录(称为用户文件夹)复制到 c:\programdata\dp2\dp2ssl 下，并且会在原先用户文件夹中创建一个 userDirectoryMask.txt 的文件，这个文件的作用是当 dp2ssl ClickOnce 版本启动的时候探测到它的存在，会警告并退出。
 
