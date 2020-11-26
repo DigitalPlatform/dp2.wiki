@@ -21,6 +21,7 @@
   * [[dp2SSL自助借还相关文档]]
   * [[智能书柜操作相关文档]]
   * [[dp2系统预约备书功能介绍]]
+  * [[dp2系统盘点功能介绍]]
 
 * 安装部署--管理员（一级）
   * [dp2 系统各模块安装发行包地址](dp2-系统各模块安装发行包地址)
@@ -154,7 +155,6 @@
   * [[如何打印出纳流水]]
   * [dp2系统现有批处理和统计方案](https://github.com/DigitalPlatform/dp2/issues/382)
   * [OPAC基础操作](https://github.com/DigitalPlatform/dp2/wiki/OPAC%E5%9F%BA%E7%A1%80%E6%93%8D%E4%BD%9C)
-  * [[如何盘点]]
   * [恢复数据异常的书目或读者信息](https://github.com/DigitalPlatform/dp2/issues/454)
  
 * dp2内务--图书订购验收--基础操作（二级）
