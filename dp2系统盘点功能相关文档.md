@@ -3,3 +3,4 @@
 * RFID技术下的盘点
   * [1. RFID高频点检仪的操作](https://github.com/DigitalPlatform/dp2/issues/757)
   * [2. 如何加工层架标信息](https://github.com/DigitalPlatform/dp2/issues/759)
+  * [3. 如何进行图书RFID盘点](https://github.com/DigitalPlatform/dp2/issues/760)
