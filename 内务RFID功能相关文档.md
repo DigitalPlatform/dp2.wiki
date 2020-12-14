@@ -4,7 +4,7 @@
   * [RFID使用指南](https://github.com/DigitalPlatform/dp2/issues/283)
   * [[RFID中心的安装和配置]]
   * [[如何通过dp2内务加工RFID标签]]
-  * [ 如何导出RFID标签加工的统计信息](https://github.com/DigitalPlatform/dp2/issues/512)
+  * [ 如何导出dp2内务RFID标签加工的统计信息](https://github.com/DigitalPlatform/dp2/issues/512)
   * [[如何给读者绑定RFID卡]]
   * [图书馆射频识别](https://github.com/DigitalPlatform/dp2/issues/257)
   * [各型号 RFID 读卡器的配置参数](https://github.com/DigitalPlatform/dp2/issues/284)
