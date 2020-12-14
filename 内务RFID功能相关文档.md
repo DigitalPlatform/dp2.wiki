@@ -3,7 +3,7 @@
   * [[借还所用到的各模块以及相互之间的关系]]
   * [RFID使用指南](https://github.com/DigitalPlatform/dp2/issues/283)
   * [[RFID中心的安装和配置]]
-  * [[如何加工RFID标签]]
+  * [[如何通过dp2内务加工RFID标签]]
   * [ 如何导出RFID标签加工的统计信息](https://github.com/DigitalPlatform/dp2/issues/512)
   * [[如何给读者绑定RFID卡]]
   * [图书馆射频识别](https://github.com/DigitalPlatform/dp2/issues/257)
