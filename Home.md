@@ -85,6 +85,7 @@
   * [[如何用操作日志恢复系统]]
   * [[如何修复操作日志]]
   * [dp2系统服务器正常运行时需要保护的文件](https://github.com/DigitalPlatform/dp2/issues/716)
+  * [[关于dp2系统配置文件和数据xml文件的后台知识]]
   * [如何导出读者xml数据](https://github.com/DigitalPlatform/dp2/issues/691)
   * [[如何使用dp2batch导出 导入XML文件]]
   * [如何使用dp2 batch导出 导入大备份](https://github.com/DigitalPlatform/dp2/issues/743)
