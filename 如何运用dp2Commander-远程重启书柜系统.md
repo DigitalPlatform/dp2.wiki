@@ -23,6 +23,8 @@ http://dp2003.com/dp2commander/dp2commander.zip
 
 接下来按照提示一步一步输入信息。顺次需要输入：dp2mserver 服务器 URL(应为 `http://dp2003.com:8083/dp2mserver` )；消息用户名；消息用户密码。
 
+消息用户名称和密码需要事先在内务通过【分享】-【用户管理】创建好。
+
 5) 执行 `dp2Commander install` 命令，注意观察所显示的执行结果信息。这一步是把 dp2Commander 安装为 Windows Service 模块；
 
 6) 执行 'dp2Commander start' 命令，注意观察所显示的执行结果信息。这一步是将 Windows Service 启动起来。
@@ -60,9 +62,10 @@ B.在命令行中执行dp2Commander setting命令，系统提示“A fatal error
 ## 升级
 
 升级操作步骤如下：
-1) 以管理员身份启动一个 Windows 命令提示符窗口。进入 c:\dp2Commander 目录；
+1) 以管理员身份启动一个 Windows 命令提示符窗口。输入`cd c:\dp2Commander`进入 c:\dp2Commander 目录；
 2) 执行 `dp2Commander uninstall` 命令。注意观察所显示的执行结果信息。这一步是将 Windows Service 模块卸载；
-3) 将 dp2Commander 的 .zip 绿色文件包展开到 c:\dp2Commander 目录。也就是说用新的可执行文件覆盖以前的可执行文件；
+3) 删除原来的 c:\dp2Commander 目录
+3) 将 新的dp2Commander 的 .zip 绿色文件包展开到 c:\dp2Commander 目录。
 4) 执行 `dp2Commander install` 命令，注意观察所显示的执行结果信息。这一步是把 dp2Commander 安装为 Windows Service 模块；
 5) 执行 'dp2Commander start' 命令，注意观察所显示的执行结果信息。这一步是将 Windows Service 启动起来。
 
@@ -84,7 +87,7 @@ B.在命令行中执行dp2Commander setting命令，系统提示“A fatal error
 
 和它打招呼，输入命令 `@robotcommander hello`，如果它和 dp2mserver 服务器正常连接的话，它会回应 'hello!'
 
-## 故障排除
+## 故障排除以及如何重制账号密码
 
 如果通过聊天窗口和 dp2Commander 模块打招呼得不到回应，则可能是因为 dp2Commander 没有正确连接到 dp2mserver 服务器。
 
