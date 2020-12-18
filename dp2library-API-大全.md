@@ -2,45 +2,6 @@
 
 * [GetMessage: 获取 dpmail 邮箱消息，或 MSMQ 消息](dp2library-API-GetMessage())
 
-
-
-## GetSearchResult() -- 获得结果集内的记录
-
-然后用 API GetSearchResult() 获得结果集中的命中记录。
-
-```
-                long lHitCount = lRet;
-
-                long lStart = 0;
-                long lCount = lHitCount;
-                DigitalPlatform.LibraryClient.localhost.Record[] searchresults = null;
-
-                for (; ; )
-                {
-                    lRet = Channel.GetSearchResult(
-                        stop,
-                        "default",   // 结果集名
-                        lStart,         // 起点偏移
-                        lCount,         // 本次希望获取的记录条数
-                        "id,cols",      // 格式。此例希望获取的格式为：第一列记录路径(包含 ID)，其余的列是浏览列(由数据库的 browse 配置文件定义)
-                        "zh",
-                        out searchresults,
-                        out strError);
-                    if (lRet == -1 || lRet == 0)
-                        return -1;
-
-                    // 此时 searchresults 数组里面就是返回的命中记录。处理它们。
-
-                    lStart += searchresults.Length;
-                    lCount -= searchresults.Length;
-                    if (lStart >= lHitCount || lCount <= 0)
-                        break;
-                }
-```
-这是一个循环，每次 API 调用获取若干记录，直到结果集中的记录全部获取完。
-
-如果希望获取到每条记录的 XML 内容，可以在格式参数中包含 "xml"。例如 "id,cols,xml"。希望获得时间戳，可以在格式参数中包含 "timestamp"。
-
 ## SearchBiblio() -- 检索书目库
 
 ### 检索书目库
@@ -80,6 +41,45 @@ out strError);
 ```
 
 注意其中 table 元素的 type 属性值 "title" 就是题名这个检索途径的统一名称。统一的意思是，无论是中文图书库(UNIMARC格式)，还是英文图书库(MARC21格式)，题名都可以用 "title" 来指称，对于针对统一类型检索点的跨库检索的来说，使用统一检索点名称非常必要。keys 配置文件中的所有 table 元素的 type 属性值就组成了全部检索点的统一名称集合。
+
+
+## GetSearchResult() -- 获得结果集内的记录
+
+然后用 API GetSearchResult() 获得结果集中的命中记录。
+
+```
+                long lHitCount = lRet;
+
+                long lStart = 0;
+                long lCount = lHitCount;
+                DigitalPlatform.LibraryClient.localhost.Record[] searchresults = null;
+
+                for (; ; )
+                {
+                    lRet = Channel.GetSearchResult(
+                        stop,
+                        "default",   // 结果集名
+                        lStart,         // 起点偏移
+                        lCount,         // 本次希望获取的记录条数
+                        "id,cols",      // 格式。此例希望获取的格式为：第一列记录路径(包含 ID)，其余的列是浏览列(由数据库的 browse 配置文件定义)
+                        "zh",
+                        out searchresults,
+                        out strError);
+                    if (lRet == -1 || lRet == 0)
+                        return -1;
+
+                    // 此时 searchresults 数组里面就是返回的命中记录。处理它们。
+
+                    lStart += searchresults.Length;
+                    lCount -= searchresults.Length;
+                    if (lStart >= lHitCount || lCount <= 0)
+                        break;
+                }
+```
+这是一个循环，每次 API 调用获取若干记录，直到结果集中的记录全部获取完。
+
+如果希望获取到每条记录的 XML 内容，可以在格式参数中包含 "xml"。例如 "id,cols,xml"。希望获得时间戳，可以在格式参数中包含 "timestamp"。
+
 
 ## SearchReader() -- 检索读者库
 
