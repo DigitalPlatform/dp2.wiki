@@ -1,5 +1,5 @@
 * dp2OPAC公共查询系统--配置
-  * [如何修改OPAC的登录方式](https://github.com/DigitalPlatform/dp2/issues/684)
+  * [如何修改OPAC的界面风格](https://github.com/DigitalPlatform/dp2/issues/684)
   * [[OPAC检索数据库配置]]
   * [如何自定义OPAC中书目检索的检索途径](https://github.com/DigitalPlatform/dp2/issues/753)
   * [如何为dp2OPAC配置 找回密码 功能](https://github.com/DigitalPlatform/dp2/issues/350)
