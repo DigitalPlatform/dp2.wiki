@@ -141,6 +141,6 @@
 [3.6 基础操作_期刊合订](http://dp2003.com/video/20200417期刊合订.mp4)
 ***
 
-[配件更换](http://dp2003.com/video/temp/天线板拆卸.mp4)
-
+[其他](http://dp2003.com/video/temp/天线板拆卸.mp4)
+[其他](http://dp2003.com/video/temp/装天线板.mp4)
 
