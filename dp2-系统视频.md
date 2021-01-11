@@ -143,4 +143,5 @@
 
 [其他](http://dp2003.com/video/temp/天线板拆卸.mp4)
 [其他](http://dp2003.com/video/temp/装天线板.mp4)
+[包装](http://dp2003.com/video/temp/DJI_0029.mp4)
 
