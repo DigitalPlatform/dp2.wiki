@@ -4,8 +4,8 @@
   * [RFID使用指南](https://github.com/DigitalPlatform/dp2/issues/283)
   * [[RFID中心的安装和配置]]
   * [如何设置机构代码](https://github.com/DigitalPlatform/dp2/issues/767)
-  * [如何通过dp2内务加工RFID标签-连机加工]
-  * [如何通过dp2-RFID工具箱加工RFID标签加工--脱机加工](https://github.com/DigitalPlatform/dp2/issues/764)(https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E9%80%9A%E8%BF%87dp2%E5%86%85%E5%8A%A1%E5%8A%A0%E5%B7%A5RFID%E6%A0%87%E7%AD%BE)
+  * [如何通过dp2内务加工RFID标签-连机加工](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E9%80%9A%E8%BF%87dp2%E5%86%85%E5%8A%A1%E5%8A%A0%E5%B7%A5RFID%E6%A0%87%E7%AD%BE)
+  * [如何通过dp2-RFID工具箱加工RFID标签加工--脱机加工](https://github.com/DigitalPlatform/dp2/issues/764)
   * [ 如何导出dp2内务RFID标签加工的统计信息](https://github.com/DigitalPlatform/dp2/issues/512)
   * [[如何给读者绑定RFID卡]]
 
