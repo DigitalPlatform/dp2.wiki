@@ -7,6 +7,10 @@ dp2-RFID工具箱是用来脱机加工RFID标签的软件。以下是用dp2-RFID
 2）电脑安装“dp2-RFID工具箱” ，测试版安装地址：http://dp2003.com/rfidtool/v1_dev/publish.htm
 电脑的操作系统建议为正版windows10，补丁完整，无阻碍dp2系统运行的第三方软件。电脑打开语音播报，以便听到加工中的语音提示。
 
+dp2-RFID工具箱可以制作绿色安装包：将程序文件夹和数据文件夹里的所有文件拷贝到一个文件夹后，运行RfidTool.ext即可。
+
+绿色安装包因为不能自动升级，一般不建议使用。
+
 3）运行 “dp2-RFID工具箱”，先通过菜单“文件/设置”配置机构代码,如果不设置机构代码，将无法进行加工。如何设置机构代码请参见[文档](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E8%AE%BE%E7%BD%AE%E6%9C%BA%E6%9E%84%E4%BB%A3%E7%A0%81)
 
 ### 注：
