@@ -2,7 +2,7 @@
 
 **建议加工签用户与加工商就加工规范签字盖章，明确之后再开始动作**。
 
-该规范文本下载[地址](http://dp2003.com/workingfile/RFIDlablewrite)
+该规范文本下载地址：http://dp2003.com/workingfile/RFIDlablewrite
 ***
 
 ## 1. 加工场地要求
