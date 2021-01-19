@@ -10,7 +10,15 @@
 ```
 led -text:文字内容 -x:0 -y:0 -ledName:* -fontSize:24 -effect:moveLeft -moveSpeed:fast -duration:1 -horzAlign:left -vertAlign:top
 ```
+
 调整的时候一般只换:文字内容；fontsize(文字尺寸)；如果文字要多行显示，在每行文字结尾增加/n或者/r；如果文字滚动方向是上下滚动，-moveLeft改成-moveUp即可。
+
+例如某用户led显示三行文字纵向滚动，设置如下：
+
+```
+led -text:\w\w党建引领，从严治理　　　　客户至上，服务实体\n　科技驱动，价值创造　　　　国际视野，全球经营\n　转型务实，改革图强　　　　风控强基，人才兴业\n　　　　　图书馆 -x:0 -y:0 -ledName:* -fontSize:24 -effect:moveUp -moveSpeed:fast -duration:5 -horzAlign:left -vertAlign:center
+
+```
 ***
 
 下面逐一介绍命令参数：
