@@ -7,7 +7,7 @@
   * [如何设置机构代码](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E8%AE%BE%E7%BD%AE%E6%9C%BA%E6%9E%84%E4%BB%A3%E7%A0%81)
   * [如何通过dp2内务加工RFID标签-连机加工](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E9%80%9A%E8%BF%87dp2%E5%86%85%E5%8A%A1%E5%8A%A0%E5%B7%A5RFID%E6%A0%87%E7%AD%BE)
   * [如何通过dp2-RfidTool加工RFID标签加工--脱机加工](https://github.com/DigitalPlatform/dp2/wiki/%E8%84%B1%E6%9C%BA%E5%8A%A0%E5%B7%A5%E5%9B%BE%E4%B9%A6RFID%E6%A0%87%E7%AD%BE)
-  * [[如何通过RfidTool批处理Rfid标签]]
+  * [[如何通过RfidTool批处理Rfid标签（未完）]]
   * [ 如何导出dp2内务RFID标签加工的统计信息](https://github.com/DigitalPlatform/dp2/issues/512)
   * [[如何给读者绑定RFID卡]]
   * [图书馆射频识别](https://github.com/DigitalPlatform/dp2/issues/257)
