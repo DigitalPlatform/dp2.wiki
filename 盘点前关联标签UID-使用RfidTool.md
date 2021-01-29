@@ -8,7 +8,7 @@
 
 使用Rfid Tool关联标签只能将UID和PII(册条码)记录保存到RfidTool的用户文件夹内，无法将这种对应关系直接写入服务器上的册记录中。
 
-所以对于dp2library服务器用户来说，一般不会采用Rfid Tool来关联标签信息（而是采用dp2ssl盘点模块来做）。
+所以对于dp2library服务器用户来说，一般不会采用Rfid Tool来关联标签信息（而是采用dp2ssl盘点模块来做），采用Rfid Tool关联标签UID和PII一般用于dp2盘点模块与异构系统之间通过SIP2协议对接盘点。
 
 ****
 
