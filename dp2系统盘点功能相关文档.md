@@ -1,10 +1,16 @@
 * [传统的盘点方式-如何通过dp2内务进行盘点](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E9%80%9A%E8%BF%87dp2%E5%86%85%E5%8A%A1%E8%BF%9B%E8%A1%8C%E7%9B%98%E7%82%B9)
-
+***
 * RFID技术下的盘点
-  * [1. RFID高频点检仪的操作](https://github.com/DigitalPlatform/dp2/issues/757)
-  * [2. 如何加工层架标信息](https://github.com/DigitalPlatform/dp2/issues/759)
-  * [3. 第一次盘点前 关联标签UID-使用RfidTool](https://github.com/DigitalPlatform/dp2/wiki/%E7%9B%98%E7%82%B9%E5%89%8D%E5%85%B3%E8%81%94%E6%A0%87%E7%AD%BEUID-%E4%BD%BF%E7%94%A8RfidTool)
-  * [[4. 第一次盘点前 关联标签UID-使用dp2ssl直连dp2library服务器关联]]
-  * [5. 图书RFID盘点-直连dp2libary服务器盘点](https://github.com/DigitalPlatform/dp2/issues/760)
-  * [[6. 图书RFID盘点-通过盘点系统与异构系统通过两个SIP2接口对接下的盘点]]
-  * [[7. 图书RFID盘点-通过盘点系统与异构系统通过一个SIP2接口对接下的盘点]]
+  * [RFID高频点检仪的操作](https://github.com/DigitalPlatform/dp2/issues/757)
+  * [如何加工层架标信息](https://github.com/DigitalPlatform/dp2/issues/759)
+
+***
+* dp2服务器连机盘点
+  * [[一次盘点前 关联标签UID-使用dp2ssl直连dp2library服务器关联]]
+  * [图书RFID盘点-直连dp2libary服务器盘点](https://github.com/DigitalPlatform/dp2/issues/760)
+
+***
+* 异构系统服务器盘点
+  * [第一次盘点前 关联标签UID-使用RfidTool](https://github.com/DigitalPlatform/dp2/wiki/%E7%9B%98%E7%82%B9%E5%89%8D%E5%85%B3%E8%81%94%E6%A0%87%E7%AD%BEUID-%E4%BD%BF%E7%94%A8RfidTool)
+  * [[图书RFID盘点-通过盘点系统与异构系统通过两个SIP2接口对接下的盘点]]
+  * [[图书RFID盘点-通过盘点系统与异构系统通过一个SIP2接口对接下的盘点]]
