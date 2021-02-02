@@ -1,4 +1,4 @@
-2020/11/17 16:32:46  dp2circulation dp2libraryxe dp2installer 均已更新。全部升级后，内务的系统管理窗的 OPAC 属性页可以设置普通库是否显示的特性。这样可以为每个需要在 OPAC 里面显示的普通库配置一个对应的虚拟库，然后把普通库设置为不显示即可。注意修改配置后重启一下 dp2OPAC 模块。另外，
+2020/11/17   dp2circulation dp2libraryxe dp2installer 均已更新。全部升级后，内务的系统管理窗的 OPAC 属性页可以设置普通库是否显示的特性。这样可以为每个需要在 OPAC 里面显示的普通库配置一个对应的虚拟库，然后把普通库设置为不显示即可。注意修改配置后重启一下 dp2OPAC 模块。另外，
 
 最新版 OPAC 页面上的普通库本来就是可以每个库列出不同的检索途径了。但检索途径里面有 "__id" 这个途径，表示索取号，这是有用的检索途径，不会因为X院的要求而隐藏。X院可以用虚拟库达到定制检索途径的目的
 
@@ -6,7 +6,7 @@
 
 
 ***
-2020/3/20-23:07 dp2libraryxe 和 dp2installer 更新了。最新版本 dp2library 模块使用了 mongodb 新版的 driver，可以支持最新版的 mongodb。
+2020/3/20 dp2libraryxe 和 dp2installer 更新了。最新版本 dp2library 模块使用了 mongodb 新版的 driver，可以支持最新版的 mongodb。
 
 这个最新版本还给 dp2opac 安装部分的 opac_app.zip 添加了前一段版本中丢失的子目录和文件。注意检查 column.aspx 页面，看看前几天发现的报错是否已经解决了。       
 验证结果：新版本dp2installer安装的opac，点 书评 菜单到column.aspx页面正常。
@@ -16,10 +16,10 @@ dp2installer 安装 dp2OPAC 的时候，会自动为虚拟目录添加默认页�
 
 ***
 
-2018/12/05 21:47:56 最新版 dp2library 和 dp2OPAC 中，可以经过适当配置，让 dp2OPAC 的全体访问者不能检索到书目库中的内部出版物。
+2018/12/05  最新版 dp2library 和 dp2OPAC 中，可以经过适当配置，让 dp2OPAC 的全体访问者不能检索到书目库中的内部出版物。
 https://github.com/DigitalPlatform/dp2/issues/234
 
-2018/11/16 19:05:27 dp2installer更新了，修改了 dp2kernel 里 CacellationToken 用法的地方，使得dp2kernel内存稳定。
+2018/11/16 dp2installer更新了，修改了 dp2kernel 里 CacellationToken 用法的地方，使得dp2kernel内存稳定。
 https://github.com/DigitalPlatform/dp2/issues/215
 
 
@@ -27,15 +27,15 @@ https://github.com/DigitalPlatform/dp2/issues/215
 https://github.com/DigitalPlatform/dp2/issues/43
 
 
-2018/11/10 15:25:08 dp2installer 和 dp2libraryxe 更新了，解决了dp2OPAC 新书通报刷新缓存的问题。https://github.com/DigitalPlatform/dp2/issues/207
+2018/11/10  dp2installer 和 dp2libraryxe 更新了，解决了dp2OPAC 新书通报刷新缓存的问题。https://github.com/DigitalPlatform/dp2/issues/207
 
 2018/11/07 dp2library 和 dp2libraryxe 更新，打印验收单从总价，总码洋，更改为总验收价，总码洋，总册价https://github.com/DigitalPlatform/dp2/issues/195
 
 
-2018/10/26 22:06:05 dp2library 和 dp2libraryxe 更新，当查重空间unique 元素检查超过1个时，系统报错和挂起 https://github.com/DigitalPlatform/dp2/issues/179 
+2018/10/26  dp2library 和 dp2libraryxe 更新，当查重空间unique 元素检查超过1个时，系统报错和挂起 https://github.com/DigitalPlatform/dp2/issues/179 
 
 
-2018/10/23 21:41:30 dp2library 和 dp2libraryxe更新， GetBiblioSummary() API 可以用登录号获取书目摘要了。https://github.com/DigitalPlatform/dp2/issues/175 
+2018/10/23  dp2library 和 dp2libraryxe更新， GetBiblioSummary() API 可以用登录号获取书目摘要了。https://github.com/DigitalPlatform/dp2/issues/175 
 
 2018/10/23 dp2library 更新，opac统计报表图实现动态显示年份。用户不必再通过手动更改配置文件来显示最新时间的报表。https://github.com/DigitalPlatform/dp2/issues/167
 
