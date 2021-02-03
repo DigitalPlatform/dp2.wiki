@@ -48,7 +48,7 @@
 
 A. 内务中创建的SIP账号名称须要与通过【Chord Installer安装实用工具】创建的名称完全一致。
 
-B. 为自助借还机配置的权限一般包含：borrow,getbiblioinfo,getiteminfo,getreaderinfo,listdbfroms,renew,return,searchbiblio,searchitem,searchreader,getsystemparameter
+B. 为前端配置的权限，各项业务所需的权限请参考[[各类业务帐号权限配置]]文档中各业务权限配置。
 
 具体创建过程请参考文档[如何建立账号](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E4%B8%BA%E9%A6%86%E5%91%98%E5%BB%BA%E7%AB%8B%E8%B4%A6%E5%8F%B7)
 
