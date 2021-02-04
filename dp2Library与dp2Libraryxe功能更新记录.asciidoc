@@ -1,3 +1,6 @@
+2021-2-3
+dp2installer dp2libraryxe 更新了。最新版 dp2circulation 的关于对话框能看到当前账户的 token。dp2OPAC 中的 login.aspx 增加了按照 token 登录的功能
+
 2020/11/17   dp2circulation dp2libraryxe dp2installer 均已更新。全部升级后，内务的系统管理窗的 OPAC 属性页可以设置普通库是否显示的特性。这样可以为每个需要在 OPAC 里面显示的普通库配置一个对应的虚拟库，然后把普通库设置为不显示即可。注意修改配置后重启一下 dp2OPAC 模块。另外，
 
 最新版 OPAC 页面上的普通库本来就是可以每个库列出不同的检索途径了。但检索途径里面有 "__id" 这个途径，表示索取号，这是有用的检索途径，不会因为X院的要求而隐藏。X院可以用虚拟库达到定制检索途径的目的
