@@ -1,3 +1,9 @@
+2021-2-4
+dp2circulation 正式版更新了，册登记对话框里面增加了 RFID UID 这个字段，可以删除册记录中的 UID 字段内容。另外“册窗”也可以任意对册记录 XML 进行编辑修改，
+
+2021-2-3
+dp2circulation dp2installer dp2libraryxe 更新了。最新版 dp2circulation 的关于对话框能看到当前账户的 token。dp2OPAC 中的 login.aspx 增加了按照 token 登录的功能
+
 2021/2/1 21:56:06
 dp2circulation 正式版更新了。最新版在册登记对话框中的 RFID 加工界面上，如果册记录的馆藏地没有在 library.xml 中定义好对应的机构代码，则 RFID 加工界面会报错，从而无法写入 RFID 标签。批修改册窗也是类似，如果册记录的馆藏地没有定义对应的机构代码，也会报错，无法写入 RFID 标签。
 
