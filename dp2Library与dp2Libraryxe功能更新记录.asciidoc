@@ -1,3 +1,6 @@
+2021-2-7
+dp2installer dp2libraryxe 更新了。书目查询窗勾选小三角里面的“显示下级记录”后，固定面板可以看到馆藏信息。
+
 2021-2-3
 dp2installer dp2libraryxe 更新了。最新版 dp2circulation 的关于对话框能看到当前账户的 token。dp2OPAC 中的 login.aspx 增加了按照 token 登录的功能
 
