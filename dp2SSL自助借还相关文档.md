@@ -1,4 +1,5 @@
 * dp2SSl自助借还
+  * [[自助借还机部署流程]]
   * [dp2SSL绿色版的安装](https://github.com/DigitalPlatform/dp2/wiki/dp2ssl-%E7%BB%BF%E8%89%B2%E7%89%88%E7%9A%84%E5%AE%89%E8%A3%85)
   * [[自助借还机上绿色版dp2ssl的配置]]
   * [如何在dp2ssl设置自定义的背景图](https://github.com/DigitalPlatform/dp2/issues/499)
