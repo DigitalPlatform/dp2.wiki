@@ -6,7 +6,7 @@
 
 ***
 * dp2服务器连机盘点
-  * [[一次盘点前 关联标签UID-使用dp2ssl直连dp2library服务器关联]]
+  * [[盘点前关联标签UID-使用dp2ssl直连dp2library服务器关联]]
   * [图书RFID盘点-直连dp2libary服务器盘点](https://github.com/DigitalPlatform/dp2/issues/760)
 
 ***
