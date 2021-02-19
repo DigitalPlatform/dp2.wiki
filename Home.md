@@ -132,6 +132,7 @@
   * [系统配置：dp2内务打印订单内容中添加题名，作者，出版时间内容](https://github.com/DigitalPlatform/dp2/issues/71)
   * [打印订单环节如何修改打印列表的行高和列距](https://github.com/DigitalPlatform/dp2/issues/170)
   * [修改书目查询窗中"检索途径"选项的顺序](https://github.com/DigitalPlatform/dp2/issues/320)
+  * [dp2系统创建馆藏地结果集功能 分馆筛选检索机制原理](https://github.com/DigitalPlatform/dp2/wiki/dp2%E7%B3%BB%E7%BB%9F%E5%88%9B%E5%BB%BA%E9%A6%86%E8%97%8F%E5%9C%B0%E7%BB%93%E6%9E%9C%E9%9B%86%E5%8A%9F%E8%83%BD-%E5%88%86%E9%A6%86%E7%AD%9B%E9%80%89%E6%A3%80%E7%B4%A2%E6%9C%BA%E5%88%B6%E5%8E%9F%E7%90%86)
   * [如何实现检索匹配算法能自动忽略小语种注音符号的差异](https://github.com/DigitalPlatform/dp2/issues/703)
   * [dp2Circulation 打印装订单窗](内务-打印装订单-窗口)
   * [系统配置：定制期刊装订单打印格式](https://github.com/DigitalPlatform/dp2/issues/142)
