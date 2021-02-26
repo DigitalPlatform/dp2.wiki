@@ -145,3 +145,4 @@
 [其他](http://dp2003.com/video/temp/装天线板.mp4)
 [包装](http://dp2003.com/video/temp/DJI_0029.mp4)
 
+[dp2Mini馆员备书模块介绍](https://github.com/DigitalPlatform/dp2/wiki/%E5%AE%A3%E4%BC%A0%E6%9D%90%E6%96%99%E8%A7%86%E9%A2%91)
