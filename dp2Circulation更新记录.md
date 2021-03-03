@@ -1,3 +1,6 @@
+2021-3-3
+dp2circulation 正式版更新了。种册窗册属性页中拷贝和删除特定列的功能中的 bug 修正了
+
 2021-2-4
 dp2circulation 正式版更新了，册登记对话框里面增加了 RFID UID 这个字段，可以删除册记录中的 UID 字段内容。另外“册窗”也可以任意对册记录 XML 进行编辑修改，
 
@@ -37,3 +40,4 @@ https://github.com/DigitalPlatform/dp2/issues/205
 
 
 2018/10/23 21:46:42 dp2circulation 更新。最新版本消除了种册窗用摄像头(高拍仪)捕获封面图象时的内存泄露问题。https://github.com/DigitalPlatform/dp2/issues/176
+
