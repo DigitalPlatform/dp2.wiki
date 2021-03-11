@@ -109,3 +109,6 @@ https://dp2003.com/dp2managecenter/v1/publish.htm
 
 ## dp2commander
 http://dp2003.com/dp2commander/dp2commander.zip
+
+## dp2sipclient SIP2前端测试工具
+http://dp2003.com/dp2sipclient/v1/publish.htm
