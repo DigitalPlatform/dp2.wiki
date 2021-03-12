@@ -49,8 +49,7 @@ dp2Mini是一款馆员为读者预约的图书进行准备图书的软件，提�
 **由于dp2mini所创建的备书单是保存在本地数据库文件，在其他电脑无法看到。所以最好每次备书都使用同一台电脑**。
 
 相关操作请参看文档[dp2Mini 使用说明](https://github.com/DigitalPlatform/dp2/issues/641)
-[预约备书模块使用]（）
-
+[预约备书模块使用](https://github.com/DigitalPlatform/dp2/wiki/%E9%A2%84%E7%BA%A6%E5%A4%87%E4%B9%A6%E6%A8%A1%E5%9D%97%E4%BD%BF%E7%94%A8)
 
 2.通过dp2 内务查看：路径【常用窗口】-【预约到书查询窗】
 
