@@ -1,3 +1,6 @@
+2021-3-22
+其中 palmcenter 和 dp2library 模块都更新了。最新的 palmcenter 可能要求最新的 dp2library(xe) 模块配套使用才行。最新版 dp2installer 的 palmcenter 配置对话框里面可以设置登记掌纹时的扫描次数
+
 2021-2-7
 dp2installer dp2libraryxe 更新了。书目查询窗勾选小三角里面的“显示下级记录”后，固定面板可以看到馆藏信息。
 
