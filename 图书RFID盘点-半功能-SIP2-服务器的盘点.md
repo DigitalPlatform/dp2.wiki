@@ -45,13 +45,18 @@ dp2ssl 中的盘点功能，其参数需要在用户文件夹的 inventory.xml �
 
 ```
 <?xml version="1.0" encoding="utf-8" ?>
+ <!-- 这里encoding的编码方式要根据SIP2服务器实际的编码来配-->
+
 <root>
   <library locationList="保存本库,阅览室,外借库">
   </library>
-
+ <!-- 这个属性负责配置各个馆藏地的名称（这个馆藏地名称需要到SIP2服务器上确认后照样配置）-->
 
   <sip localStore="uid,inventory"/>
   <!-- sip/@localStore 属性里面的 uid 表示在本地库里面存储 UID 对照关系，inventory 表示在本地库存储盘点结果(从而也就不把盘点结果写回 SIP 服务器)-->
+
+  <uploadInterface protocol='' baseUrl='http://39.98.57.213:89'/>
+  <!-- 这个属性配置了上传盘点结果的web地址，该参数是根据实际需要来配置的。如果不上传则不配置-->
 
   <barcodeValidation>
     <validator >
@@ -66,7 +71,7 @@ dp2ssl 中的盘点功能，其参数需要在用户文件夹的 inventory.xml �
 </root>
 ```
 
-其中，root/library/@locationList 属性负责配置各个**馆藏地的名称（这个馆藏地名称需要到SIP2服务器上确认后照样配置）**。SIP2 协议方式下用到了本参数；
+其中，root/library/@locationList **。SIP2 协议方式下用到了本参数；
 
 root/sip/@localStore 属性负责配置本地存储特性。属性值为**uid inventory二者的组合(逗号连接)**。uid 表示要在本地库里面存储 UID--> PII 对照关系，inventory 表示要在本地库里面存储盘点结果(这意味着 dp2ssl 不会把盘点结果用 SIP2 协议 API 写回服务器,形成了信息孤岛)。
 
@@ -74,7 +79,7 @@ root/sip/@localStore 属性负责配置本地存储特性。属性值为**uid in
 
 如果需要将盘点数据上传到第三方web系统，以供后期查询。还需要在root元素下配置uploadInterface protocol元素，如下：
 
-`<uploadInterface protocol='' baseUrl='http://39.98.57.213:89'/>`
+
 
 以上`'http://39.98.57.213:89' `表示盘点结果上传到的系统的地址。
 
