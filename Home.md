@@ -160,6 +160,7 @@
   * [[如何打印出纳流水]]
   * [dp2系统现有批处理和统计方案](https://github.com/DigitalPlatform/dp2/issues/382)
   * [恢复数据异常的书目或读者信息](https://github.com/DigitalPlatform/dp2/issues/454)
+  * [dp2系统摄像头相关功能说明](https://github.com/DigitalPlatform/dp2/wiki/dp2%E7%B3%BB%E7%BB%9F%E6%91%84%E5%83%8F%E5%A4%B4%E7%9B%B8%E5%85%B3%E5%8A%9F%E8%83%BD%E8%AF%B4%E6%98%8E)
  
 * dp2内务--图书订购验收--基础操作（二级）
   * [[dp2系统图书订购验收流程]]
