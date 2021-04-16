@@ -32,3 +32,6 @@
 * dp2OPAC公共查询系统--常见问题处理
   * [如何解决opac.xml访问被拒绝的问题](https://github.com/DigitalPlatform/dp2/issues/276)
   * [访问OPAC发现报错 应用程序中的服务器错误](https://github.com/DigitalPlatform/dp2/issues/538)
+
+* 报表相关的其他功能
+  * [[如何查询某段时间某确定馆藏图书的借阅排行]]
