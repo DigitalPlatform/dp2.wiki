@@ -3,6 +3,7 @@
 * RFID技术下的盘点 之 盘点前相关的准备
   * [RFID高频点检仪的操作](https://github.com/DigitalPlatform/dp2/issues/757)
   * [如何加工层架标信息](https://github.com/DigitalPlatform/dp2/issues/759)
+  * [[盘点模块个性化配置]]
 
 ***
 * dp2服务器连机盘点
