@@ -4,6 +4,7 @@
   * [RFID高频点检仪的操作](https://github.com/DigitalPlatform/dp2/issues/757)
   * [如何加工层架标信息](https://github.com/DigitalPlatform/dp2/issues/759)
   * [[盘点模块个性化配置]]
+  * [[如何利用RfidTool获得标签信息对照表]]
   * [[盘点前如何关联标签UID]]
 
 ***
