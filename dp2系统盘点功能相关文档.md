@@ -13,7 +13,6 @@
 
 ***
 * 异构系统服务器盘点
-  * [第一次盘点前 关联标签UID-使用RfidTool](https://github.com/DigitalPlatform/dp2/wiki/%E7%9B%98%E7%82%B9%E5%89%8D%E5%85%B3%E8%81%94%E6%A0%87%E7%AD%BEUID-%E4%BD%BF%E7%94%A8RfidTool)
   * [[图书RFID盘点-半功能 SIP2 服务器的盘点]]
   * [[SIP2服务器盘点下如何查看盘点数据库中的记录]]
 
