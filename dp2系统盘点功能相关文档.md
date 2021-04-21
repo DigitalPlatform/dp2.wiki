@@ -4,10 +4,10 @@
   * [RFID高频点检仪的操作](https://github.com/DigitalPlatform/dp2/issues/757)
   * [如何加工层架标信息](https://github.com/DigitalPlatform/dp2/issues/759)
   * [[盘点模块个性化配置]]
+  * [[盘点前如何关联标签UID]]
 
 ***
 * dp2服务器连机盘点
-  * [[盘点前关联标签UID-使用dp2ssl直连dp2library服务器关联]]
   * [图书RFID盘点-直连dp2libary服务器盘点](https://github.com/DigitalPlatform/dp2/issues/760)
 
 ***
