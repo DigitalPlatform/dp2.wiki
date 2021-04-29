@@ -18,11 +18,11 @@ dp2kernel模块是dp2library的底层模块，可以将两者看为一个整体�
 同样OPAC模块也属于服务器端模块，dp2OPAC访问dp2library，OPAC数据目录也应放在一起。一般数据目录规则为如下层次结构：   
 ```
 dp2（最上级目录）   
---lib1（第一个图书馆）   
+--lib1（第一个图书馆实例名）   
 ----kernel_data（dp2library实例的数据目录）   
 ----library_data（dp2kernel实例的数据目录）   
 ----opac_data（dp2opac实例的数据目录）   
---lib2（第二个图书馆）   
+--lib2（第二个图书馆实例名）   
 ----kernel_data   
 ----library_data   
 ----opac_data   
