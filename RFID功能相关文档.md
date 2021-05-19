@@ -15,6 +15,7 @@
   * [[如何通过RfidTool批处理Rfid标签]]
 ***
 * 其他
+  * [[RFID相关异常处理]]
   * [[如何给读者绑定RFID卡]]
   * [图书馆射频识别](https://github.com/DigitalPlatform/dp2/issues/257)
   * [各型号 RFID 读卡器的配置参数](https://github.com/DigitalPlatform/dp2/issues/284)
