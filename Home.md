@@ -70,7 +70,7 @@
   * [[dp2内务安装]]
   * [[dp2内务如何升级]]
   * [[如何制作dp2内务安装包]] 
-  * [如何安装著者号码服务功能](https://github.com/DigitalPlatform/dp2/issues/111)
+  * [断网状态下如何服务器配置本地拼音库和著者号码库](https://github.com/DigitalPlatform/dp2/wiki/%E6%96%AD%E7%BD%91%E7%8A%B6%E6%80%81%E4%B8%8B%E5%A6%82%E4%BD%95%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%85%8D%E7%BD%AE%E6%9C%AC%E5%9C%B0%E6%8B%BC%E9%9F%B3%E5%BA%93%E5%92%8C%E8%91%97%E8%80%85%E5%8F%B7%E7%A0%81%E5%BA%93)
   * [dp2library 中如何安装拼音服务功能](https://github.com/DigitalPlatform/dp2/issues/98)
   * [[如何申请序列号]]
   * [[登录时提示“dp2 circulation被木马软件干扰，无法启动”的处理]]
