@@ -129,6 +129,8 @@ getbibliosummary,getbiblioinfo,searchitem,getiteminfo
 
 * 其它批处理任务：batchtask
 
+* 在opac进入管理界面查看系统日志：manageopac（权限列表中没有，需要手动配置）
+
 ***
 统计窗
 * 报表窗: searchitem、searchreader、(searchbiblio或searchauthority)、getoperlog、getuser
