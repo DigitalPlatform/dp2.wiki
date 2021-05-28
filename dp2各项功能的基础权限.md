@@ -129,7 +129,7 @@ getbibliosummary,getbiblioinfo,searchitem,getiteminfo
 
 * 其它批处理任务：batchtask
 
-* 在opac进入管理界面查看系统日志：manageopac（权限列表中没有，需要手动配置）
+* 在opac进入管理界面查看系统日志：manageopac（权限列表中没有，需要手动输入）
 
 ***
 统计窗
