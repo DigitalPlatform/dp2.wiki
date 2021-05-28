@@ -1,3 +1,6 @@
+2021-5-28
+dp2installer 和 dp2libraryxe 更新了。最新版的 dp2OPAC 需要账户具有 manageopac 权限才能使用 management.aspx 页面。
+
 2021-3-22
 其中 palmcenter 和 dp2library 模块都更新了。最新的 palmcenter 可能要求最新的 dp2library(xe) 模块配套使用才行。最新版 dp2installer 的 palmcenter 配置对话框里面可以设置登记掌纹时的扫描次数
 
