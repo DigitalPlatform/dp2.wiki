@@ -28,7 +28,7 @@
   * [如何查看服务器模块dp2kernel/dp2library/dp2opac的日志](https://github.com/DigitalPlatform/dp2/issues/364)
   * [[如何为单机版创建opac]]
   * [dp2OPAC的默认文档增加searchbiblio.aspx页面](https://github.com/DigitalPlatform/dp2/issues/334)
-  * [如何进入opac的管理界面](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8opac%E7%9A%84%E7%AE%A1%E7%90%86%E7%95%8C%E9%9D%A2%E6%9F%A5%E7%9C%8B%E7%B3%BB%E7%BB%9F%E9%94%99%E8%AF%AF%E6%97%A5%E5%BF%97%E5%92%8C%E6%9C%8D%E5%8A%A1%E5%99%A8windows%E6%97%A5%E5%BF%97)
+  * [如何进入opac的管理界面](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E8%BF%9B%E5%85%A5opac%E7%9A%84%E7%AE%A1%E7%90%86%E7%95%8C%E9%9D%A2)
 
 * dp2OPAC公共查询系统--常见问题处理
   * [如何解决opac.xml访问被拒绝的问题](https://github.com/DigitalPlatform/dp2/issues/276)
