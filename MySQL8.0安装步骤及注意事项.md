@@ -2,7 +2,7 @@
 
 
 ### 1. 软件下载
-MySQL下载地址：https://dev.mysql.com/downloads/mysql/   
+MySQL最新版本下载地址：https://dev.mysql.com/downloads/mysql/   
 目前我们测试过MySQL8.0.20及以下版本。
 如果要下载以前版本的安装包，点这个地址https://downloads.mysql.com/archives/installer/
 
