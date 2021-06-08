@@ -3,7 +3,8 @@
 
 ### 1. 软件下载
 MySQL下载地址：https://dev.mysql.com/downloads/mysql/   
-目前我们测试过MySQL8.0.16及以下版本。
+目前我们测试过MySQL8.0.20及以下版本。
+如果要下载以前版本的安装包，点这个地址https://downloads.mysql.com/archives/installer/
 
 在网页上点击“windows(x86,32&64-bit),MySQL Installer MSI)”右侧的 'Go to Download Page"，在弹出的页面，注意【Select Operating System】一栏显示的操作系统类别与您当前电脑的类别一致。
 
