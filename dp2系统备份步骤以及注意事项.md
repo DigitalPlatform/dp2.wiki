@@ -46,8 +46,13 @@ statis 统计信息备份：启动dp2 installer-点菜单【dp2Library】-【打
 opac数据：启动dp2 installer-点菜单【dp2OPAC】-【打开数据文件夹】-选择实例-进入实例的opac_data目录，上翻一级，将整个 opac_data子目录拷贝出来。
 
 ## 5.其他
-有些用户习惯直接将kernel_data,library_data和opac_data目录直接拷贝，这样拷贝的数据是完整，但是拷贝时需要注意让相dp2 kernel和dp2library服务器停止运行后才能进行，因为系统运行过程中，有些文件处于实时更新状态，无法直接拷贝。
+有些用户习惯直接将kernel_data,library_data和opac_data目录直接拷贝，拷贝时需要注意让相dp2 kernel和dp2library服务器停止运行后才能进行，因为系统运行过程中，有些文件处于实时更新状态，无法直接拷贝。
 
 如果要拷贝服务器上的kernel_data,library_data目录，一般建议在下班后进行。因为实例一旦停止，前端就无法访问，可能影响正常的工作。
 
+另外，直接拷贝数据文件时还需要同时将底层数据库的相关文件拷贝下来，与kernel_data,library_data和opac_data存放在一起。
+
+**通过备份kernel_data,library_data和opac_data和底层数据库文件得到的备份，只能用来恢复到相同底层数据库的实例。如果底层数据库发生了变化，这些数据可能无法用来恢复系统。**
+
+**所以，我们还是推荐通过dp2内务或者dp2batch来做大备份，得到的.bak大备份文件是一个中立的格式，可以适用于多种底层数据库的情况。**
 
