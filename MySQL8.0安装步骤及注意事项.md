@@ -69,3 +69,6 @@ MySQL数据目录一般安装到D盘，系统目录酌情考虑c盘或d盘。（
 
 4）在dp2installer，创建dp2kernel实例，SQL服务器名地址应该填：（```127.0.0.1;pipe=MYSQL;protocol=NamedPipe```），正常通过SQL连接验证，配置dp2kernel成功。
 
+
+**
+附：Mysql的卸载：https://github.com/DigitalPlatform/dp2/issues/374
