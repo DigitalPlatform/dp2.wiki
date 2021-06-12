@@ -18,7 +18,8 @@ IIS全称“Internet Information Services”, IIS组件是一种Web(网页)服�
 参考：[[如何启用MSMQ组件]]
 
 ## 4. 检查电脑上.NET Framework版本是否达到4.7.2  
-如何检查.NET版本参考：https://github.com/DigitalPlatform/dp2/issues/294  
+如何检查.NET版本参考：https://github.com/DigitalPlatform/dp2/issues/294  。windows server 2008R的操作系统需要先具备两个证书后才能安装4.7.2，相关说明也在文档里面。
+
 dp2 installer安装时会自动检查并安装.NET framework 4.7.2。如果自动安装不成功，再考虑手动安装 https://github.com/DigitalPlatform/dp2/issues/329。   
 
 ## 5 安装底层数据库软件
