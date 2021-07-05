@@ -69,9 +69,7 @@ dp2Installer安装地址：http://dp2003.com/dp2Installer/v3/publish.htm
 
 ### 2.3 设置SQL服务器（以MySQL Serval为例）
 在SQL服务器一栏选择“MySQL Serval”，然后点后面【…】按钮   
-输入**SQL服务器名**：
-旧：127.0.0.1;pipe=MYSQL;protocol=NamedPipe   
-新：127.0.0.1;protocol=NamedPipe;pipe=MYSQL;AllowPublicKeyRetrieval=True
+输入**SQL服务器名**：127.0.0.1;pipe=MYSQL;protocol=NamedPipe   
 
 SQL服务器名下面的**SSL模式**：选择 None   
 输入MySQL帐户信息：用户名和密码(使用MYSQL的用户名root和安装时设置的密码）
