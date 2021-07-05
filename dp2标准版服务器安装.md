@@ -72,6 +72,7 @@ dp2Installer安装地址：http://dp2003.com/dp2Installer/v3/publish.htm
 输入**SQL服务器名**：
 旧：127.0.0.1;pipe=MYSQL;protocol=NamedPipe   
 新：127.0.0.1;protocol=NamedPipe;pipe=MYSQL;AllowPublicKeyRetrieval=True
+
 SQL服务器名下面的**SSL模式**：选择 None   
 输入MySQL帐户信息：用户名和密码(使用MYSQL的用户名root和安装时设置的密码）
 
