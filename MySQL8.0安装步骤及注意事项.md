@@ -37,11 +37,10 @@ MySQL数据目录一般安装到D盘，系统目录酌情考虑c盘或d盘。（
  <img src='http://dp2003.com/img/zj/MySQL17.png' width='480px'/>
 
 7）在Authentication Method页面下，按照下图选择第二项 Use Legacy Authentication Method（Retain MySQL 5.X compatibility），点击Next下一步。
-（如果此项选择第一项 Use Strong Password Encrption For Authentication,在安装到后面的时候会在 Apple Configuration 下出现"starting Server错误。）
-
-
 
  <img src='http://dp2003.com/img/zj/my-18-1.png' width='480px'/>
+
+如果选择的是Use Strong Password Encrption For Authentication，则dp2kernel连接时，要使用的连接串为`127.0.0.1;protocol=NamedPipe;pipe=MYSQL;AllowPublicKeyRetrieval=True`
 
 在Accounts and Roles 页面下，设置密码（密码要设置稍微复杂点，太简单可能无法通过此步），点击Next。
 
