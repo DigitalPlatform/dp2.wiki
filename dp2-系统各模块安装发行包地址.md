@@ -115,3 +115,6 @@ http://dp2003.com/dp2sipclient/v1/publish.htm
 
 ## RFIDtool脱机加工
 http://dp2003.com/rfidtool/v1/publish.htm
+
+## dp2inventory盘点
+https://dp2003.com/dp2inventory/v1/publish.htm
