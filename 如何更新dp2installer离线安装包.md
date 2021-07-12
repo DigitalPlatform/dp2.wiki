@@ -1,3 +1,5 @@
+有些用户由于服务器无法连外网，不能采用clickonce方式安装dp2installer，也无法对dp2installer进行连网升级。要用新版本时，只能更新离线安装包。更新步骤如下
+***
 ### 1.备份OPAC虚拟目录(OPAC定制用户使用此步骤)
 进入C:\inetpub\wwwroot\文件夹下，将dp2OPAC文件夹拷贝到软盘或者U盘中进行临时备份。
 
