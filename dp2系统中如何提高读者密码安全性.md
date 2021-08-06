@@ -4,9 +4,9 @@ dp2系统升级后（标准版服务器library (3.69.7879.25313)版本以上；�
 
 ***
 ### 一、读者密码失效时间参数的配置  
-在library.xml中root根元素下的login元素中增加配置patronPasswordExpireLength元素，并设置密码的有效期限。比如`<login patronPasswordExpireLength="90days" />`表示读者密码有效期为90天（配置的时候要注意login元素要以“ /”结尾）。
+在library.xml中root根元素下的login元素中增加配置patronPasswordExpireLength属性，并设置密码的有效期限。比如`<login patronPasswordExpireLength="90days" />`表示读者密码有效期为90天（配置的时候要注意login元素要以“ /”结尾）。
 
-1.读者密码失效时间参数配置后立即生效。此后新建读者记录，或者重新修改老读者密码后，读者记录xml中password 元素下，会增加expire元素，表示该读者密码的失效时间。
+1.读者密码失效时间参数配置后立即生效。此后新建读者记录，或者重新修改老读者密码后，读者记录xml中password 元素下，会增加expire属性，表示该读者密码的失效时间。
 
 读者记录xml中的passoword元素存在于dp2kernel服务器底层，只能在dp2kernel服务器上采用dp2rms工具来观察，无法直接从内务看到。
 
@@ -34,7 +34,7 @@ dp2系统升级后（标准版服务器library (3.69.7879.25313)版本以上；�
 
 读者密码的健壮性，即读者密码设则的格式要求。配置了健壮性参数之后，对读者所设置的密码强度要求会更高，进一步加强了读者密码的安全性。
 
-其配置为：在library.xml，root根元素login元素下，增加patronPasswordStyle元素以及属性：`<login patronPasswordStyle="style-1" />`
+其配置为：在library.xml，root根元素login元素下，增加patronPasswordStyle属性：`<login patronPasswordStyle="style-1" />`
 
 其表示在内务中新建或者修改密码的规则为：
 ```
@@ -71,7 +71,7 @@ dp2系统升级后（标准版服务器library (3.69.7879.25313)版本以上；�
 
 这个权限的意思是读者的密码永不失效，即使过了密码失效期，配置了该权限的读者密码也不会失效。
 
-如果将neverexpire配置到某个读者权限，一经配置立即生效。该读者xml中的password expire元素立即被清除，读者的密码不会失效。
+如果将neverexpire配置到某个读者权限，一经配置立即生效。该读者xml中的password 下expire属性立即被清除，读者的密码不会失效。
 
 如果将该权限配置在reader用户，配置后不会立即生效。在系统执行一次超期通知后，会将所有读者xml记录中“password元素”的“expire”属性删除掉。这些读者的密码将不会受有效期的限制。一般系统会在当晚12点自动执行超期通知。
 
