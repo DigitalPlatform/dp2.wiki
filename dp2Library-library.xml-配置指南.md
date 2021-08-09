@@ -55,6 +55,9 @@ verifyBarcode属性定义了服务器端是否校验条码（包括校验册条�
 ## notifyTypes(circulation/@notifyTypes)
 notifyTypes属性定义了是否发送借书还书通知。例如`notifyTypes="mq"`
 
+## acceptBlankReaderBarcode(circulation/@acceptBlankReaderBarcode)
+acceptBlankReaderBarcode属性定义了保存读者记录的时候是否接受空证条码号。
+
 # valueTables 元素 -- 值列表配置
 值列表一般只配置订购渠道，订购状态，订购类型，经费来源这几项。馆藏地，读者类型，册类型这些因为在其他地方有配置，值列表就不用配置了。如果值列表也配置了，则其他地方的配置就会失效，而以值列表的配置为先。
 
