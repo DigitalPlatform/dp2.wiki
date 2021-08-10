@@ -107,7 +107,8 @@ Rfid中心安装地址：https://dp2003.com/rfidcenter/v1/publish.htm
     </validator>
 
 ```
-  <!--以上entity元素定义了册条码校验规则，shelf元素定义了层架标校验规则-->
+  以上entity元素定义了册条码校验规则，shelf元素定义了层架标校验规则。
+  
 
 ### 5.导入UID-UII对照表
 在dp2ssl中，点击【盘点】，进入【主菜单】。点【维护】-【导入UIC->PII对照表】，将预先准备好的UID-UII对照表导入dp2ssl。
