@@ -47,7 +47,7 @@ level9	|"加上：掌纹、指纹、人脸特征值，对象(证照片，人脸�
 对于公众号来说，为了安全的需要，新版本系统将公众号内部运行的capo的权限分到了三个账号当中：capo、weixin_wx_registerByPatron、wx_changeTelByPatron。其中capo账号只有4个基础权限：bindpatron（绑定读者账号）,simulatereader（模拟读者登录）,simulateworker（模拟工作人员登录）,getSystemParameter（获得系统能够参数）。
 如果服务器上配置了密码有效期限，为了使capo的密码不被强制重置，还需要配置neverexpire权限。
 
-注：公众号里绑定读者账号时，capo不需要获得读者信息，而是直接绑定信息传给服务器绑定的；simulatereader和simulateworker两个权限，是capo作为系统中的代理账号，在“代替”读者或馆员做事时所需要的权限，这个权限处理过程中如果用到密码，capo是不知道的，只能由读者或者馆员自己来输入（就像到银行柜台存取款时，工作人员要用一个账号在系统里面操作，遇到输密码的时候由用户自己输入）。
+注：公众号里绑定读者账号时，capo绑定账号时，不需要获得读者信息，而是直接绑定信息传给服务器绑定的；simulatereader和simulateworker两个权限，是capo作为系统中的代理账号，在“代替”读者或馆员做事时所需要的权限，这个权限处理过程中如果用到密码，capo是不知道的，只能由读者或者馆员自己来输入（就像到银行柜台存取款时，工作人员要用一个账号在系统里面操作，遇到输密码的时候由用户自己输入）。capo的主要用途就是绑定账号和找回密码。
 
 weixin_wx_registerByPatron是专门用来获得或者修改读者记录中除了手机号码以外的其他信息的代理账号，需要包含的权限有：getreaderinfo:name|gender|department|tel|comment|barcode|state|readerType|refID|libraryCode,setreaderinfo:name|gender|department|tel|comment|barcode|state|readerType|refID|libraryCode|r_delete，如果服务器上配置了密码有效期限，为了使capo的密码不被强制重置，还需要配置neverexpire权限
 
