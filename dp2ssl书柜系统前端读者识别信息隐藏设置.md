@@ -18,25 +18,21 @@ barcode代表证条码号，3|4表示只显示前3位和后4位，中间的内�
 
 ### 3.以第2种方式在书柜界面隐藏的内容不局限于隐藏证条码，也可以隐藏姓名或者读者单位。
 
-value值配置如下表（具体效果待有验证）
 
-配置|书柜界面显示效果|
--|-
+配置value="name:1|0"时，  姓名仅显示第一个数字，其余全部为星号
 
-4.1 当配置value="name:1|0时，预期姓名仅显示第一个数字，其余全部为星号
+配置value="name:clear"时，姓名为空
 
-4.2 当配置value="name:clear预期姓名为空
+配置value="name:mask"时， 姓名全部为星号
 
-4.3 当配置value="name:mask预期姓名全部为星号
+配置value="department:1|0"时，不显示姓名字段，语音播报：证条码号全部
 
-4.4 当配置value="department:1|0"预期：不显示姓名字段，语音播报：证条码号全部
+配置value="department:mask"时，显示单位字段全部变为星号
 
-4.5 当配置value="department:mask"预期：显示单位字段全部变为星号
+配置value="department:clear"时，显示单位字段为空
 
-4.6 当配置value="department:clear"预期：显示单位字段为空
+配置value="barcode:1|0"时，显示证条码号字段仅第一个，后面全部为空
 
-4.7 当配置value="barcode:1|0"预期：显示证条码号字段仅第一个，后面全部为空
+配置value="barcode:mask"时，显示证条码号字段全部为星号
 
-4.8 当配置value="barcode:mask"预期：显示证条码号字段全部为星号
-
-4.9 当配置value="barcode:clear"预期：显示证条码号字段为空
+配置value="barcode:clear"时，显示证条码号字段为空
