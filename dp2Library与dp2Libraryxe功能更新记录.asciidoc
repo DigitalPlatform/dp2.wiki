@@ -1,3 +1,9 @@
+2021-8-10
+dp2installer dp2libraryxe 更新，对公众号代理账户的权限进行了重新定义和架构，并增加了公众号部分显示读者姓名和证条码号功能。
+
+2021-7-29
+dp2installer dp2libraryxe 更新，增加了读者和馆员账号密码有效期限以及密码健壮性配置。
+
 2021-5-28
 dp2installer 和 dp2libraryxe 更新了。最新版的 dp2OPAC 需要账户具有 manageopac 权限才能使用 management.aspx 页面。
 
