@@ -248,6 +248,7 @@
   * [[dp2系统中如何提高读者密码安全性]]
   * [[dp2系统中如何提高馆员密码的安全性]]
   * [dp2系统提高安全性 数据传输的加密和隐藏功能](https://github.com/DigitalPlatform/dp2/wiki/dp2%E7%B3%BB%E7%BB%9F%E6%8F%90%E9%AB%98%E5%AE%89%E5%85%A8%E6%80%A7--%E6%95%B0%E6%8D%AE%E4%BC%A0%E8%BE%93%E7%9A%84%E5%8A%A0%E5%AF%86%E5%92%8C%E9%9A%90%E8%97%8F%E5%8A%9F%E8%83%BD)
+  * [[如何配置馆员账号分级权限]]
   * [读者证号直接使用学籍号，是否有信息安全性问题](https://github.com/DigitalPlatform/dp2/issues/49)
 
 * 实用知识
