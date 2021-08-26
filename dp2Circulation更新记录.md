@@ -1,3 +1,5 @@
+2021-8-25 dp2circulation 更新了。最新版 dp2circulation 的快捷出纳窗提供了复选还书和续借的功能。要求和 dp2library 3.84 以上(也就是这个最新版)配套使用，并且当前账户具有 client_multiplecharging 权限。
+
 2021/08/25 dp2circulation 更新了. 可以在实体查询窗采用ctrl+批处理-删除册记录 来删除在借册记录。
 
 2021/08/24 dp2circulation 更新了  实体查询窗导出记录到 .bdf 文件的功能做了优化，在网络出现故障的时候会弹出报错对话框并自动重试；另外也把导出进度显示改正确了。
