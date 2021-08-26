@@ -1,3 +1,6 @@
+2021-8-25
+dp2installer 正式版和 dp2libraryxe 正式版更新了。最新版 dp2circulation 的快捷出纳窗提供了复选还书和续借的功能。要求和 dp2library 3.84 以上(也就是这个最新版)配套使用，并且当前账户具有 client_multiplecharging 权限
+
 2021-8-10
 dp2installer dp2libraryxe 更新，对公众号代理账户的权限进行了重新定义和架构，并增加了公众号部分显示读者姓名和证条码号功能。
 
