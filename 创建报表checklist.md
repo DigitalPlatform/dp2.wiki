@@ -42,6 +42,6 @@
 rest.http__****_8001_dp2library****_**_：表示所连接的服务器
 supervisor:表示登录服务器所用账号
 
-4. 可通过sqlite前端工具打开----【下载地址：https://sqlitebrowser.org/blog/version-3-12-2-released/】
+4. 可通过sqlite前端工具打开----【下载地址：https://sqlitebrowser.org/blog/version-3-12-2-released】
 
 
