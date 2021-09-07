@@ -10,7 +10,8 @@
 【控制面板】-【程序】-【程序与功能】-点击左上方【 启用或关闭windows功能】，勾选【Internet Information Services】，同时勾选【万维网服务】-【应用程序开发】下面的【.NET Extensibility 3.5】、【.NET Extensibility 4.7】、【ASP.NET 3.5】、【ASP.NET 4.7】、ISAPI扩展、ISAPI筛选器
 
 
-Windows Server 2016下如何启用IIS
+Windows Server 2016下如何启用IIS,有关net framework 3.5相关的功能都不勾选才能安装成功。
+
 https://jingyan.baidu.com/article/91f5db1b10b2a31c7f05e320.html
 
 https://www.cnblogs.com/yanglang/p/11056924.html
