@@ -12,6 +12,10 @@
 
 **有些电脑上是【.NET Extensibility 4.6】，与4.7.2是兼容的版本。**
 
+安装IIS是为后续部署OPAC做准备，对于dp2系统来说，NET.Framework有4.6或者4.7版本就够了。
+
+如果服务器还需要安装其他系统，可能需要同时装上NET.Framework 3.5>
+
 Windows Server 2016下如何启用IIS,**有关net framework 3.5相关的功能都不勾选才能安装成功。**
 
 https://jingyan.baidu.com/article/91f5db1b10b2a31c7f05e320.html
