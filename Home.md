@@ -58,7 +58,7 @@
   * [windows server 2008上dp2installer报错如何处理](https://github.com/DigitalPlatform/dp2/issues/749)
   * [[dp2系统采用.netframework 4.7.2模块后的升级注意事项]]
   * [dp2系统升级到V3版本常见问题解答](https://github.com/DigitalPlatform/dp2/issues/117)
-  * [如何制作 dp2Installer 离线安装包](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E5%88%B6%E4%BD%9C-dp2%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%9A%84%E7%A6%BB%E7%BA%BF%E5%AE%89%E8%A3%85%E5%8C%85)
+  * [如何制作dp2服务器的离线安装包](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E5%88%B6%E4%BD%9C-dp2%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%9A%84%E7%A6%BB%E7%BA%BF%E5%AE%89%E8%A3%85%E5%8C%85)
   * [如何更新dp2installer离线安装包](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E6%9B%B4%E6%96%B0dp2installer%E7%A6%BB%E7%BA%BF%E5%AE%89%E8%A3%85%E5%8C%85)
   * [单机版服务器的安装](文档-单机版服务器的安装)
   * [如何通过更改dp2libraryXE的目录，实现服务器实例的切换？](https://github.com/DigitalPlatform/dp2/issues/199)
