@@ -1,3 +1,7 @@
+## RFID相关操作视频
+[dp2inventory操作视频](http://dp2003.com/video/rfid/dp2inventory操作视频.mp4)
+
+
 ## 日常服务小视频
 [S2019001-如何查看某个班级有在借未还图书的学生信息](http://dp2003.com/video/S2019001-如何查看某个班级有在借未还图书的学生信息.mp4)
 
