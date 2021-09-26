@@ -1,5 +1,6 @@
 ## RFID相关操作视频
 [dp2inventory操作视频](http://dp2003.com/video/rfid/dp2inventory操作视频.mp4)
+
 [盘点仪使用方法及参数配置.mp4](http://dp2003.com/video/rfid/盘点仪使用方法及参数配置.mp4)
 
 ## 日常服务小视频
