@@ -45,7 +45,7 @@
   * [如何为服务器启用加密 http 以外的其他协议](https://github.com/DigitalPlatform/dp2/issues/381)
   * [dp2installer无法运行时如何查看dp2服务器的URL](https://github.com/DigitalPlatform/dp2/issues/831)
   * [OPAC相关操作文档](https://github.com/DigitalPlatform/dp2/wiki/OPAC%E9%85%8D%E7%BD%AE%E4%BB%A5%E5%8F%8A%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E5%A4%84%E7%90%86)
-  * [公众号的使用和配置](https://github.com/DigitalPlatform/chord/wiki)
+  * [公众号的使用和配置](https://github.com/DigitalPlatform/chord/wiki)  ~~
   * [dp2Capo安装配置](https://github.com/DigitalPlatform/chord/wiki/dp2Capo-安装配置)
   * [[关于MSMQ配置与微信通知]]
   * [MSMQ配置说明](https://github.com/DigitalPlatform/dp2/issues/92)
