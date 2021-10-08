@@ -147,7 +147,7 @@
 
 * dp2内务--基础操作（一级）
 
-  * [读者管理以及相关问题处理](https://github.com/DigitalPlatform/dp2/wiki/%E8%AF%BB%E8%80%85%E7%AE%A1%E7%90%86%E4%BB%A5%E5%8F%8A%E7%9B%B8%E5%85%B3%E9%97%AE%E9%A2%98%E5%A4%84%E7%90%86)   ~~
+  * [读者管理以及相关问题处理](https://github.com/DigitalPlatform/dp2/wiki/%E8%AF%BB%E8%80%85%E7%AE%A1%E7%90%86%E4%BB%A5%E5%8F%8A%E7%9B%B8%E5%85%B3%E9%97%AE%E9%A2%98%E5%A4%84%E7%90%86)   
   * [图书管理以及相关问题处理 包含书目与册相关文档](https://github.com/DigitalPlatform/dp2/wiki/%E5%9B%BE%E4%B9%A6%E7%AE%A1%E7%90%86%E4%BB%A5%E5%8F%8A%E7%9B%B8%E5%85%B3%E9%97%AE%E9%A2%98%E5%A4%84%E7%90%86-%E5%8C%85%E5%90%AB%E4%B9%A6%E7%9B%AE%E4%B8%8E%E5%86%8C%E7%9B%B8%E5%85%B3%E6%96%87%E6%A1%A3)    ~~
   * [[总分馆模式下实体查询窗只看本分馆册功能说明]]
   * [[书目查重相关文档]]
@@ -187,6 +187,7 @@
   * [[如何导入ISO2709文件]]
   * [[dp2通道管理]]
   * [使用分列功能在EXCEL中实现按中图法分类号或者种次号排序](https://github.com/DigitalPlatform/dp2/issues/189)
+  * [内务【用户窗】默认登录账号设置]
 
 * dp2内务--数字资源管理--基础操作（二级）
   * [[如何上传本地数字资源到dp2系统]]
