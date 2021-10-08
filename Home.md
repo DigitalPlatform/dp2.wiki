@@ -187,7 +187,7 @@
   * [[如何导入ISO2709文件]]
   * [[dp2通道管理]]
   * [使用分列功能在EXCEL中实现按中图法分类号或者种次号排序](https://github.com/DigitalPlatform/dp2/issues/189)
-  * [内务【用户窗】默认登录账号设置]
+  * [内务【用户窗】默认登录账号设置](https://github.com/DigitalPlatform/dp2/wiki/%E5%86%85%E5%8A%A1%E4%B8%AD%E3%80%90%E7%94%A8%E6%88%B7%E7%AA%97%E3%80%91%E9%BB%98%E8%AE%A4%E7%99%BB%E5%BD%95%E8%B4%A6%E5%8F%B7%E8%AE%BE%E7%BD%AE)
 
 * dp2内务--数字资源管理--基础操作（二级）
   * [[如何上传本地数字资源到dp2系统]]
