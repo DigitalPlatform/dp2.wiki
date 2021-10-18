@@ -14,6 +14,8 @@
 
 ## 一、基础操作系列
 
+[dp2library安装绿色包教程](http://dp2003.com/video/安装dp2library绿色包.mp4)
+
 [dp2内务前端安装](http://dp2003.com/video/1.1基础操作-dp2内务安装.mp4)
 
 [dp2单机版安装](http://dp2003.com/video/1.2基础操作-dp2单机版安装.mp4)
