@@ -75,19 +75,20 @@
   * [[如何申请序列号]]
   * [[登录时提示“dp2 circulation被木马软件干扰，无法启动”的处理]]
   * [[dp2系统时钟管理]]
+
+  * [[如何查看操作日志]]
+  * [[如何修复操作日志]]
+  * [dp2系统正常运行时需要保护的文件](https://github.com/DigitalPlatform/dp2/issues/716)
+  * [[关于dp2系统配置文件和数据xml文件的后台知识]]
   
 * 备份与恢复--管理员（一级）
   * [dp2系统备份步骤以及注意事项](https://github.com/DigitalPlatform/dp2/wiki/dp2%E7%B3%BB%E7%BB%9F%E5%A4%87%E4%BB%BD%E6%AD%A5%E9%AA%A4%E4%BB%A5%E5%8F%8A%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
   * [[如何进行系统大备份]]
+  * [[如何进行操作日志备份]]
   * [大备份过程中遇到的报错提示及解决方法](https://github.com/DigitalPlatform/dp2/issues/592#)
   * [如何完整恢复dp2系统](https://github.com/DigitalPlatform/dp2/issues/363)
-  * [[如何进行操作日志备份]]
   * [[如何用大备份恢复系统]]
-  * [[如何查看操作日志]]
   * [[如何前滚操作日志补充恢复系统]]
-  * [[如何修复操作日志]]
-  * [dp2系统正常运行时需要保护的文件](https://github.com/DigitalPlatform/dp2/issues/716)
-  * [[关于dp2系统配置文件和数据xml文件的后台知识]]
   * [如何导出读者xml数据](https://github.com/DigitalPlatform/dp2/issues/691)
   * [[如何使用dp2batch导出 导入XML文件]]
   * [如何使用dp2 batch导出 导入大备份](https://github.com/DigitalPlatform/dp2/issues/743)
