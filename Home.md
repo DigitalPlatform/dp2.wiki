@@ -82,17 +82,17 @@
   * [[关于dp2系统配置文件和数据xml文件的后台知识]]
   
 * 备份与恢复--管理员（一级）
-  * [dp2系统备份步骤以及注意事项](https://github.com/DigitalPlatform/dp2/wiki/dp2%E7%B3%BB%E7%BB%9F%E5%A4%87%E4%BB%BD%E6%AD%A5%E9%AA%A4%E4%BB%A5%E5%8F%8A%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
-  * [[如何进行系统大备份]]
-  * [[如何进行操作日志备份]]
-  * [大备份过程中遇到的报错提示及解决方法](https://github.com/DigitalPlatform/dp2/issues/592#)
-  * [如何完整恢复dp2系统](https://github.com/DigitalPlatform/dp2/issues/363)
-  * [[如何用大备份恢复系统]]
-  * [[如何前滚操作日志补充恢复系统]]
-  * [如何导出读者xml数据](https://github.com/DigitalPlatform/dp2/issues/691)
-  * [[如何使用dp2batch导出 导入XML文件]]
-  * [如何使用dp2 batch导出 导入大备份](https://github.com/DigitalPlatform/dp2/issues/743)
-  * [如何导出图书数据bdf档-含书目记录和册记录](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E5%AF%BC%E5%87%BA%E5%8C%85%E5%90%AB%E4%B9%A6%E7%9B%AE%E8%AE%B0%E5%BD%95%E5%92%8C%E5%86%8C%E8%AE%B0%E5%BD%95%E7%9A%84bdf%E6%A1%A3)
+  * 1.[dp2系统备份步骤以及注意事项](https://github.com/DigitalPlatform/dp2/wiki/dp2%E7%B3%BB%E7%BB%9F%E5%A4%87%E4%BB%BD%E6%AD%A5%E9%AA%A4%E4%BB%A5%E5%8F%8A%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
+  * 2.[[如何进行系统大备份]]
+  * 3.[[如何进行操作日志备份]]
+  * 4.[如何完整恢复dp2系统](https://github.com/DigitalPlatform/dp2/issues/363)
+  * 5.[[如何用大备份恢复系统]]
+  * 6.[[如何前滚操作日志补充恢复系统]]
+  * 7.[如何导出读者xml数据](https://github.com/DigitalPlatform/dp2/issues/691)
+  * 8.[如何导出图书数据bdf档-含书目记录和册记录](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E5%AF%BC%E5%87%BA%E5%8C%85%E5%90%AB%E4%B9%A6%E7%9B%AE%E8%AE%B0%E5%BD%95%E5%92%8C%E5%86%8C%E8%AE%B0%E5%BD%95%E7%9A%84bdf%E6%A1%A3)
+  * 9.[[如何使用dp2batch导出 导入XML文件]]
+  * 10.[如何使用dp2 batch导出 导入大备份](https://github.com/DigitalPlatform/dp2/issues/743)
+  * 11.[大备份过程中遇到的报错提示及解决方法](https://github.com/DigitalPlatform/dp2/issues/592#)
 
 * dp2library应用服务器基础配置--管理员（一级）
   * [[更新云服务器配置文件注意事项]]
