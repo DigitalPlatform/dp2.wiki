@@ -62,6 +62,14 @@ MySQL数据目录一般安装到D盘，系统目录酌情考虑c盘或d盘。（
 **以管理员身份运行**记事本或写字板程序，打开【my.ini】文件，修改如下。 **修改后，ctrl-s保存**。MySQL 8.0.22版本用记事本存为UTF-8编目格式后无法启动Mysql,需要采用特殊工具打开后修改相关参数，这样就不涉及到编码修改的问题，因为无法确认原来的编码是什么。
 
 ![image](https://user-images.githubusercontent.com/13568719/45911581-cca32700-be47-11e8-8f39-e6d820239445.png)
+**若下载的MySQL版本高于：8.0.23 时，还需配置再加一行代码：**
+打开 MySQL 的 my.ini 文件，在 [mysqld] 小节内增加一行 named_pipe_full_access_group 变量定义，如下：
+```
+[mysqld]
+
+named_pipe_full_access_group=everyone
+```
+相关文档：https://github.com/DigitalPlatform/dp2/issues/887
 
 3）修改my.ini配置完毕后，在windows服务下，需要重新启动一下MySQL服务。
 
