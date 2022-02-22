@@ -4,8 +4,8 @@
 * RFID技术下的盘点 之 盘点前相关的准备
   * [RFID高频点检仪的操作](https://github.com/DigitalPlatform/dp2/issues/757)
   * [如何加工层架标信息](https://github.com/DigitalPlatform/dp2/issues/759)
-  * [[如何利用RfidTool获得标签信息对照表]]
   * [[盘点前的准备]]
+  * [[如何利用rfidtool获得UID对照表]]
   * [[盘点前如何导入标签UID UII对照表]]
 
 ***
