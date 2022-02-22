@@ -6,7 +6,6 @@
   * [[用户如何反馈问题]]
   * [[为用户远程时的checklist]]
   * [收不到短信验证码的checklist](https://github.com/DigitalPlatform/dp2/issues/355)
-  * [[云服务器维护与升级规范]]
   * [关于服务器巡检](https://github.com/DigitalPlatform/dp2/issues/630)
   * [[帐户权限]]
   * [[培训班]]
