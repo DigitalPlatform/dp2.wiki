@@ -1,5 +1,12 @@
 # 目录
 
+* 21 RFID
+  * [005-如何设置机构代码](如何设置机构代码)
+
+
+
+***
+
 * 服务信息
   * [[服务常见问题解答]]
   * [dp2 系统应用视频集锦](https://github.com/DigitalPlatform/dp2/wiki/dp2%E7%B3%BB%E7%BB%9F%E7%9B%B8%E5%85%B3%E8%A7%86%E9%A2%91)
