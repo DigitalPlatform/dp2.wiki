@@ -31,7 +31,7 @@ MySQL数据目录一般安装到D盘，系统目录酌情考虑c盘或d盘。（
  6）在Type and Networking 界面，按照下图所示同时勾选中TCP/IP和Named Pipe（如果不勾选TCT/IP，在MySQL8.0版本安装会导致后期卡住。
 如果启用了TCP/IP选项，要使MySQL仅允许本机访问，加强安全性。）。
 
-为了系统更加安全，注意不勾选Open Windows Firewall ports for network access.这样能阻止外来的 TCP/IP 访问。如果安装中选中了，则会给防火墙的入站规则中增加允许3306端口，在安装完成之后可以在防火墙入站规则禁止 TCP 3306 端口入站。
+为了系统更加安全，注意不勾选Open Windows Firewall ports for network access.这样能阻止外来的 TCP/IP 访问。如果安装中选中了，则安装程序会自动给防火墙的入站规则中增加允许3306端口(这是不安全的做法)，在安装完成之后安装者可以手动在防火墙入站规则禁止 TCP 3306 端口入站。
 
 
  <img src='http://dp2003.com/img/zj/MySQL17.png' width='480px'/>
