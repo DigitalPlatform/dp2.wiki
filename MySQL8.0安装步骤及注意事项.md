@@ -77,7 +77,9 @@ named_pipe_full_access_group=everyone
 
 点windows开始菜单-【windows管理工具】-【服务】-从列表中选择【MySQL80】右击-【重新启动】。
 
-
+*注：后面在创建dp2kernel实例，要访问MySQL，注意访问MySQL的连接串的填写要分两种情况：
+在第七步Authentication Method设置界面，如果选择Use Legacy Authentication Method（Retain MySQL 5.X compatibility），则连接串为`127.0.0.1;protocol=NamedPipe;pipe=MYSQL`。
+如果选择的是Use Strong Password Encrption For Authentication，则dp2kernel连接时，要使用的连接串为`127.0.0.1;protocol=NamedPipe;pipe=MYSQL;AllowPublicKeyRetrieval=True`*
 
 **
 附：Mysql的卸载：https://github.com/DigitalPlatform/dp2/issues/374
