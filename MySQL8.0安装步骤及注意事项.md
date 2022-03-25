@@ -77,7 +77,6 @@ named_pipe_full_access_group=everyone
 
 点windows开始菜单-【windows管理工具】-【服务】-从列表中选择【MySQL80】右击-【重新启动】。
 
-4）在dp2installer，创建dp2kernel实例，SQL服务器名地址应该填：（```127.0.0.1;pipe=MYSQL;protocol=NamedPipe```），正常通过SQL连接验证，配置dp2kernel成功。
 
 
 **
