@@ -14,6 +14,8 @@
 
 ## 一、基础操作系列
 
+[通过内务将Excel格式转换为MARC格式](http://dp2003.com/video/通过内务将excel转换为marc.mp4)
+
 [dp2library安装绿色包教程](http://dp2003.com/video/安装dp2library绿色包.mp4)
 
 [dp2内务前端安装](http://dp2003.com/video/1.1基础操作-dp2内务安装.mp4)
@@ -83,11 +85,13 @@
 [6. 如何查看并导出RFID标签加工统计信息](http://dp2003.com/video/rfid/5.6如何查看并导出标签加工信息.mp4)
 
 ## 三、内务搭配各模块中心系列
-[人脸中心使用环境配置](http://dp2003.com/video/人脸登记环境注意事项.mp4)
+[批量好书推荐](http://dp2003.com/video/批量好书推荐.mp4)
 
 [内务登记人脸操作视频](http://dp2003.com/video/人脸登记.mp4)
 
 ## 四、微信公众号系列
+
+[通过内务将Excel格式转换为MARC格式](http://dp2003.com/video/通过内务将excel转换为marc.mp4)
 
 ["我爱图书馆"公众号简介](http://dp2003.com/video/20200417公众号功能简介.mp4)
 
