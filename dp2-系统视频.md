@@ -107,7 +107,7 @@
 
 1.21 线上基础操作培训
 
-[dp2系统简介-0517](http://www.dp2003.com/share/dp2%E7%B3%BB%E7%BB%9F%E7%AE%80%E4%BB%8B-0517.mp4)
+[dp2系统简介-0517](http://www.dp2003.com/files/share/dp2%E7%B3%BB%E7%BB%9F%E7%AE%80%E4%BB%8B-0517.mp4)
 
 [dp2系统电脑环境-0419](http://www.dp2003.com/share/dp2%E7%B3%BB%E7%BB%9F%E7%94%B5%E8%84%91%E7%8E%AF%E5%A2%83-0419.mp4)
 
@@ -125,7 +125,7 @@
 
 [如何创建书目库](http://www.dp2003.com/share/%E5%A6%82%E4%BD%95%E5%88%9B%E5%BB%BA%E4%B9%A6%E7%9B%AE%E5%BA%93-0524.mp4)
 
-[导入书目记录-0524](http://www.dp2003.com/share/%E5%AF%BC%E5%85%A5%E4%B9%A6%E7%9B%AE%E8%AE%B0%E5%BD%95-0524.mp4)
+[导入书目记录-0524](http://www.dp2003.com/files/share/%E5%AF%BC%E5%85%A5%E4%B9%A6%E7%9B%AE%E8%AE%B0%E5%BD%95-0524.mp4)
 
 [书目查询窗介绍-0524](http://www.dp2003.com/share/%E4%B9%A6%E7%9B%AE%E6%9F%A5%E8%AF%A2%E7%AA%97%E4%BB%8B%E7%BB%8D-0524.mp4)
 
