@@ -85,11 +85,13 @@
 [6. 如何查看并导出RFID标签加工统计信息](http://dp2003.com/video/rfid/5.6如何查看并导出标签加工信息.mp4)
 
 ## 三、内务搭配各模块中心系列
-[批量好书推荐](http://dp2003.com/video/批量好书推荐.mp4)
+
 
 [内务登记人脸操作视频](http://dp2003.com/video/人脸登记.mp4)
 
 ## 四、微信公众号系列
+
+[批量好书推荐](http://dp2003.com/video/批量好书推荐.mp4)
 
 [通过内务将Excel格式转换为MARC格式](http://dp2003.com/video/通过内务将excel转换为marc.mp4)
 
