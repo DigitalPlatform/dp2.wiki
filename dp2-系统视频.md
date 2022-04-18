@@ -36,7 +36,7 @@
 
 [读者查询窗_导出](http://dp2003.com/video/1.8基础操作_读者查询窗_导出.mp4)
 
-[打印读者薄](http://www.dp2003.com/share/1.9%20%E5%9F%BA%E7%A1%80%E6%93%8D%E4%BD%9C-%E6%89%93%E5%8D%B0%E8%AF%BB%E8%80%85%E8%96%84.mp4)
+[打印读者薄](http://www.dp2003.com/files/share/1.9%20%E5%9F%BA%E7%A1%80%E6%93%8D%E4%BD%9C-%E6%89%93%E5%8D%B0%E8%AF%BB%E8%80%85%E8%96%84.mp4)
 
 [如何导出毕业班学生的在借信息](http://dp2003.com/video/如何打印毕业班学生的在借信息.mp4)
 
@@ -66,9 +66,9 @@
 
 [dp2编目-从Z39.50服务器下载数据](http://dp2003.com/video/1.20dp2编目-从Z39.50服务器下载数据.mp4)  
 
-[内务配置Z39.50视频一](http://dp2003.com/share/Z39.50%E8%A7%86%E9%A2%911.mp4)
+[内务配置Z39.50视频一](http://dp2003.com/files/share/Z39.50%E8%A7%86%E9%A2%911.mp4)
 
-[内务配置Z39.50 视频二](http://dp2003.com/share/Z39.50%E8%A7%86%E9%A2%912.mp4)
+[内务配置Z39.50 视频二](http://dp2003.com/files/share/Z39.50%E8%A7%86%E9%A2%912.mp4)
 
 ## 二、内务RFID加工相关操作视频
 
@@ -115,29 +115,29 @@
 
 [dp2系统简介-0517](http://www.dp2003.com/files/share/dp2%E7%B3%BB%E7%BB%9F%E7%AE%80%E4%BB%8B-0517.mp4)
 
-[dp2系统电脑环境-0419](http://www.dp2003.com/share/dp2%E7%B3%BB%E7%BB%9F%E7%94%B5%E8%84%91%E7%8E%AF%E5%A2%83-0419.mp4)
+[dp2系统电脑环境-0419](http://www.dp2003.com/files/share/dp2%E7%B3%BB%E7%BB%9F%E7%94%B5%E8%84%91%E7%8E%AF%E5%A2%83-0419.mp4)
 
-[关于文档系统 如何反馈问题](http://www.dp2003.com/share/%E5%85%B3%E4%BA%8E%E6%96%87%E6%A1%A3%E7%B3%BB%E7%BB%9F%20%E5%A6%82%E4%BD%95%E5%8F%8D%E9%A6%88%E9%97%AE%E9%A2%98%20-0419.mp4)
+[关于文档系统 如何反馈问题](http://www.dp2003.com/files/share/%E5%85%B3%E4%BA%8E%E6%96%87%E6%A1%A3%E7%B3%BB%E7%BB%9F%20%E5%A6%82%E4%BD%95%E5%8F%8D%E9%A6%88%E9%97%AE%E9%A2%98%20-0419.mp4)
 
-[自有服务器用户如何找回supervisor密码](http://www.dp2003.com/share/%E8%87%AA%E6%9C%89%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%94%A8%E6%88%B7%E5%A6%82%E4%BD%95%E6%89%BE%E5%9B%9Esupervisor%E5%AF%86%E7%A0%81.mp4)
+[自有服务器用户如何找回supervisor密码](http://www.dp2003.com/files/share/%E8%87%AA%E6%9C%89%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%94%A8%E6%88%B7%E5%A6%82%E4%BD%95%E6%89%BE%E5%9B%9Esupervisor%E5%AF%86%E7%A0%81.mp4)
 
-[云服务器简介-0419](http://www.dp2003.com/share/%E4%BA%91%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%AE%80%E4%BB%8B-0419.mp4)
+[云服务器简介-0419](http://www.dp2003.com/files/share/%E4%BA%91%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%AE%80%E4%BB%8B-0419.mp4)
 
-[dp2内务界面介绍-0419](http://www.dp2003.com/share/dp2%E5%86%85%E5%8A%A1%E7%95%8C%E9%9D%A2%E4%BB%8B%E7%BB%8D-0419.mp4)
+[dp2内务界面介绍-0419](http://www.dp2003.com/files/share/dp2%E5%86%85%E5%8A%A1%E7%95%8C%E9%9D%A2%E4%BB%8B%E7%BB%8D-0419.mp4)
 
-[服务器基础配置简介 -0419](http://www.dp2003.com/share/%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE%E7%AE%80%E4%BB%8B%20-0419.mp4)
+[服务器基础配置简介 -0419](http://www.dp2003.com/files/share/%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE%E7%AE%80%E4%BB%8B%20-0419.mp4)
 
-[dp2系统中书目和册的概念](http://www.dp2003.com/share/%E4%B9%A6%E7%9B%AE%E5%92%8C%E5%86%8C%E7%9A%84%E6%A6%82%E5%BF%B5-0524.mp4)
+[dp2系统中书目和册的概念](http://www.dp2003.com/files/share/%E4%B9%A6%E7%9B%AE%E5%92%8C%E5%86%8C%E7%9A%84%E6%A6%82%E5%BF%B5-0524.mp4)
 
-[如何创建书目库](http://www.dp2003.com/share/%E5%A6%82%E4%BD%95%E5%88%9B%E5%BB%BA%E4%B9%A6%E7%9B%AE%E5%BA%93-0524.mp4)
+[如何创建书目库](http://www.dp2003.com/files/share/%E5%A6%82%E4%BD%95%E5%88%9B%E5%BB%BA%E4%B9%A6%E7%9B%AE%E5%BA%93-0524.mp4)
 
 [导入书目记录-0524](http://www.dp2003.com/files/share/%E5%AF%BC%E5%85%A5%E4%B9%A6%E7%9B%AE%E8%AE%B0%E5%BD%95-0524.mp4)
 
-[书目查询窗介绍-0524](http://www.dp2003.com/share/%E4%B9%A6%E7%9B%AE%E6%9F%A5%E8%AF%A2%E7%AA%97%E4%BB%8B%E7%BB%8D-0524.mp4)
+[书目查询窗介绍-0524](http://www.dp2003.com/files/share/%E4%B9%A6%E7%9B%AE%E6%9F%A5%E8%AF%A2%E7%AA%97%E4%BB%8B%E7%BB%8D-0524.mp4)
 
-[dp2系统的升级0510](http://www.dp2003.com/share/dp2%E7%B3%BB%E7%BB%9F%E7%9A%84%E5%8D%87%E7%BA%A70510.mp4)
+[dp2系统的升级0510](http://www.dp2003.com/files/share/dp2%E7%B3%BB%E7%BB%9F%E7%9A%84%E5%8D%87%E7%BA%A70510.mp4)
 
-[如何配置访问服务器的其他协议形式-0517](http://www.dp2003.com/share/%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE%E8%AE%BF%E9%97%AE%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%9A%84%E5%85%B6%E4%BB%96%E5%8D%8F%E8%AE%AE%E5%BD%A2%E5%BC%8F-0517.mp4)
+[如何配置访问服务器的其他协议形式-0517](http://www.dp2003.com/files/share/%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE%E8%AE%BF%E9%97%AE%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%9A%84%E5%85%B6%E4%BB%96%E5%8D%8F%E8%AE%AE%E5%BD%A2%E5%BC%8F-0517.mp4)
 
 ## 系统管理员系列
 
