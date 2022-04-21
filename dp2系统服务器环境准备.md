@@ -21,7 +21,7 @@
 
 
 
-## 2.安装windows的IIS组件
+## 2.安装Windows的IIS组件
 IIS全称“Internet Information Services”, IIS组件是一种Web(网页)服务组件。
 部署OPAC系统，需要提前安装windows的IIS组件。
 参考：[[如何启用IIS]]
