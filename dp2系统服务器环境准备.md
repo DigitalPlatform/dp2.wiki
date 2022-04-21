@@ -17,7 +17,7 @@
 如何检查.NET版本参考：https://github.com/DigitalPlatform/dp2/issues/294。
 如果.net版本未达到4.7.2，不需急于安装。dp2 installer安装时会自动检查并安装.NET framework 4.7.2。如果自动安装不成功，再考虑手动安装 https://github.com/DigitalPlatform/dp2/issues/329。  
 
-*注：windows server 2008 R2的操作系统需要先具备两个证书后才能安装4.7.2，相关说明也在文档里面。*
+*注：windows server 2008 R2的操作系统需要先具备两个证书后才能安装4.7.2，参见相关说明文档。*
 
 
 
