@@ -5,6 +5,7 @@
 
 * 31-dp2服务器安装与部署
   * [003-dp2系统服务器环境准备](dp2系统服务器环境准备)
+  * [dp2系统正常运行需要保护的目录](https://github.com/DigitalPlatform/dp2/issues/716)
 
 ***
 
