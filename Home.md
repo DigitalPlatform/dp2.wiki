@@ -9,7 +9,7 @@
 
   * [智慧图书馆系列视频](https://github.com/DigitalPlatform/dp2/wiki/%E6%99%BA%E6%85%A7%E5%9B%BE%E4%B9%A6%E9%A6%86%E7%B3%BB%E5%88%97%E8%A7%86%E9%A2%91)
 
-* 02-dp2内务安装与使用
+## 02-dp2内务安装与使用
   * [001-进入内务后如何查看当前账号信息](https://github.com/DigitalPlatform/dp2/wiki/%E8%BF%9B%E5%85%A5%E5%86%85%E5%8A%A1%E5%90%8E%E5%A6%82%E4%BD%95%E6%9F%A5%E7%9C%8B%E5%BD%93%E5%89%8D%E8%B4%A6%E5%8F%B7%E4%BF%A1%E6%81%AF)
 
   * [002-如何在内务里快速关闭所有已打开的窗口](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8%E5%86%85%E5%8A%A1%E9%87%8C%E5%BF%AB%E9%80%9F%E5%85%B3%E9%97%AD%E6%89%80%E6%9C%89%E5%B7%B2%E6%89%93%E5%BC%80%E7%9A%84%E7%AA%97%E5%8F%A3)
@@ -50,7 +50,7 @@
 
   * [907-穿透访问中出现种册窗黑屏](https://github.com/DigitalPlatform/dp2/wiki/%E7%A9%BF%E9%80%8F%E8%AE%BF%E9%97%AE%E4%B8%AD%E5%87%BA%E7%8E%B0%E7%A7%8D%E5%86%8C%E7%AA%97%E9%BB%91%E5%B1%8F)
 
-* 03-dp2library基础配置
+## 03-dp2library基础配置
   * [001-图书馆应用服务器的基础配置](https://github.com/DigitalPlatform/dp2/wiki/%E5%9B%BE%E4%B9%A6%E9%A6%86%E5%BA%94%E7%94%A8%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%9A%84%E5%9F%BA%E7%A1%80%E9%85%8D%E7%BD%AE)
 
   * [002-如何创建工作人员账户](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E5%88%9B%E5%BB%BA%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E8%B4%A6%E6%88%B7)
@@ -63,8 +63,7 @@
 
   * [005-如何新增馆藏地并设置是否参与流通](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E6%96%B0%E5%A2%9E%E9%A6%86%E8%97%8F%E5%9C%B0%E5%B9%B6%E8%AE%BE%E7%BD%AE%E6%98%AF%E5%90%A6%E5%8F%82%E4%B8%8E%E6%B5%81%E9%80%9A)
 
- * [006-如何配置排架体系](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE%E6%8E%92%E6%9E%B6%E4%BD%93%E7%B3%BB)
-
+  * [006-如何配置排架体系](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE%E6%8E%92%E6%9E%B6%E4%BD%93%E7%B3%BB)
   * [007-图书馆排架体系](https://github.com/DigitalPlatform/dp2/wiki/%E5%9B%BE%E4%B9%A6%E9%A6%86%E6%8E%92%E6%9E%B6%E4%BD%93%E7%B3%BB)
 
   * [008-如何设置开馆日历](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E8%AE%BE%E7%BD%AE%E5%BC%80%E9%A6%86%E6%97%A5%E5%8E%86)
@@ -102,10 +101,10 @@
   * [202-如何修复操作日志](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E4%BF%AE%E5%A4%8D%E6%93%8D%E4%BD%9C%E6%97%A5%E5%BF%97)
 
 
-* 21 RFID
+## 21 RFID
   * [005-如何设置机构代码](如何设置机构代码)
 
-* 31-dp2服务器安装与部署
+## 31-dp2服务器安装与部署
   * [003-dp2系统服务器环境准备](dp2系统服务器环境准备)
   * [dp2系统正常运行需要保护的目录](https://github.com/DigitalPlatform/dp2/issues/716)
 
