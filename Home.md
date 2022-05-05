@@ -2,7 +2,7 @@
 
 [[文档旧目录]]
 
-* 01-安装包与视频
+## 01-安装包与视频
   * [dp2系统各模块安装发行包地址](https://github.com/DigitalPlatform/dp2/wiki/dp2-%E7%B3%BB%E7%BB%9F%E5%90%84%E6%A8%A1%E5%9D%97%E5%AE%89%E8%A3%85%E5%8F%91%E8%A1%8C%E5%8C%85%E5%9C%B0%E5%9D%80)
 
   * [dp2系统基本操作视频](https://github.com/DigitalPlatform/dp2/wiki/dp2-%E7%B3%BB%E7%BB%9F%E8%A7%86%E9%A2%91)
