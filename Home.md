@@ -101,6 +101,94 @@
   * [202-如何修复操作日志](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E4%BF%AE%E5%A4%8D%E6%93%8D%E4%BD%9C%E6%97%A5%E5%BF%97)
 
 
+## 04-书目和册
+
+### 书目检索
+  * [001-如何根据ISBN批量检索](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E6%A0%B9%E6%8D%AE-ISBN-%E5%8F%B7%E6%89%B9%E9%87%8F%E6%A3%80%E7%B4%A2)
+
+  * [002-如何定制书目查询窗浏览列
+
+  * [003-dp2内务种册窗的上下箭头翻页功能说明](https://github.com/DigitalPlatform/dp2/wiki/dp2%E5%86%85%E5%8A%A1%E7%A7%8D%E5%86%8C%E7%AA%97%E7%9A%84%E4%B8%8A%E4%B8%8B%E7%AE%AD%E5%A4%B4%E7%BF%BB%E9%A1%B5%E5%8A%9F%E8%83%BD%E8%AF%B4%E6%98%8E)
+
+  * [004-如何筛选特定内容的书目记录](https://github.com/DigitalPlatform/dp2/wiki/%E4%B9%A6%E7%9B%AE%E6%9F%A5%E8%AF%A2%E7%AA%97%E5%A6%82%E4%BD%95%E7%AD%9B%E9%80%89%E7%89%B9%E5%AE%9A%E5%86%85%E5%AE%B9%E7%9A%84%E4%B9%A6%E7%9B%AE%E8%AE%B0%E5%BD%95)
+
+  * [005-分馆情况下，为何有时出现"实体查询窗"与"书目查询窗"检索结果不对应](https://github.com/DigitalPlatform/dp2/wiki/%E5%88%86%E9%A6%86%E6%83%85%E5%86%B5%E4%B8%8B%EF%BC%8C%E4%B8%BA%E4%BD%95%E6%9C%89%E6%97%B6%E5%87%BA%E7%8E%B0%E2%80%99%E5%AE%9E%E4%BD%93%E6%9F%A5%E8%AF%A2%E7%AA%97%E2%80%98%E4%B8%8E%E2%80%99%E4%B9%A6%E7%9B%AE%E6%9F%A5%E8%AF%A2%E7%AA%97%E2%80%98%E6%A3%80%E7%B4%A2%E7%BB%93%E6%9E%9C%E4%B8%8D%E5%AF%B9%E5%BA%94%EF%BC%9F)
+
+  * [006-Z39.50检索-报未找到文件zerver.xml](https://github.com/DigitalPlatform/dp2/wiki/Z39.50%E6%A3%80%E7%B4%A2-%E6%8A%A5%E6%9C%AA%E6%89%BE%E5%88%B0%E6%96%87%E4%BB%B6zerver.xml)
+
+### 书目MARC编目
+  * [001-如何在种册窗自定义编目模板](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8%E7%A7%8D%E5%86%8C%E7%AA%97%E8%87%AA%E5%AE%9A%E4%B9%89%E7%BC%96%E7%9B%AE%E6%A8%A1%E6%9D%BF)
+
+  * [002-编目批次号创建方式](https://github.com/DigitalPlatform/dp2/wiki/%E7%BC%96%E7%9B%AE%E6%89%B9%E6%AC%A1%E5%8F%B7%E5%88%9B%E5%BB%BA%E6%96%B9%E5%BC%8F)
+
+  * [003-如何批删除空字段](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E6%89%B9%E5%88%A0%E9%99%A4%E7%A9%BA%E5%AD%97%E6%AE%B5)
+
+  * [004-种册窗编目的自动填充功能](https://github.com/DigitalPlatform/dp2/wiki/%E7%A7%8D%E5%86%8C%E7%AA%97%E7%BC%96%E7%9B%AE%E7%9A%84%E8%87%AA%E5%8A%A8%E5%A1%AB%E5%85%85%E5%8A%9F%E8%83%BD)
+
+  * [005-如何在dp2内务种拷贝MARC内容](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E4%BB%8Edp2%E5%86%85%E5%8A%A1%E7%A7%8D%E6%8B%B7%E8%B4%9DMARC%E5%86%85%E5%AE%B9)
+
+  * [006-MARC编辑器插入字段的快捷键方式](https://github.com/DigitalPlatform/dp2/wiki/MARC%E7%BC%96%E8%BE%91%E5%99%A8%E6%8F%92%E5%85%A5%E5%AD%97%E6%AE%B5%E7%9A%84%E5%BF%AB%E6%8D%B7%E9%94%AE%E6%96%B9%E5%BC%8F)
+
+  * [007-批处理转换ISBN的位数-即10位和13位转换](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8dp2%E5%86%85%E5%8A%A1%E9%87%8C%E8%BD%AC%E6%8D%A2ISBN%E7%9A%84%E4%BD%8D%E6%95%B0-%E5%8D%B310%E4%BD%8D%E5%92%8C13%E4%BD%8D%E8%BD%AC%E6%8D%A2)
+
+
+### 册
+  * [001-册登记窗的使用-书目套录和册登记](https://github.com/DigitalPlatform/dp2/wiki/%E5%86%8C%E7%99%BB%E8%AE%B0%E7%AA%97%E7%9A%84%E4%BD%BF%E7%94%A8-%E4%B9%A6%E7%9B%AE%E5%A5%97%E5%BD%95%E5%92%8C%E5%86%8C%E7%99%BB%E8%AE%B0)
+
+  * [002-册登记窗的使用-新建书目和册登记](https://github.com/DigitalPlatform/dp2/wiki/%E5%86%8C%E7%99%BB%E8%AE%B0%E7%AA%97%E7%9A%84%E4%BD%BF%E7%94%A8-%E6%96%B0%E5%BB%BA%E4%B9%A6%E7%9B%AE%E5%92%8C%E5%86%8C%E7%99%BB%E8%AE%B0)
+
+  * [003-种册窗下册编辑界面的使用](https://github.com/DigitalPlatform/dp2/wiki/%E7%A7%8D%E5%86%8C%E7%AA%97%E4%B8%8B%E5%86%8C%E7%BC%96%E8%BE%91%E7%95%8C%E9%9D%A2%E7%9A%84%E4%BD%BF%E7%94%A8)
+
+  * [004-如何改变“册登记窗”的“种和册”属性页的区域显示形式](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E6%94%B9%E5%8F%98%E2%80%9C%E5%86%8C%E7%99%BB%E8%AE%B0%E7%AA%97%E2%80%9D%E7%9A%84%E2%80%9C%E7%A7%8D%E5%92%8C%E5%86%8C%E2%80%9D%E5%B1%9E%E6%80%A7%E9%A1%B5%E7%9A%84%E5%8C%BA%E5%9F%9F%E6%98%BE%E7%A4%BA%E5%BD%A2%E5%BC%8F)
+
+  * [005-如何在种册窗进行册登记](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8%E7%A7%8D%E5%86%8C%E7%AA%97%E8%BF%9B%E8%A1%8C%E5%86%8C%E7%99%BB%E8%AE%B0)
+
+  * [006-dp2系统著者号生成以及责任者检索点的相关说明](https://github.com/DigitalPlatform/dp2/wiki/dp2%E7%B3%BB%E7%BB%9F%E8%91%97%E8%80%85%E5%8F%B7%E7%94%9F%E6%88%90%E4%BB%A5%E5%8F%8A%E8%B4%A3%E4%BB%BB%E8%80%85%E6%A3%80%E7%B4%A2%E7%82%B9%E7%9A%84%E7%9B%B8%E5%85%B3%E8%AF%B4%E6%98%8E)
+
+  * [007-册价格宏变量是如何取值的](https://github.com/DigitalPlatform/dp2/wiki/%E5%86%8C%E4%BB%B7%E6%A0%BC%E5%AE%8F%E5%8F%98%E9%87%8F%E6%98%AF%E5%A6%82%E4%BD%95%E5%8F%96%E5%80%BC%E7%9A%84)
+
+  * [008-关于册价格规范](https://github.com/DigitalPlatform/dp2/wiki/%E5%85%B3%E4%BA%8E%E5%86%8C%E4%BB%B7%E6%A0%BC%E8%A7%84%E8%8C%83)
+
+  * [009-创建册记录时价格报错-缺省值@price宏变量前后不能有空格](https://github.com/DigitalPlatform/dp2/wiki/%E5%88%9B%E5%BB%BA%E5%86%8C%E8%AE%B0%E5%BD%95%E6%97%B6%E4%BB%B7%E6%A0%BC%E6%8A%A5%E9%94%99-%E7%BC%BA%E7%9C%81%E5%80%BC@price%E5%AE%8F%E5%8F%98%E9%87%8F%E5%89%8D%E5%90%8E%E4%B8%8D%E8%83%BD%E6%9C%89%E7%A9%BA%E6%A0%BC)
+
+  * [010-一套多册的书如何加工](https://github.com/DigitalPlatform/dp2/wiki/%E4%B8%80%E5%A5%97%E5%A4%9A%E5%86%8C%E7%9A%84%E4%B9%A6%E5%A6%82%E4%BD%95%E5%8A%A0%E5%B7%A5)
+
+  * [011-种册窗快速登记输入框和检索面板如何显示](https://github.com/DigitalPlatform/dp2/wiki/%E7%A7%8D%E5%86%8C%E7%AA%97%E5%BF%AB%E9%80%9F%E7%99%BB%E8%AE%B0%E8%BE%93%E5%85%A5%E6%A1%86%E5%92%8C%E6%A3%80%E7%B4%A2%E9%9D%A2%E6%9D%BF%E5%A6%82%E4%BD%95%E6%98%BE%E7%A4%BA)
+
+  * [012-如何在dp2-内务系统里打印财产帐](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E5%9C%A8dp2-%E5%86%85%E5%8A%A1%E7%B3%BB%E7%BB%9F%E9%87%8C%E6%89%93%E5%8D%B0%E8%B4%A2%E4%BA%A7%E5%B8%90)
+
+  * [013-如何处理图书丢失](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86%E5%9B%BE%E4%B9%A6%E4%B8%A2%E5%A4%B1)
+
+  * [014-如何批处理册记录](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E6%89%B9%E5%A4%84%E7%90%86%E5%86%8C%E8%AE%B0%E5%BD%95)
+
+  * [015-如何配置册记录扩展字段](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE%E5%86%8C%E8%AE%B0%E5%BD%95%E6%89%A9%E5%B1%95%E5%AD%97%E6%AE%B5)
+
+  * [016-如何批量导出指定书目记录下的册信息](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E6%89%B9%E9%87%8F%E5%AF%BC%E5%87%BA%E6%8C%87%E5%AE%9A%E4%B9%A6%E7%9B%AE%E8%AE%B0%E5%BD%95%E4%B8%8B%E7%9A%84%E5%86%8C%E4%BF%A1%E6%81%AF)
+
+  * [017-如何利用书目记录信息检索册信息](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E5%88%A9%E7%94%A8%E4%B9%A6%E7%9B%AE%E8%AE%B0%E5%BD%95%E4%BF%A1%E6%81%AF%E6%A3%80%E7%B4%A2%E5%86%8C%E4%BF%A1%E6%81%AF)
+
+  * [018-总分馆模式下实体查询窗只看本分馆册功能说明](https://github.com/DigitalPlatform/dp2/wiki/%E6%80%BB%E5%88%86%E9%A6%86%E6%A8%A1%E5%BC%8F%E4%B8%8B%E5%AE%9E%E4%BD%93%E6%9F%A5%E8%AF%A2%E7%AA%97%E5%8F%AA%E7%9C%8B%E6%9C%AC%E5%88%86%E9%A6%86%E5%86%8C%E5%8A%9F%E8%83%BD%E8%AF%B4%E6%98%8E)
+
+### 导入导出
+  * [001-如何导入ISO2709文件](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E5%AF%BC%E5%85%A5ISO2709%E6%96%87%E4%BB%B6)
+
+  * [002-如何从excel导入书目数据](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E4%BB%8Eexcel%E5%AF%BC%E5%85%A5%E4%B9%A6%E7%9B%AE%E6%95%B0%E6%8D%AE)
+
+  * [003-关于导出书目ISO文件的说明](https://github.com/DigitalPlatform/dp2/wiki/%E5%85%B3%E4%BA%8E%E5%AF%BC%E5%87%BA%E4%B9%A6%E7%9B%AEISO%E6%96%87%E4%BB%B6%E7%9A%84%E8%AF%B4%E6%98%8E)
+
+  * [004-内务系统导出Marc数据在记事本里面显示乱码是什么原因？](https://github.com/DigitalPlatform/dp2/wiki/%E5%86%85%E5%8A%A1%E7%B3%BB%E7%BB%9F%E5%AF%BC%E5%87%BAMarc%E6%95%B0%E6%8D%AE%E5%9C%A8%E8%AE%B0%E4%BA%8B%E6%9C%AC%E9%87%8C%E9%9D%A2%E6%98%BE%E7%A4%BA%E4%B9%B1%E7%A0%81%E6%98%AF%E4%BB%80%E4%B9%88%E5%8E%9F%E5%9B%A0%EF%BC%9F)
+
+  * [005-导出导入-书目转储文件格式](https://github.com/DigitalPlatform/dp2/wiki/%E4%B9%A6%E7%9B%AE%E8%BD%AC%E5%82%A8%E6%96%87%E4%BB%B6%E6%A0%BC%E5%BC%8F)
+
+### 批处理
+  * [001-dp2系统是如何对书目记录执行自定义脚本的](https://github.com/DigitalPlatform/dp2/wiki/dp2%E7%B3%BB%E7%BB%9F%E6%98%AF%E5%A6%82%E4%BD%95%E5%AF%B9%E4%B9%A6%E7%9B%AE%E8%AE%B0%E5%BD%95%E6%89%A7%E8%A1%8C%E8%87%AA%E5%AE%9A%E4%B9%89%E8%84%9A%E6%9C%AC%E7%9A%84)
+
+  * [002-如何批删除下属记录为空的书目记录](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E6%89%B9%E5%88%A0%E9%99%A4%E4%B8%8B%E5%B1%9E%E8%AE%B0%E5%BD%95%E4%B8%BA%E7%A9%BA%E7%9A%84%E4%B9%A6%E7%9B%AE%E8%AE%B0%E5%BD%95)
+
+  * [003-如何移动书目以及下属记录](https://github.com/DigitalPlatform/dp2/wiki/%E5%A6%82%E4%BD%95%E7%A7%BB%E5%8A%A8%E4%B9%A6%E7%9B%AE%E4%BB%A5%E5%8F%8A%E4%B8%8B%E5%B1%9E%E8%AE%B0%E5%BD%95)
+
+
+
 ## 21 RFID
   * [005-如何设置机构代码](如何设置机构代码)
 
