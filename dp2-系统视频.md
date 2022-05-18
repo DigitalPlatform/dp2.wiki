@@ -157,19 +157,25 @@
 
 ## 三、期刊管理系列
 
-[3.1 基础操作_期刊订购_创建订购记录](http://dp2003.com/video/3.1基础操作_期刊订购_创建订购记录.mp4)
+1.基础操作_期刊订购_创建订购记录
+http://dp2003.com/video/3.1-issue-order-s.mp4
 
-[3.2 基础操作_期刊验收_创建期格](http://dp2003.com/video/3.2基础操作_期刊验收_创建期格.mp4)
+2.基础操作_期刊验收_创建期格
+http://dp2003.com/video/3.2-issue-block-s.mp4
 
-[3.3 基础操作_期刊验收_期刊记到](http://dp2003.com/video/3.3基础操作_期刊验收_期刊记到.mp4)
+3.基础操作_期刊验收_期刊记到
+http://dp2003.com/video/3.3-issue-receive-s
 
-[3.4 期刊操作-期刊验收-直接种册窗期刊记到](http://dp2003.com/video/3.4期刊操作-期刊验收-直接种册窗期刊记到.mp4)
+4.期刊操作-期刊验收-直接种册窗期刊记到
+http://dp2003.com/video/3.4-issue-recice-zc-s.mp4
 
-[3.5 基础操作_期刊催缺_打印催询单](http://dp2003.com/video/3.5基础操作_期刊催缺_打印催询单.mp4)
+5.基础操作_期刊催缺_打印催询单
+http://dp2003.com/video/3.5-issue-urge-s.mp4
 
-[3.6 基础操作_期刊装订](http://dp2003.com/video/20200405期刊装订.mp4)
+6.基础操作_期刊装订
+http://dp2003.com/video/3.6-issue-join-s.mp4
 
-[3.6 基础操作_期刊合订](http://dp2003.com/video/20200417期刊合订.mp4)
+
 ***
 
 ## 四、图书订购验收管理系列
@@ -182,10 +188,5 @@
 [4.4 读者荐购库使用教程](http://dp2003.com/video/读者荐购库使用教程.mp4)
 
 ***
-[其他](http://dp2003.com/video/temp/天线板拆卸.mp4)
-
-[其他](http://dp2003.com/video/temp/装天线板.mp4)
-
-[包装](http://dp2003.com/video/temp/DJI_0029.mp4)
 
 [dp2Mini馆员备书模块介绍](https://github.com/DigitalPlatform/dp2/wiki/%E5%AE%A3%E4%BC%A0%E6%9D%90%E6%96%99%E8%A7%86%E9%A2%91)
