@@ -158,8 +158,7 @@
 ## 三、期刊管理系列
 
 1.基础操作_期刊订购_创建订购记录
-
-http://dp2003.com/video/3.1-issue-order-s.mp4
+http://dp2003.com/video/5/3.1-issue-order-s.mp4
 
 2.基础操作_期刊验收_创建期格
 
