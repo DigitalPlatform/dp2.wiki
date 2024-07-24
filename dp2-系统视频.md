@@ -158,27 +158,28 @@
 ## 三、期刊管理系列
 
 1.基础操作_期刊订购_创建订购记录
+
 http://dp2003.com/video/5/3.1-issue-order-s.mp4
 
 2.基础操作_期刊验收_创建期格
 
-http://dp2003.com/video/3.2-issue-block-s.mp4
+http://dp2003.com/video/5/3.2-issue-block-s.mp4
 
 3.基础操作_期刊验收_期刊记到
 
-http://dp2003.com/video/3.3-issue-receive-s
+http://dp2003.com/video/5/3.3-issue-receive-s
 
 4.期刊操作-期刊验收-直接种册窗期刊记到
 
-http://dp2003.com/video/3.4-issue-recice-zc-s.mp4
+http://dp2003.com/video/5/3.4-issue-recice-zc-s.mp4
 
 5.基础操作_期刊催缺_打印催询单
 
-http://dp2003.com/video/3.5-issue-urge-s.mp4
+http://dp2003.com/video/5/3.5-issue-urge-s.mp4
 
 6.基础操作_期刊装订
 
-http://dp2003.com/video/3.6-issue-join-s.mp4
+http://dp2003.com/video/5/3.6-issue-join-s.mp4
 
 
 ***
