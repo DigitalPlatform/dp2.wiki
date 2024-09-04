@@ -12,6 +12,8 @@
 * [[dp2API之SearchBiblio]]
 * [[dp2API之SearchItem]]
 * [[dp2API之SearchReader]]
+* [[dp2API之Search]]
+
 
 
 
