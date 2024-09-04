@@ -4,7 +4,7 @@
 
 ## dp2的API
 
-* [[GetReaderInfo()‐获取读者信息]]
+* [[dp2API之GetReaderInfo]]
 * [[dp2API之GetOperLogs]]
 * [[dp2API之GetOperLog]]
 * [[dp2API之GetBiblioInfos]]
