@@ -5,8 +5,6 @@
 ## dp2的API
 
 * [[dp2API之GetReaderInfo]]
-* [[dp2API之GetOperLogs]]
-* [[dp2API之GetOperLog]]
 * [[dp2API之GetBiblioInfos]]
 * [[dp2API之GetItemInfo]]
 * [[dp2API之GetEntities等]]
@@ -15,6 +13,8 @@
 * [[dp2API之SearchReader]]
 * [[dp2API之Search]]
 * [[dp2API之GetSearchResult]]
+* [[dp2API之GetOperLogs]]
+* [[dp2API之GetOperLog]]
 
 
 
