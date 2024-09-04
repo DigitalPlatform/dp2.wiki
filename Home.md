@@ -13,6 +13,11 @@
 * [[dp2API之SearchItem]]
 * [[dp2API之SearchReader]]
 * [[dp2API之Search]]
+* [[dp2API之GetSearchResult]]
+
+
+
+
 
 
 
