@@ -8,6 +8,7 @@
 * [[dp2API之GetOperLogs]]
 * [[dp2API之GetOperLog]]
 * [[dp2API之GetBiblioInfos]]
+* [[dp2API之GetItemInfo]]
 * [[dp2API之GetEntities等]]
 * [[dp2API之SearchBiblio]]
 * [[dp2API之SearchItem]]
