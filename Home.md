@@ -6,6 +6,8 @@
 
 * [[GetReaderInfo()‐获取读者信息]]
 * [[dp2API之GetOperLogs]]
+* [[dp2API之GetOperLog]]
+
 
 
 ## 01-安装包与视频
