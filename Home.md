@@ -11,6 +11,8 @@
 * [[dp2API之GetEntities等]]
 * [[dp2API之SearchBiblio]]
 * [[dp2API之SearchItem]]
+* [[dp2API之SearchReader]]
+
 
 
 ## 01-安装包与视频
