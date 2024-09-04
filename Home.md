@@ -10,7 +10,7 @@
 * [[dp2API之GetBiblioInfos]]
 * [[dp2API之GetEntities等]]
 * [[dp2API之SearchBiblio]]
-
+* [[dp2API之SearchItem]]
 
 
 ## 01-安装包与视频
