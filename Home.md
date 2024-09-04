@@ -8,7 +8,7 @@
 * [[dp2API之GetOperLogs]]
 * [[dp2API之GetOperLog]]
 * [[dp2API之GetBiblioInfos]]
-
+* [[dp2API之GetEntities等]]
 
 
 ## 01-安装包与视频
