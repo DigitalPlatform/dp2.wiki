@@ -21,9 +21,9 @@ string	strQueryWord	检索词
 int	nPerMax	最大命中数。-1表示不限制
 string	strFrom	检索途径
 string	strMatchStyle	匹配方式
-string	strLang	语言代码
-string	strResultSetName	结果集名
-string	strOutputStyle	输出方式
+string	strLang	语言代码，传固定值zh
+string	strResultSetName	结果集名，调用者自己起一个名称，后面用这个名称获取命中结果
+string	strOutputStyle	输出方式，可为空
 ```
 
 返回值：
