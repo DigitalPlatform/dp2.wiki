@@ -2,12 +2,45 @@
 
 [[文档旧目录]]
 ## 培训视频2023
-### 我爱图书馆-馆员为读者办理图书借还
+### 1.我爱图书馆-馆员为读者办理图书借还
 http://dp2003.com/video/1/20220510-i-borrowreturn.mp4
 
-### 书目与册的概念，及在dp2系统的存储与显示
+### 2.书目与册的概念，及在dp2系统的存储与显示
 http://dp2003.com/video/1/20220512-biblio-item.mp4
 
+### 3.书目加工
+
+3.1 dp2内务安装
+http://dp2003.com/video/1/20220509-dp2circulation.mp4
+
+3.2 从Z39.50服务器套录书目
+http://dp2003.com/video/1/20220513-z3950.mp4
+
+3.3 将外部提供的书目MARC数据导入系统
+http://dp2003.com/video/1/20220512-importmarc.mp4
+
+3.4 在dp2内务册登记窗进行简编书目
+http://dp2003.com/video/1/1.11-jianbian.mp4
+
+3.5在dp2内务查询书目信息
+http://dp2003.com/video/1/1.3-searchbiblio.mp4
+
+### 4 册登记
+
+4.1 在"我爱图书馆" 进行册登记
+http://dp2003.com/video/1/20220512-i-item.mp4
+
+4.2 在dp2内务的册登记窗进行册登记
+http://dp2003.com/video/1/1.10-item.mp4
+
+4.3 在dp2内务的种册窗进行册登记
+http://dp2003.com/video/1/1.12-zhongce.mp4
+
+4.4 打印索取号（书标）
+http://dp2003.com/video/1/1.17-accessno-20220508.mp4
+
+4.5 在dp2内务查询册信息
+http://dp2003.com/video/1/1.5-searchitem.mp4
 
 
 ## dp2的API
