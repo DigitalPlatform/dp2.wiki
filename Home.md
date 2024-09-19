@@ -1,47 +1,88 @@
 # 目录
 
 [[文档旧目录]]
-## 培训视频2023
-### 1.我爱图书馆-馆员为读者办理图书借还
+
+## 我爱图书馆-馆员为读者办理图书借还
 http://dp2003.com/video/1/20220510-i-borrowreturn.mp4
 
-### 2.书目与册的概念，及在dp2系统的存储与显示
+## 书目加工
+### 书目与册的概念，及在dp2系统的存储与显示
 http://dp2003.com/video/1/20220512-biblio-item.mp4
 
-### 3.书目加工
-
-3.1 dp2内务安装
+### dp2内务安装
 http://dp2003.com/video/1/20220509-dp2circulation.mp4
 
-3.2 从Z39.50服务器套录书目
+### 从Z39.50服务器套录书目
 http://dp2003.com/video/1/20220513-z3950.mp4
 
-3.3 将外部提供的书目MARC数据导入系统
+### 将外部提供的书目MARC数据导入系统
 http://dp2003.com/video/1/20220512-importmarc.mp4
 
-3.4 在dp2内务册登记窗进行简编书目
+### 在dp2内务册登记窗进行简编书目
 http://dp2003.com/video/1/1.11-jianbian.mp4
 
-3.5在dp2内务查询书目信息
+### 在dp2内务查询书目信息
 http://dp2003.com/video/1/1.3-searchbiblio.mp4
 
-### 4 册登记
+## 册登记
 
-4.1 在"我爱图书馆" 进行册登记
+### 在"我爱图书馆" 进行册登记
 http://dp2003.com/video/1/20220512-i-item.mp4
 
-4.2 在dp2内务的册登记窗进行册登记
+###在dp2内务的册登记窗进行册登记
 http://dp2003.com/video/1/1.10-item.mp4
 
-4.3 在dp2内务的种册窗进行册登记
+###在dp2内务的种册窗进行册登记
 http://dp2003.com/video/1/1.12-zhongce.mp4
 
-4.4 打印索取号（书标）
+###打印索取号（书标）
 http://dp2003.com/video/1/1.17-accessno-20220508.mp4
 
-4.5 在dp2内务查询册信息
+###在dp2内务查询册信息
 http://dp2003.com/video/1/1.5-searchitem.mp4
 
+## 读者登记
+
+### 馆员在"我爱图书馆"登记读者
+http://dp2003.com/video/2/20220524-i-newreader.mp4
+
+### 馆员在"dp2内务"新增读者
+http://dp2003.com/video/2/20220524-cir-newreader.mp4
+
+### 读者在"我爱图书馆"自行注册，馆员审核
+http://dp2003.com/video/2/20220526-i-register-approve.mp4
+
+
+## 图书借还
+
+### 在"我爱图书馆"进行图书借还，参见第一周培训的第1节视频
+http://dp2003.com/video/1/20220510-i-borrowreturn.mp4
+
+### 在"dp2内务"快捷出纳窗进行借还
+http://dp2003.com/video/2/1.13-borrowreturn.mp4
+
+### 在自助机进行借还
+http://dp2003.com/video/2/20191211-sc.mp4
+
+### 在智能书柜进行借还
+http://dp2003.com/video/2/2.1.4MINI-faceborrow-20200122.mp4
+
+### 借阅信息双链观察
+http://dp2003.com/video/2/20220524-borrow-info.mp4
+
+## 读者查询与输出
+
+### 馆员在"dp2内务"查询读者
+
+http://www.dp2003.com/video/2/1.7-readersearch.mp4
+
+###馆员在"dp2内务"打印读者簿
+
+http://www.dp2003.com/video/2/1.9-pritereader.mp4
+
+###馆员在"dp2内务"导出有在借未还的读者信息
+
+http://www.dp2003.com/video/2/20220524-reader-zaijie.mp4
 
 ## dp2的API
 
