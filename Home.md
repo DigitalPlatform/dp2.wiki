@@ -1,6 +1,14 @@
 # 目录
 
 [[文档旧目录]]
+## 培训视频2023
+### 我爱图书馆-馆员为读者办理图书借还
+http://dp2003.com/video/1/20220510-i-borrowreturn.mp4
+
+### 书目与册的概念，及在dp2系统的存储与显示
+http://dp2003.com/video/1/20220512-biblio-item.mp4
+
+
 
 ## dp2的API
 
