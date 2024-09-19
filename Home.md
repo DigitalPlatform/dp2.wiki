@@ -2,9 +2,6 @@
 
 [[文档旧目录]]
 
-## 我爱图书馆-馆员为读者办理图书借还
-http://dp2003.com/video/1/20220510-i-borrowreturn.mp4
-
 ## 书目加工
 ### 书目与册的概念，及在dp2系统的存储与显示
 http://dp2003.com/video/1/20220512-biblio-item.mp4
@@ -27,18 +24,23 @@ http://dp2003.com/video/1/1.3-searchbiblio.mp4
 ## 册登记
 
 ### 在"我爱图书馆" 进行册登记
+
 http://dp2003.com/video/1/20220512-i-item.mp4
 
 ###在dp2内务的册登记窗进行册登记
+
 http://dp2003.com/video/1/1.10-item.mp4
 
 ###在dp2内务的种册窗进行册登记
+
 http://dp2003.com/video/1/1.12-zhongce.mp4
 
 ###打印索取号（书标）
+
 http://dp2003.com/video/1/1.17-accessno-20220508.mp4
 
 ###在dp2内务查询册信息
+
 http://dp2003.com/video/1/1.5-searchitem.mp4
 
 ## 读者登记
@@ -83,6 +85,153 @@ http://www.dp2003.com/video/2/1.9-pritereader.mp4
 ###馆员在"dp2内务"导出有在借未还的读者信息
 
 http://www.dp2003.com/video/2/20220524-reader-zaijie.mp4
+
+## 我爱图书馆介绍  
+
+### 浏览器入口，微信公众号入口，绑定帐号 
+ 
+http://dp2003.com/video/3/20220605-i-all.mp4
+
+## 馆员使用"我爱图书馆"
+
+## 我爱图书馆-馆员为读者办理图书借还
+http://dp2003.com/video/1/20220510-i-borrowreturn.mp4
+
+### 日常借还  
+http://dp2003.com/video/1/20220510-i-borrowreturn.mp4
+
+### 册登记  
+http://dp2003.com/video/1/20220512-i-item.mp4
+ 
+### 馆员登记读者  
+http://dp2003.com/video/2/20220524-i-newreader.mp4
+
+### 馆员审核读者   
+http://dp2003.com/video/2/20220526-i-register-approve.mp4 后半段
+ 
+### 零星采购时，检索系统已有图书  
+
+http://dp2003.com/video/3/20220601-i-search-scan.mp4
+
+### 发布好书推荐  
+http://dp2003.com/video/3/20220607-i-tuijian.mp4
+
+### 如何发布公告  
+http://dp2003.com/video/3/20220601-i-notice.mp4
+
+### 监控图书馆业务  
+http://dp2003.com/video/3/20220604-i-monitor.mp4
+
+## 读者使用"我爱图书馆"
+### 查询图书信息  
+http://dp2003.com/video/3/20220605-i-search.mp4
+
+### 获取临时密码，修改密码   
+http://dp2003.com/video/3/20220605-i-resetpassword.mp4
+
+### 预约图书  
+http://dp2003.com/video/3/20220605-i-yuyue.mp4
+
+### 查看借阅信息、续借  
+http://dp2003.com/video/3/20220605-i-renew.mp4
+
+### 读者手机借书  
+http://dp2003.com/video/3/20220605-i-readerborrow.mp4
+
+### 注册信息  
+http://dp2003.com/video/2/20220526-i-register-approve.mp4 前半段
+
+## 借阅查询-从读者角度
+
+### 如何查询一个读者目前借了哪些图书？
+
+http://dp2003.com/video/4/20220614-zaijie.mp4
+
+### 如何查询一个读者曾经借阅过哪些图书，即查看读者的借阅历史？
+
+http://dp2003.com/video/4/20220614-borrow-history.mp4
+
+### 如何查询目前系统中哪些读者有在借未还的图书？  
+
+如果是统计全部读者，检索途径选__id，检索词为空；  
+如果是仅统计毕业班的学生，检索途径选“单位”，检索词输入班级号。
+
+http://dp2003.com/video/2/20220524-reader-zaijie.mp4
+
+
+## 借阅查询-从图书册角度
+
+### 如何查询一本书目前是被谁借出？    
+
+http://dp2003.com/video/4/20220615-item-borrow.mp4
+
+### 如何查询一本书曾经被哪些读者借过？    
+
+http://dp2003.com/video/4/20220615-item-borrow-history.mp4
+
+### 如何查询系统中目前有多少图书是外借中的？   
+ 
+http://dp2003.com/video/4/20220615-item-tongji-borrow.mp4
+
+
+## 日常处理
+
+### 如何快速调拨图书？    
+
+http://dp2003.com/video/4/20211009-quickly-move.mp4
+
+### 如何设置读者不能借书（例如已毕业的学生）？
+
+http://dp2003.com/video/4/S2019002-notallow-reader.mp4
+
+### 如何处理需要清查的图书？
+
+http://dp2003.com/video/4/20220614-book-check.mp4
+
+http://dp2003.com/video/4/0623_bookcheck.mp4
+
+### 如何剔旧图书？
+
+http://dp2003.com/video/4/1.19-item-old.mp4
+
+### 如何处理图书馆内部丢失的图书?
+
+http://dp2003.com/video/4/20220615-book-lost.mp4
+
+### 如何处理读者借阅的图书丢失
+
+http://dp2003.com/video/4/20220616-book-lost-reader.mp4
+
+## 流通权限说明
+
+### 流通权限各参数含义-重点演示读者类型、图书类型、可借册数、借期、可借总册数    
+
+http://dp2003.com/video/4/20220616-circulation-right.mp4
+
+### 读者借阅的图书超期归还的处理方案    
+
+1. 超期四种处理方案总体介绍    
+http://dp2003.com/video/4/20220617-chaoqi.mp4
+
+2. 第一种方案-走交费手续-演示    
+http://dp2003.com/video/4/20220620-chaoqi-1.mp4
+
+3. 第二种方案-走交费0元手续-演示    
+http://dp2003.com/video/4/20220620-chaoqi-2.mp4
+
+4. 第三种方案-不走交费手续-演示    
+http://dp2003.com/video/4/20220620-chaoqi-3.mp4
+
+5. 第四种方案-扩展以停代金功能-演示    
+http://dp2003.com/video/4/20220620-chaoqi-4.mp4
+
+### 丢失违约金因子-参数设置    
+参见 如何处理读者借阅的图书丢失
+
+### 开馆日历配置和还书宽限期效果演示    
+
+http://dp2003.com/video/4/20200204-calendar.mp4
+
 
 ## dp2的API
 
