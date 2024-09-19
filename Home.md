@@ -27,19 +27,19 @@ http://dp2003.com/video/1/1.3-searchbiblio.mp4
 
 http://dp2003.com/video/1/20220512-i-item.mp4
 
-###在dp2内务的册登记窗进行册登记
+### 在dp2内务的册登记窗进行册登记
 
 http://dp2003.com/video/1/1.10-item.mp4
 
-###在dp2内务的种册窗进行册登记
+### 在dp2内务的种册窗进行册登记
 
 http://dp2003.com/video/1/1.12-zhongce.mp4
 
-###打印索取号（书标）
+### 打印索取号（书标）
 
 http://dp2003.com/video/1/1.17-accessno-20220508.mp4
 
-###在dp2内务查询册信息
+### 在dp2内务查询册信息
 
 http://dp2003.com/video/1/1.5-searchitem.mp4
 
@@ -78,11 +78,11 @@ http://dp2003.com/video/2/20220524-borrow-info.mp4
 
 http://www.dp2003.com/video/2/1.7-readersearch.mp4
 
-###馆员在"dp2内务"打印读者簿
+### 馆员在"dp2内务"打印读者簿
 
 http://www.dp2003.com/video/2/1.9-pritereader.mp4
 
-###馆员在"dp2内务"导出有在借未还的读者信息
+### 馆员在"dp2内务"导出有在借未还的读者信息
 
 http://www.dp2003.com/video/2/20220524-reader-zaijie.mp4
 
